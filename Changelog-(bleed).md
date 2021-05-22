@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added a Fluent based translation system. [[#18965](https://github.com/OpenRA/OpenRA/pull/18965)]
+* Fixed map-player bots not working on dedicated servers. [[#19418](https://github.com/OpenRA/OpenRA/pull/19418)]
 * Fixed custom map previews failing to load on the multiplayer server list. [[#19322](https://github.com/OpenRA/OpenRA/pull/19322)]
 * Fixed aircraft not dropping targets when all valid weapons are out of ammo. [[#18511](https://github.com/OpenRA/OpenRA/pull/18511)]
 * Fixed crashes related to special unicode character and Lua scripting. [[#19160](https://github.com/OpenRA/OpenRA/pull/19160)]
