@@ -30,6 +30,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added missions Soviet 10, 11a and 11b. [[#19158](https://github.com/OpenRA/OpenRA/pull/19158), [#19165](https://github.com/OpenRA/OpenRA/pull/19165), [#19191](https://github.com/OpenRA/OpenRA/pull/19191)]
 * Added Counterstrike mission `Fall of Greece 2: Evacuation`. [[#19179](https://github.com/OpenRA/OpenRA/pull/19179)]
 * Added Counterstrike mission `Siberian Conflict 3: Wasteland`. [[#18997](https://github.com/OpenRA/OpenRA/pull/18997)]
+* Added Ant campaign mission 03. [[#19042](https://github.com/OpenRA/OpenRA/pull/19042)]
 * Added Aftermath mission `In the Nick of Time`. [[#19081](https://github.com/OpenRA/OpenRA/pull/19081)]
 * Added naval unit rewards for crates collected in the water. [[#19266](https://github.com/OpenRA/OpenRA/pull/19266)]
 * Polished barrel explosions. [[#19127](https://github.com/OpenRA/OpenRA/pull/19127)]
