@@ -13,7 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed aircraft not dropping targets when all valid weapons are out of ammo. [[#18511](https://github.com/OpenRA/OpenRA/pull/18511)]
 * Fixed crashes related to special unicode character and Lua scripting. [[#19160](https://github.com/OpenRA/OpenRA/pull/19160)]
 * Fixed a rare crash if a unit is killed while collecting a level-up crate. [[#19305](https://github.com/OpenRA/OpenRA/pull/19305)]
-* Fixed Move jumpy-ness and occasional facing mismatch. [[#19220](https://github.com/OpenRA/OpenRA/pull/19220)]
+* Fixed Move jumpy-ness and occasional facing mismatch. [[#19220](https://github.com/OpenRA/OpenRA/pull/19220), [#19349](https://github.com/OpenRA/OpenRA/pull/19349)]
 * Fixed possible endless loop in replay recorder while opening save file. [[#19209](https://github.com/OpenRA/OpenRA/pull/19209)]
 * Fixed a crash when using legacy GL. [[#19369](https://github.com/OpenRA/OpenRA/pull/19369)]
 * Changed harvesters to only search for refineries when needing to unload. [[#18586](https://github.com/OpenRA/OpenRA/pull/18586)]
