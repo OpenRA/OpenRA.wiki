@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed civilian field terrain overlapping the artwork of Repair Facilities. [[#19137](https://github.com/OpenRA/OpenRA/pull/19137)]
 * Fixed and improved several smaller issues in various missions. [[#19139](https://github.com/OpenRA/OpenRA/pull/19139), [#19412](https://github.com/OpenRA/OpenRA/pull/19412)]
 * Fixed visceroids collecting crates. [[#19395](https://github.com/OpenRA/OpenRA/pull/19395)]
+* Changed unit speeds to account for movement code fix. [[#19371](https://github.com/OpenRA/OpenRA/pull/19371)]
 * Removed the unused multi-directional landing craft. [[#19153](https://github.com/OpenRA/OpenRA/pull/19153)]
 * Removed 'Civilian killed' EVA notification. [[#19285](https://github.com/OpenRA/OpenRA/pull/19285)]
 
