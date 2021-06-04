@@ -38,6 +38,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Polished barrel explosions. [[#19127](https://github.com/OpenRA/OpenRA/pull/19127)]
 * Polished several miscellaneous aspects in some missions. [[#19120](https://github.com/OpenRA/OpenRA/pull/19120), [#19169](https://github.com/OpenRA/OpenRA/pull/19169), [#19273](https://github.com/OpenRA/OpenRA/pull/19273), [#19292](https://github.com/OpenRA/OpenRA/pull/19292), [#19350](https://github.com/OpenRA/OpenRA/pull/19350), [#19392](https://github.com/OpenRA/OpenRA/pull/19392)]
 * Changed Technicians to have their own selection class. [[#19251](https://github.com/OpenRA/OpenRA/pull/19251)]
+* Changed unit speeds to account for movement code fix. [[#19348](https://github.com/OpenRA/OpenRA/pull/19348)]
 * Lowered selection priority of Thief. [[#19301](https://github.com/OpenRA/OpenRA/pull/19301)]
 
 **Tiberian Dawn**
