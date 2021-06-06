@@ -23,6 +23,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Overhauled MapPreview rule loading. [[#19317](https://github.com/OpenRA/OpenRA/pull/19317)]
 * Performance improvements. [[#18792](https://github.com/OpenRA/OpenRA/pull/18792), [#18806](https://github.com/OpenRA/OpenRA/pull/18806), [#19056](https://github.com/OpenRA/OpenRA/pull/19056), [#19066](https://github.com/OpenRA/OpenRA/pull/19066), [#19095](https://github.com/OpenRA/OpenRA/pull/19095), [#19166](https://github.com/OpenRA/OpenRA/pull/19166), [#19173](https://github.com/OpenRA/OpenRA/pull/19173), [#19210](https://github.com/OpenRA/OpenRA/pull/19210), [#19223](https://github.com/OpenRA/OpenRA/pull/19223), [#19242](https://github.com/OpenRA/OpenRA/pull/19242), [#19264](https://github.com/OpenRA/OpenRA/pull/19264), [#19300](https://github.com/OpenRA/OpenRA/pull/19300), [#19269](https://github.com/OpenRA/OpenRA/pull/19269), [#19342](https://github.com/OpenRA/OpenRA/pull/19342), [#18670](https://github.com/OpenRA/OpenRA/pull/18670)]
 * Overhauled player color logic. [[#19335](https://github.com/OpenRA/OpenRA/pull/19335)]
+* Unified debug slash command names. [[#19414](https://github.com/OpenRA/OpenRA/pull/19414)]
 
 **Red Alert**
 
