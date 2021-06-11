@@ -133,6 +133,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added facing support to `WithAttackOverlay`. [[#19131](https://github.com/OpenRA/OpenRA/pull/19131)]
    * Added custom palette support to `WithSpriteBody`. [[#19131](https://github.com/OpenRA/OpenRA/pull/19131)]
    * Added `TransparentIndex` to `PaletteFromFile`. [[#19131](https://github.com/OpenRA/OpenRA/pull/19131)]
+   * Added `AmmoUsage` property to `Armament` and `Minelayer`. [[#19362](https://github.com/OpenRA/OpenRA/pull/19362)]
 
 **Packaging**
 
