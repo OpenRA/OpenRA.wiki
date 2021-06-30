@@ -37,6 +37,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added Ant campaign mission 03. [[#19042](https://github.com/OpenRA/OpenRA/pull/19042)]
 * Added Aftermath mission `In the Nick of Time`. [[#19081](https://github.com/OpenRA/OpenRA/pull/19081)]
 * Added naval unit rewards for crates collected in the water. [[#19266](https://github.com/OpenRA/OpenRA/pull/19266)]
+* Adjusted Ant campaign mission 01 'Hard' difficulty to be less nightmarish. [[#19472](https://github.com/OpenRA/OpenRA/pull/19472)]
 * Polished barrel explosions. [[#19127](https://github.com/OpenRA/OpenRA/pull/19127)]
 * Polished several miscellaneous aspects in some missions. [[#19120](https://github.com/OpenRA/OpenRA/pull/19120), [#19169](https://github.com/OpenRA/OpenRA/pull/19169), [#19273](https://github.com/OpenRA/OpenRA/pull/19273), [#19292](https://github.com/OpenRA/OpenRA/pull/19292), [#19350](https://github.com/OpenRA/OpenRA/pull/19350), [#19392](https://github.com/OpenRA/OpenRA/pull/19392)]
 * Changed Technicians to have their own selection class. [[#19251](https://github.com/OpenRA/OpenRA/pull/19251)]
