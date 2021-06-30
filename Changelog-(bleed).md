@@ -7,7 +7,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
-* Added a Fluent based translation system. [[#18965](https://github.com/OpenRA/OpenRA/pull/18965)]
 * Added an unbuildable area overlay to the editor. [[#18434](https://github.com/OpenRA/OpenRA/pull/18434)]
 * Fixed map-player bots not working on dedicated servers. [[#19418](https://github.com/OpenRA/OpenRA/pull/19418)]
 * Fixed custom map previews failing to load on the multiplayer server list. [[#19322](https://github.com/OpenRA/OpenRA/pull/19322)]
@@ -84,6 +83,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added `Cursor` override for buttons and new `ButtonCursor`, `DefaultCursor`, `WorldSelectCursor`, `WorldDefaultCursor` chrome metric properties. [[#18458](https://github.com/OpenRA/OpenRA/pull/18458)]
 * Added alpha support to sequences. [[#19122](https://github.com/OpenRA/OpenRA/pull/19122)]
 * Added support to RgbaColorRenderer for BlendMode to be changed. [[#18565](https://github.com/OpenRA/OpenRA/pull/18565)]
+* Added a Fluent based translation system. [[#18965](https://github.com/OpenRA/OpenRA/pull/18965)]
 * Added a hidden `Game.EnableDiscordService` setting to disable the Discord client integration. [[#19343](https://github.com/OpenRA/OpenRA/pull/19343)]
 * Added EngineRootPath csproj property to simplify SDK inheritance. [[#19413](https://github.com/OpenRA/OpenRA/pull/19413)]
 * Added ValidRelationships checks to BlocksProjectiles and Gate. [[#18796](https://github.com/OpenRA/OpenRA/pull/18796)]
