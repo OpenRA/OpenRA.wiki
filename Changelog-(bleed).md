@@ -108,7 +108,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved handling of game speed options. [[#19297](https://github.com/OpenRA/OpenRA/pull/19297)]
 * Removed unused code from .aud reader. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911)]
 * Removed the incomplete MiniYaml based translation system. [[#18959](https://github.com/OpenRA/OpenRA/pull/18959)]
-* Removed requirement for a palette to be defined for 32bpp assets. [[#19445](https://github.com/OpenRA/OpenRA/pull/19445)]
+* Removed requirement for a palette to be defined for 32bpp assets. [[#19445](https://github.com/OpenRA/OpenRA/pull/19445), [#19476](https://github.com/OpenRA/OpenRA/pull/19476)]
 * Removed requirement for a palette to be defined for terrain. [[#19446](https://github.com/OpenRA/OpenRA/pull/19446)]
 * Removed own implementations of ReadOnlyList and Dictionary. [[#19252](https://github.com/OpenRA/OpenRA/pull/19252)]
 * Removed highlight, disabled, and iron curtain palettes. [[#18550](https://github.com/OpenRA/OpenRA/pull/18550)]
