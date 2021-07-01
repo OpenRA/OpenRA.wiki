@@ -63,7 +63,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Map Editor**
 
-* Added an unbuildable area overlay to the editor. [[#18434](https://github.com/OpenRA/OpenRA/pull/18434)]
+* Added an unbuildable area overlay to the editor. [[#18434](https://github.com/OpenRA/OpenRA/pull/18434), [#19469](https://github.com/OpenRA/OpenRA/pull/19469)]
 * Fixed invalid tiles being saved to disk. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
 
 **Engine and Modding**
