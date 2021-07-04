@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when using legacy GL. [[#19369](https://github.com/OpenRA/OpenRA/pull/19369)]
 * Fixed that server could freeze under certain circumstances. [[#19429](https://github.com/OpenRA/OpenRA/pull/19429)]
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
+* Added option to hide UI feedback messages from the in-game chat. [[#18905](https://github.com/OpenRA/OpenRA/pull/18905)]
 * Changed harvesters to only search for refineries when needing to unload. [[#18586](https://github.com/OpenRA/OpenRA/pull/18586)]
 * Removed unnecessary chrome yaml declarations. [[#18436](https://github.com/OpenRA/OpenRA/pull/18436)]
 * Removed global fallback to software cursors on error in favor of per-cursor fallback. [[#19387](https://github.com/OpenRA/OpenRA/pull/19387)]
