@@ -100,6 +100,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed bogus `SpriteFrameType` channel handling. [[#18938](https://github.com/OpenRA/OpenRA/pull/18938), [#18990](https://github.com/OpenRA/OpenRA/pull/18990)] 
 * Fixed Nullable type handling in Lua docs. [[#19201](https://github.com/OpenRA/OpenRA/pull/19201)]
 * Fixed a crash when `GrantExternalConditionWarhead` was granted on an invalid target. [[#19306](https://github.com/OpenRA/OpenRA/pull/19306)]
+* Fixed `Aircraft` idle speed ignoring speed modifiers. [[#19453](https://github.com/OpenRA/OpenRA/pull/19453)]
 * Significantly overhauled map resources and rendering. [[#19059](https://github.com/OpenRA/OpenRA/pull/19059), [#19080](https://github.com/OpenRA/OpenRA/pull/19080), [#19090](https://github.com/OpenRA/OpenRA/pull/19090), [#19321](https://github.com/OpenRA/OpenRA/pull/19321)]
 * Replaced hardcoded tilesets with mod-defined tileset loaders. [[#18728](https://github.com/OpenRA/OpenRA/pull/18728)]
 * Replaced custom placement preview palettes with explicit alpha values. [[#18942](https://github.com/OpenRA/OpenRA/pull/18942)]
