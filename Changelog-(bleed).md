@@ -16,6 +16,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed possible endless loop in replay recorder while opening save file. [[#19209](https://github.com/OpenRA/OpenRA/pull/19209)]
 * Fixed a crash when using legacy GL. [[#19369](https://github.com/OpenRA/OpenRA/pull/19369)]
 * Fixed that server could freeze under certain circumstances. [[#19429](https://github.com/OpenRA/OpenRA/pull/19429)]
+* Fixed inconsistencies with text fields yielding keyboard focus when pressing `esc`. [[#19484](https://github.com/OpenRA/OpenRA/pull/19484)]
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
 * Added option to hide UI feedback messages from the in-game chat. [[#18905](https://github.com/OpenRA/OpenRA/pull/18905)]
 * Changed harvesters to only search for refineries when needing to unload. [[#18586](https://github.com/OpenRA/OpenRA/pull/18586)]
