@@ -95,6 +95,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added linting for the Dune 2K building placement preview. [[#19437](https://github.com/OpenRA/OpenRA/pull/19437)]
 * Added support for mod defined flash images. [[#19444](https://github.com/OpenRA/OpenRA/pull/19444)]
 * Added disabled HitShape rendering to the "Show Combat Geometry" debug rendering. [[#19467](https://github.com/OpenRA/OpenRA/pull/19467)]
+* Added support for specifying the type and amount of resources destroyed by `DestroyResourceWarhead`. [[#18795](https://github.com/OpenRA/OpenRA/pull/18795)]
 * Fixed bogus `SpriteFrameType` channel handling. [[#18938](https://github.com/OpenRA/OpenRA/pull/18938), [#18990](https://github.com/OpenRA/OpenRA/pull/18990)] 
 * Fixed Nullable type handling in Lua docs. [[#19201](https://github.com/OpenRA/OpenRA/pull/19201)]
 * Fixed a crash when `GrantExternalConditionWarhead` was granted on an invalid target. [[#19306](https://github.com/OpenRA/OpenRA/pull/19306)]
