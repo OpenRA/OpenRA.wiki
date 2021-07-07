@@ -77,6 +77,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added a loader for MEG V3 files. [[#18443](https://github.com/OpenRA/OpenRA/pull/18443)]
 * Added a loader for Microsoft ADPCM WAV files. [[#19125](https://github.com/OpenRA/OpenRA/pull/19125)]
+* Added a loader for MP3 files. [[#19431](https://github.com/OpenRA/OpenRA/pull/19431)]
 * Added sprite loaders for C&C Remastered Collection. [[#18543](https://github.com/OpenRA/OpenRA/pull/18543)]
 * Added engine support for RGBA remap hue/saturation colour shifts. [[#19367](https://github.com/OpenRA/OpenRA/pull/19367)]
 * Added a loader for WSA files. [[#17984](https://github.com/OpenRA/OpenRA/pull/17984)]
