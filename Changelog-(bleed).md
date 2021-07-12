@@ -56,7 +56,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed visceroids collecting crates. [[#19395](https://github.com/OpenRA/OpenRA/pull/19395)]
 * Polished mission difficulty dropdowns. [[#19426](https://github.com/OpenRA/OpenRA/pull/19426)]
 * Changed unit speeds to account for movement code fix. [[#19371](https://github.com/OpenRA/OpenRA/pull/19371)]
-* Changed the in-game chat to be styled with faction colors. [[#19488](https://github.com/OpenRA/OpenRA/pull/19488)]
+* Changed the in-game chat to be styled with faction colors. [[#19488](https://github.com/OpenRA/OpenRA/pull/19488), [#19501](https://github.com/OpenRA/OpenRA/pull/19501)]
 * Removed the unused multi-directional landing craft. [[#19153](https://github.com/OpenRA/OpenRA/pull/19153)]
 * Removed 'Civilian killed' EVA notification. [[#19285](https://github.com/OpenRA/OpenRA/pull/19285)]
 
