@@ -149,6 +149,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added condition support to `Contrail`. [[#19076](https://github.com/OpenRA/OpenRA/pull/19076)]
    * Added condition support to `ExplosionOnDamageTransition`. [[#19207](https://github.com/OpenRA/OpenRA/pull/19207)]
    * Added condition support to `ActorLostNotification`. [[#19246](https://github.com/OpenRA/OpenRA/pull/19246)]
+   * Added condition support to `Harvester`. [[#19373](https://github.com/OpenRA/OpenRA/pull/19373)]
    * Added `WithMakeOverlay` trait. [[#19131](https://github.com/OpenRA/OpenRA/pull/19131)]
    * Added facing support to `WithAttackOverlay`. [[#19131](https://github.com/OpenRA/OpenRA/pull/19131)]
    * Added custom palette support to `WithSpriteBody`. [[#19131](https://github.com/OpenRA/OpenRA/pull/19131)]
