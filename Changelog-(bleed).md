@@ -82,7 +82,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a loader for OGG files. [[#19495](https://github.com/OpenRA/OpenRA/pull/19495)]
 * Added sprite loaders for C&C Remastered Collection. [[#18543](https://github.com/OpenRA/OpenRA/pull/18543)]
 * Added engine support for RGBA remap hue/saturation colour shifts. [[#19367](https://github.com/OpenRA/OpenRA/pull/19367)]
-* Added a loader for WSA files. [[#17984](https://github.com/OpenRA/OpenRA/pull/17984)]
+* Added a loader for WSA files. [[#17984](https://github.com/OpenRA/OpenRA/pull/17984), [#19498](https://github.com/OpenRA/OpenRA/pull/19498)]
 * Added a lint check for trait placement on hardcoded actor names. [[#19239](https://github.com/OpenRA/OpenRA/pull/19239)]
 * Added a lint check for invalid tile definitions. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
 * Added a lint check for invalid mouse cursor definitions. [[#17933](https://github.com/OpenRA/OpenRA/pull/17933), [#19351](https://github.com/OpenRA/OpenRA/pull/19351), [#19388](https://github.com/OpenRA/OpenRA/pull/19388)]
