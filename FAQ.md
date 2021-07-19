@@ -20,9 +20,9 @@ We're sorry to hear that. Please have a look at the crash logs to collect the ba
 * Mac OSX: `~/Library/Application Support/OpenRA/Logs/`
 * Linux: `~/.config/openra/Logs` or `~/.openra/Logs/` (older installations)
 
-Before you post this information on the forum or IRC, please **read the first line of the `exception.log`** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know at [bugs.openra.net](http://bugs.openra.net).
+Before you post this information on the forum or IRC, please **read the first line of the `exception.log`** and **check the common issues below**. If you have a problem that is not mentioned here, please let us know at [bugs.openra.net](https://bugs.openra.net).
 
-If the exception mentions an **out of sync** error, please also post `syncreport.log`, which you will find in the same directory and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use, for example, [diffchecker.com](http://www.diffchecker.com/) to find and post the trait that caused the desync exception.
+If the exception mentions an **out of sync** error, please also post `syncreport.log`, which you will find in the same directory and get everyone else who was playing the game to post it, too. The sync log is only useful if we have multiple players submit their log. You can use, for example, [diffchecker.com](https://www.diffchecker.com/) to find and post the trait that caused the desync exception.
 
 ### Common issues
 #### Game crashes with the exception log message `Exception of type ``System.InvalidOperationException``: OpenGL Error: See graphics.log for details.`
@@ -47,7 +47,7 @@ You can find an in-depth tutorial [on our forum](https://forum.openra.net/viewto
 This is normal and a consequence of the model we currently need to use to save games. You'll just have to be patient until we properly implement saves.
 
 ## Nobody can join my online game!
-For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. You can test this on sites like [canyouseeme.org](http://canyouseeme.org/) yourself.
+For others to join your game, you must forward a port in your router for them to connect to. By default, OpenRA uses TCP port 1234. You can test this on sites like [canyouseeme.org](https://canyouseeme.org/) yourself.
 
 This can be be configured in the _Create Server_ dialog. If you have a router that supports Universal Plug and Play, go to _Settings_ - _Advanced_ and tick the **Enable Network Discovery (UPnP)**  checkbox. Restart the game and tick the **Automatic port forwarding** checkbox in the _Create Server_ dialog.
 
@@ -86,11 +86,11 @@ You are right. This is, in fact, intended. OpenRA is not a clone. We have introd
 * Tabbed build palette which allows queuing
 * New effects: e.g. tank husks and aircraft trails
 * [Lua scripting](https://github.com/OpenRA/OpenRA/wiki/Lua-API) instead of hard-coded mission triggers
-* Integration of a [content delivery platform for custom maps](http://resource.openra.net/).
+* Integration of a [content delivery platform for custom maps](https://resource.openra.net/).
 
-If you want the true legacy experience, visit our friends at [Play Red Alert 1 Online](http://redalert1.com/) and [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/). They use the Open Source [CnCNet - Command & Conquer Online Service](http://cncnet.org/) for matches and chatting via the internet.
+If you want the true legacy experience, visit our friends at [Play Red Alert 1 Online](https://redalert1.com/) and [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/). They use the Open Source [CnCNet - Command & Conquer Online Service](https://cncnet.org/) for matches and chatting via the internet.
 
-There is also [D2k+](http://d2kplus.com/), a website dedicated to Dune 2000 modding and reverse engineering. Without their help the d2k mod in OpenRA would not be possible. They also offer patches and tutorials on how to play the original on modern computers.
+There is also [D2k+](https://d2kplus.com/), a website dedicated to Dune 2000 modding and reverse engineering. Without their help the d2k mod in OpenRA would not be possible. They also offer patches and tutorials on how to play the original on modern computers.
 
 ## Some hotkeys do not work under Linux!
 OpenRA uses among others the <kbd>ALT</kbd> key for some hotkeys. This can conflict with system-defined key bindings for several window managers. You can either change the hotkey configuration in the game settings, or change your system settings:
