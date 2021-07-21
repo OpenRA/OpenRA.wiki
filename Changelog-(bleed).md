@@ -97,7 +97,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added alpha support to sequences. [[#19122](https://github.com/OpenRA/OpenRA/pull/19122)]
 * Added support to RgbaColorRenderer for BlendMode to be changed. [[#18565](https://github.com/OpenRA/OpenRA/pull/18565)]
 * Added a Fluent based translation system. [[#18965](https://github.com/OpenRA/OpenRA/pull/18965)]
-* Added a hidden `Game.EnableDiscordService` setting to disable the Discord client integration. [[#19343](https://github.com/OpenRA/OpenRA/pull/19343)]
+* Added a hidden `Game.EnableDiscordService` setting to disable the Discord client integration. [[#19343](https://github.com/OpenRA/OpenRA/pull/19343), [#19537](https://github.com/OpenRA/OpenRA/pull/19537)]
 * Added EngineRootPath csproj property to simplify SDK inheritance. [[#19413](https://github.com/OpenRA/OpenRA/pull/19413)]
 * Added ValidRelationships checks to BlocksProjectiles and Gate. [[#18796](https://github.com/OpenRA/OpenRA/pull/18796)]
 * Added linting for the Dune 2K building placement preview. [[#19437](https://github.com/OpenRA/OpenRA/pull/19437)]
