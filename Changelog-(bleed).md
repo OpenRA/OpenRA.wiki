@@ -5,8 +5,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General improvements**
 
-* Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
-* Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Fixed map-player bots not working on dedicated servers. [[#19418](https://github.com/OpenRA/OpenRA/pull/19418)]
 * Fixed custom map previews failing to load on the multiplayer server list. [[#19322](https://github.com/OpenRA/OpenRA/pull/19322)]
 * Fixed aircraft not dropping targets when all valid weapons are out of ammo. [[#18511](https://github.com/OpenRA/OpenRA/pull/18511)]
@@ -17,17 +15,19 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when using legacy GL. [[#19369](https://github.com/OpenRA/OpenRA/pull/19369)]
 * Fixed that server could freeze under certain circumstances. [[#19429](https://github.com/OpenRA/OpenRA/pull/19429)]
 * Fixed inconsistencies with text fields yielding keyboard focus when pressing `esc`. [[#19484](https://github.com/OpenRA/OpenRA/pull/19484)]
+* Fixed `LockHandicap` having no effect. [[#19462](https://github.com/OpenRA/OpenRA/pull/19462)]
+* Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
+* Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
 * Added option to hide UI feedback messages from the in-game chat. [[#18905](https://github.com/OpenRA/OpenRA/pull/18905)]
 * Changed harvesters to only search for refineries when needing to unload. [[#18586](https://github.com/OpenRA/OpenRA/pull/18586)]
 * Removed unnecessary chrome yaml declarations. [[#18436](https://github.com/OpenRA/OpenRA/pull/18436)]
 * Removed global fallback to software cursors on error in favor of per-cursor fallback. [[#19387](https://github.com/OpenRA/OpenRA/pull/19387)]
-* Overhauled MapPreview rule loading. [[#19317](https://github.com/OpenRA/OpenRA/pull/19317)]
 * Removed superfluous tooltips from dummy actors. [[#19440](https://github.com/OpenRA/OpenRA/pull/19440)]
 * Performance improvements. [[#18792](https://github.com/OpenRA/OpenRA/pull/18792), [#18806](https://github.com/OpenRA/OpenRA/pull/18806), [#19056](https://github.com/OpenRA/OpenRA/pull/19056), [#19066](https://github.com/OpenRA/OpenRA/pull/19066), [#19095](https://github.com/OpenRA/OpenRA/pull/19095), [#19166](https://github.com/OpenRA/OpenRA/pull/19166), [#19173](https://github.com/OpenRA/OpenRA/pull/19173), [#19210](https://github.com/OpenRA/OpenRA/pull/19210), [#19223](https://github.com/OpenRA/OpenRA/pull/19223), [#19242](https://github.com/OpenRA/OpenRA/pull/19242), [#19264](https://github.com/OpenRA/OpenRA/pull/19264), [#19300](https://github.com/OpenRA/OpenRA/pull/19300), [#19269](https://github.com/OpenRA/OpenRA/pull/19269), [#19342](https://github.com/OpenRA/OpenRA/pull/19342), [#18670](https://github.com/OpenRA/OpenRA/pull/18670), [#19425](https://github.com/OpenRA/OpenRA/pull/19425), [#19443](https://github.com/OpenRA/OpenRA/pull/19443), [#19521](https://github.com/OpenRA/OpenRA/pull/19521)]
+* Overhauled MapPreview rule loading. [[#19317](https://github.com/OpenRA/OpenRA/pull/19317)]
 * Overhauled player color logic. [[#19335](https://github.com/OpenRA/OpenRA/pull/19335)], [[#19474](https://github.com/OpenRA/OpenRA/pull/19474), [#19497](https://github.com/OpenRA/OpenRA/pull/19497)]
 * Unified debug slash command names. [[#19414](https://github.com/OpenRA/OpenRA/pull/19414)]
-* Fixed `LockHandicap` having no effect. [[#19462](https://github.com/OpenRA/OpenRA/pull/19462)]
 
 **Red Alert**
 
@@ -62,17 +62,17 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Dune 2000**
 
-* Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
 * Fixed a script error in Harkonnen 08. [[#19344](https://github.com/OpenRA/OpenRA/pull/19344)]
 * Fixed visual glitches on several buildings. [[#19409](https://github.com/OpenRA/OpenRA/pull/19409), [#19439](https://github.com/OpenRA/OpenRA/pull/19439)]
 * Fixed the impact sound of the Devastator's warhead. [[#19411](https://github.com/OpenRA/OpenRA/pull/19411)]
+* Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
 * Vehicles under 50% health now move at 75% speed. [[#19468](https://github.com/OpenRA/OpenRA/pull/19468)]
 * Production overlay for multiple Heavy and Light Factories will only display on the primary building. [[#19507](https://github.com/OpenRA/OpenRA/pull/19507)]
 
 **Map Editor**
 
-* Added an unbuildable area overlay to the editor. [[#18434](https://github.com/OpenRA/OpenRA/pull/18434), [#19469](https://github.com/OpenRA/OpenRA/pull/19469)]
 * Fixed invalid tiles being saved to disk. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
+* Added an unbuildable area overlay to the editor. [[#18434](https://github.com/OpenRA/OpenRA/pull/18434), [#19469](https://github.com/OpenRA/OpenRA/pull/19469)]
 * Added an error message when saving a map that exceeds the maximum player limit. [[#18781](https://github.com/OpenRA/OpenRA/pull/18781)]
 * Copy/paste will no longer clear brush each paste. [[#19508](https://github.com/OpenRA/OpenRA/pull/19508)]
 
