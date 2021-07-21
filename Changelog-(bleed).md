@@ -65,6 +65,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a script error in Harkonnen 08. [[#19344](https://github.com/OpenRA/OpenRA/pull/19344)]
 * Fixed visual glitches on several buildings. [[#19409](https://github.com/OpenRA/OpenRA/pull/19409), [#19439](https://github.com/OpenRA/OpenRA/pull/19439)]
 * Fixed the impact sound of the Devastator's warhead. [[#19411](https://github.com/OpenRA/OpenRA/pull/19411)]
+* Fixed an issue with the cloak create sequence setup. [[#19550](https://github.com/OpenRA/OpenRA/pull/19550)]
 * Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
 * Vehicles under 50% health now move at 75% speed. [[#19468](https://github.com/OpenRA/OpenRA/pull/19468)]
 * Production overlay for multiple Heavy and Light Factories will only display on the primary building. [[#19507](https://github.com/OpenRA/OpenRA/pull/19507)]
