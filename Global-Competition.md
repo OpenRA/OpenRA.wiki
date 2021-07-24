@@ -1,6 +1,7 @@
 **[The Dark Tournament V](https://forum.openra.net/viewtopic.php?f=85&t=21437)**
 * Support: Pinkthoth
 * Version: release-20200503
+* Maps: https://resource.openra.net/search/TDTV
 * Cast: [Kaution](https://www.twitch.tv/thekaution) [Part 1](https://www.youtube.com/watch?v=XIJUBAkDDUs)
 * Players: 8
 * Prizes: €250
@@ -9,6 +10,7 @@
 **[The Dark Team Tournament (Dark Tournament IV)](https://forum.openra.net/viewtopic.php?f=85&t=21423)**
 * Support: Blackened
 * Version: release-20210321
+* Maps: https://resource.openra.net/maps/?mod=ra&category=TDTT&sort_by=latest&with_problems=show&players=
 * Cast: [Kaution](https://www.twitch.tv/thekaution) [Part 1](https://www.youtube.com/watch?v=8-59XxTF9kk&t=153s) [Part 2](https://www.youtube.com/watch?v=pTcneWvSn8Y) [Part 3](https://www.youtube.com/watch?v=4Ibmdfyn1Hs)
 * Players: 12
 * Prizes: $120
@@ -26,6 +28,7 @@
 **[The Dark Tournament III](https://forum.openra.net/viewtopic.php?f=85&t=21312)**
 * Support: Kaution
 * Version: release-20200503
+* Maps: [Standard](https://resource.openra.net/maps/?mod=ra&category=-+Dark+III+-&sort_by=latest&with_problems=show&players=) [Minigames](https://resource.openra.net/maps/?mod=ra&category=Dark+Minigames&sort_by=latest&with_problems=show&players=)
 * Cast: [Kaution](https://www.twitch.tv/thekaution)
 * Players: 8
 * Prizes: €30 and a custom t-shirt
@@ -59,6 +62,7 @@
 
 **[RA - August 31 2019 - The Dark Tournament Recursion](https://forum.openra.net/viewtopic.php?f=85&t=20972)**
 * Support: Blackened
+* Maps: https://resource.openra.net/maps/author/DarkBlack/
 * Cast: [Netnazgul](https://www.twitch.tv/netnazgul), [.1](https://www.twitch.tv/openraragl)
 * Players: 12
 * Prizes: $160
@@ -149,6 +153,7 @@
 **[RA - Nov 18th 2017, NoobMapMaker's The Dark Tournament](https://forum.openra.net/viewtopic.php?f=82&t=20354)**
 * [Mirror (contains all maps, replays and forum thread copies)](http://openra.mine.nu/mIRROR/ora_replays/The_Dark_Tournament/)
 * Version: release-20171014
+* Maps: https://resource.openra.net/maps/author/DarkMapMaker/
 * Players: 12
 * Games: 33
 * Prizes: $150
