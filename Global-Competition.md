@@ -1,3 +1,11 @@
+**[The Dark Team Tournament (Dark Tournament IV)](https://forum.openra.net/viewtopic.php?f=85&t=21423)**
+* Support: Blackened
+* Version: release-20210321
+* Cast: [Kaution](https://www.twitch.tv/thekaution) [Part 1](https://www.youtube.com/watch?v=8-59XxTF9kk&t=153s) [Part 2](https://www.youtube.com/watch?v=pTcneWvSn8Y) [Part 3](https://www.youtube.com/watch?v=4Ibmdfyn1Hs)
+* Players: 12
+* Prizes: $120
+* ![master](http://i.imgur.com/P1sxEnN.png) ![dk](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/16px-Flag_of_Denmark.svg.png) Goat,  ![uk](http://i.imgur.com/Puzr2vd.png) Happy
+
 **[RA - December 2020-April 2021, 1v1 Red Alert Global League (RAGL) Season 10](http://ragl.org/)**
 * Support: .1, Happy, anjew
 * Versions: playtest-20201213, playtest-20210131, release-20210321
@@ -59,7 +67,7 @@
 * Support: FiveAces
 * Cast: [FiveAces](https://www.twitch.tv/fiveacescheckmate), ZxGanon
 * Players: 8
-* Prizes: $62.5
+* Prizes: $62.50
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![ru](https://i.imgur.com/2nXSGYl.png) Kwendy
 
 **[RA - March-May 2019, 1v1 Red Alert Global League (RAGL) Season 7](https://forum.openra.net/viewtopic.php?f=85&t=20869)**
