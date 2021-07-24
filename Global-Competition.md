@@ -1,3 +1,11 @@
+**[The Dark Tournament V](https://forum.openra.net/viewtopic.php?f=85&t=21437)**
+* Support: Pinkthoth
+* Version: release-20200503
+* Cast: [Kaution](https://www.twitch.tv/thekaution) [Part 1](https://www.youtube.com/watch?v=XIJUBAkDDUs)
+* Players: 8
+* Prizes: €250
+* ![master](http://i.imgur.com/P1sxEnN.png) Dang_shot
+
 **[The Dark Team Tournament (Dark Tournament IV)](https://forum.openra.net/viewtopic.php?f=85&t=21423)**
 * Support: Blackened
 * Version: release-20210321
