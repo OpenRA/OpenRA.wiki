@@ -4,7 +4,7 @@
 * Cast: [Kaution](https://www.twitch.tv/thekaution) [Part 1](https://www.youtube.com/watch?v=XIJUBAkDDUs)
 * Players: 8
 * Prizes: €250
-* ![master](http://i.imgur.com/P1sxEnN.png) Dang_shot
+* ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Dang_shot
 
 **[The Dark Team Tournament (Dark Tournament IV)](https://forum.openra.net/viewtopic.php?f=85&t=21423)**
 * Support: Blackened
