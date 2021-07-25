@@ -28,7 +28,7 @@
 **[TDGL2 - December 2020-January 2021](https://forum.openra.net/viewtopic.php?f=85&t=21315)**
 * Support: Orb
 * Version: release-20200503
-* Maps: https://resource.openra.net/search/TDGL2
+* Maps: https://forum.openra.net/download/file.php?id=29298
 * Cast: [Kaution](https://www.twitch.tv/thekaution)
 * Players: 20
 * Prizes: $200
