@@ -113,6 +113,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `Aircraft` idle speed ignoring speed modifiers. [[#19453](https://github.com/OpenRA/OpenRA/pull/19453)]
 * Fixed `WithIdleOverlay` PlayerPalette editor rendering. [[#19517](https://github.com/OpenRA/OpenRA/pull/19517)]
 * Fixed duplicate Actor ID detection in the map editor. [[#19530](https://github.com/OpenRA/OpenRA/pull/19530)]
+* Fixed an edge case where the wrong sheet may be mapped to a depth sprite. [[#19563](https://github.com/OpenRA/OpenRA/pull/19563)]
 * Significantly overhauled map resources and rendering. [[#19059](https://github.com/OpenRA/OpenRA/pull/19059), [#19080](https://github.com/OpenRA/OpenRA/pull/19080), [#19090](https://github.com/OpenRA/OpenRA/pull/19090), [#19321](https://github.com/OpenRA/OpenRA/pull/19321)]
 * Replaced hardcoded tilesets with mod-defined tileset loaders. [[#18728](https://github.com/OpenRA/OpenRA/pull/18728)]
 * Replaced custom placement preview palettes with explicit alpha values. [[#18942](https://github.com/OpenRA/OpenRA/pull/18942)]
