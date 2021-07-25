@@ -25,6 +25,15 @@
 * Prizes: $260
 * ![master](http://i.imgur.com/P1sxEnN.png) ![dk](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/16px-Flag_of_Denmark.svg.png) Goat
 
+**[TDGL2 - December 2020-January 2021](https://forum.openra.net/viewtopic.php?f=85&t=21315)**
+* Support: Orb
+* Version: release-20200503
+* Maps: https://resource.openra.net/search/TDGL2
+* Cast: [Kaution](https://www.twitch.tv/thekaution)
+* Players: 20
+* Prizes: $200
+* ![master](http://i.imgur.com/P1sxEnN.png) Kav
+
 **[The Dark Tournament III](https://forum.openra.net/viewtopic.php?f=85&t=21312)**
 * Support: Kaution
 * Version: release-20200503
