@@ -61,6 +61,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed the in-game chat to be styled with faction colors. [[#19488](https://github.com/OpenRA/OpenRA/pull/19488), [#19501](https://github.com/OpenRA/OpenRA/pull/19501)]
 * Removed the unused multi-directional landing craft. [[#19153](https://github.com/OpenRA/OpenRA/pull/19153)]
 * Removed 'Civilian killed' EVA notification. [[#19285](https://github.com/OpenRA/OpenRA/pull/19285)]
+* Added mission GDI 08b. [[#19355](https://github.com/OpenRA/OpenRA/pull/19355)]
 
 **Dune 2000**
 
