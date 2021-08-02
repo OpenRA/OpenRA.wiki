@@ -32,7 +32,7 @@
 * Cast: [Kaution](https://www.twitch.tv/thekaution)
 * Players: 20
 * Prizes: $200
-* ![master](http://i.imgur.com/P1sxEnN.png) Kav
+* ![master](http://i.imgur.com/P1sxEnN.png) ![fi](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/16px-Flag_of_Finland.svg.png) Kav
 
 **[The Dark Tournament III](https://forum.openra.net/viewtopic.php?f=85&t=21312)**
 * Support: Kaution
