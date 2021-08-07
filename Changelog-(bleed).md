@@ -30,6 +30,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Overhauled MapPreview rule loading. [[#19317](https://github.com/OpenRA/OpenRA/pull/19317)]
 * Overhauled player color logic. [[#19335](https://github.com/OpenRA/OpenRA/pull/19335)], [[#19474](https://github.com/OpenRA/OpenRA/pull/19474), [#19497](https://github.com/OpenRA/OpenRA/pull/19497)]
 * Unified debug slash command names. [[#19414](https://github.com/OpenRA/OpenRA/pull/19414)]
+* Added templates for up to five ingame menu tabs. [[#19490](https://github.com/OpenRA/OpenRA/pull/19490)]
 
 **Red Alert**
 
