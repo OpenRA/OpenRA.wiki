@@ -2,7 +2,7 @@
 * Support: Pinkthoth
 * Version: release-20200503
 * Maps: https://resource.openra.net/search/TDTV
-* Cast: [Kaution](https://www.twitch.tv/thekaution) [Part 1](https://www.youtube.com/watch?v=XIJUBAkDDUs)
+* Cast: [Kaution](https://www.twitch.tv/thekaution) [Part 1](https://www.youtube.com/watch?v=XIJUBAkDDUs) [Part 2](https://www.youtube.com/watch?v=aeOclpch0Qg) [Part 3](https://www.youtube.com/watch?v=6Iyk1PhogU0)
 * Players: 8
 * Prizes: €250
 * ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Dang_shot
