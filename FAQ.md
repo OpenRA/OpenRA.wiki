@@ -53,6 +53,8 @@ This can be configured in the _Create Server_ dialog. If you have a router that 
 
 Please keep in mind that you also need to allow connections in your software firewall.
 
+If you are suffering from [Carrier grade NAT](https://en.wikipedia.org/wiki/Carrier-grade_NAT) then UPnP won't work. Ask your hosting provider for a private IP address.
+
 ## Can the server and clients be running different versions?
 No. While there are currently no checks in place for this except comparing version strings, it is advised that you only run identical versions of the game when playing multi-player games. While the network protocol may not change, differences in unit behavior between versions can cause desynchronization between clients.
 
