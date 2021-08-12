@@ -19,7 +19,7 @@
 **[June 2021, Shattered Paradise Cup #1](https://challonge.com/5aqkmp0u)**
 * Support: Odourless
 * Version: SP-Release-20210409
-* Cast: [Kaution](https://www.twitch.tv/thekaution) [Youtube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g)
+* Cast: [Kaution](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g)
 * Players: 12
 * Prizes: $0
 * ![gold](http://i.imgur.com/P1sxEnN.png) ![lt](https://i.imgur.com/HT36nhQ.png) Punsho
