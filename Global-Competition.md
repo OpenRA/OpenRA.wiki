@@ -18,7 +18,7 @@
 
 **[June 2021, Shattered Paradise Cup #1](https://challonge.com/5aqkmp0u)**
 * Support: Odourless
-* Version: SP-Release-20210409
+* Version: release-20210409
 * Cast: [Kaution](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g)
 * Players: 12
 * Prizes: $0
