@@ -16,6 +16,14 @@
 * Prizes: $120
 * ![master](http://i.imgur.com/P1sxEnN.png) ![dk](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/16px-Flag_of_Denmark.svg.png) Goat,  ![uk](http://i.imgur.com/Puzr2vd.png) Happy
 
+**[June 2021, Shattered Paradise Cup #1](https://challonge.com/5aqkmp0u)**
+* Support: Odourless
+* Version: SP-Release-20210409
+* Cast: [Kaution](https://www.twitch.tv/thekaution) [Youtube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g)
+* Players: 12
+* Prizes: $0
+* ![gold](http://i.imgur.com/P1sxEnN.png) ![lt](https://i.imgur.com/HT36nhQ.png) Punsho
+
 **[RA - December 2020-April 2021, 1v1 Red Alert Global League (RAGL) Season 10](http://ragl.org/)**
 * Support: .1, Happy, anjew
 * Versions: playtest-20201213, playtest-20210131, release-20210321
