@@ -158,7 +158,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Specify interaction bounds relative to the mod tile size. [[#19174](https://github.com/OpenRA/OpenRA/pull/19174)]
 * Trait Changes:
    * `ActorSpawnManager`: Added random range support to `SpawnInterval`. [[#18794](https://github.com/OpenRA/OpenRA/pull/18794)]
-   * `Carryall`: Added `InitialActor` property for default cargo. [[#19068](https://github.com/OpenRA/OpenRA/pull/19068)]
+   * `Carryall`: Added `InitialActor` property for default cargo. [[#19068](https://github.com/OpenRA/OpenRA/pull/19068), [#19620](https://github.com/OpenRA/OpenRA/pull/19620)]
    * `Chronoshiftable`: Restrict trait to `Mobile` and `Husk` actors. [[#19243](https://github.com/OpenRA/OpenRA/pull/19243)]
    * `GrantConditionWhileAiming`: Fixed that condition wasn't revoked after attack stopped for non-turreted actors. [[#19215](https://github.com/OpenRA/OpenRA/pull/19215)]
    * `SmokeTrailWhenDamaged`: Trait has been removed. Use `LeavesTrails` instead. [[#19152](https://github.com/OpenRA/OpenRA/pull/19152)]
