@@ -8,7 +8,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed map-player bots not working on dedicated servers. [[#19418](https://github.com/OpenRA/OpenRA/pull/19418)]
 * Fixed custom map previews failing to load on the multiplayer server list. [[#19322](https://github.com/OpenRA/OpenRA/pull/19322)]
 * Fixed aircraft not dropping targets when all valid weapons are out of ammo. [[#18511](https://github.com/OpenRA/OpenRA/pull/18511)]
-* Fixed aircraft not dropping targets when all valid weapons are out of ammo. [[#19596](https://github.com/OpenRA/OpenRA/pull/19596)]
+* Fixed weather particle physics. [[#19596](https://github.com/OpenRA/OpenRA/pull/19596)]
 * Fixed crashes related to special unicode character and Lua scripting. [[#19160](https://github.com/OpenRA/OpenRA/pull/19160)]
 * Fixed a rare crash if a unit is killed while collecting a level-up crate. [[#19305](https://github.com/OpenRA/OpenRA/pull/19305)]
 * Fixed Move jumpy-ness and occasional facing mismatch. [[#19220](https://github.com/OpenRA/OpenRA/pull/19220), [#19349](https://github.com/OpenRA/OpenRA/pull/19349)]
