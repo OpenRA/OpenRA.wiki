@@ -97,6 +97,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a lint check for trait placement on hardcoded actor names. [[#19239](https://github.com/OpenRA/OpenRA/pull/19239)]
 * Added a lint check for invalid tile definitions. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
 * Added a lint check for invalid mouse cursor definitions. [[#17933](https://github.com/OpenRA/OpenRA/pull/17933), [#19351](https://github.com/OpenRA/OpenRA/pull/19351), [#19388](https://github.com/OpenRA/OpenRA/pull/19388)]
+* Added terrain orientation support for Mobile. [[#19569](https://github.com/OpenRA/OpenRA/pull/19569)]
 * Added multi-sheet/palette rendering to TerrainSpriteLayer. [[#18982](https://github.com/OpenRA/OpenRA/pull/18982)]
 * Added alpha support to TerrainSpriteLayer. [[#19172](https://github.com/OpenRA/OpenRA/pull/19172)]
 * Added support for displaying voxels in the asset browser. [[#17803](https://github.com/OpenRA/OpenRA/pull/17803)]
