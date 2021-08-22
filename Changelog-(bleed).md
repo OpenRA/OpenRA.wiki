@@ -83,7 +83,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed invalid tiles being saved to disk. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
 * Added an unbuildable area overlay to the editor. [[#18434](https://github.com/OpenRA/OpenRA/pull/18434), [#19469](https://github.com/OpenRA/OpenRA/pull/19469)]
 * Added an error message when saving a map that exceeds the maximum player limit. [[#18781](https://github.com/OpenRA/OpenRA/pull/18781)]
-* Copy/paste will no longer clear brush each paste. [[#19508](https://github.com/OpenRA/OpenRA/pull/19508)]
+* Copy/paste will no longer clear brush each paste. [[#19508](https://github.com/OpenRA/OpenRA/pull/19508), [#19624](https://github.com/OpenRA/OpenRA/pull/19624)]
 
 **Engine and Modding**
 
