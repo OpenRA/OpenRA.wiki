@@ -23,6 +23,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
 * Added option to hide UI feedback messages from the in-game chat. [[#18905](https://github.com/OpenRA/OpenRA/pull/18905)]
 * Improved tooltip display for long map names in the server list, lobby and map chooser. [[#19544](https://github.com/OpenRA/OpenRA/pull/19544), [#19543](https://github.com/OpenRA/OpenRA/pull/19543)]
+* Polished the spectator UI for mission replays and multiplayer missions. [[#19635](https://github.com/OpenRA/OpenRA/pull/19635)]
 * Changed harvesters to only search for refineries when needing to unload. [[#18586](https://github.com/OpenRA/OpenRA/pull/18586)]
 * Changed force setting a rallypoint to changing the closest production building to Primary. [[#19493](https://github.com/OpenRA/OpenRA/pull/19493)]
 * Removed unnecessary chrome yaml declarations. [[#18436](https://github.com/OpenRA/OpenRA/pull/18436)]
