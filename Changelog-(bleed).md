@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General improvements**
 
 * Fixed map-player bots not working on dedicated servers. [[#19418](https://github.com/OpenRA/OpenRA/pull/19418)]
+* Fixed player color in the introduction panel not getting applied. [[#19631](https://github.com/OpenRA/OpenRA/pull/19631)]
 * Fixed custom map previews failing to load on the multiplayer server list. [[#19322](https://github.com/OpenRA/OpenRA/pull/19322)]
 * Fixed aircraft not dropping targets when all valid weapons are out of ammo. [[#18511](https://github.com/OpenRA/OpenRA/pull/18511)]
 * Fixed weather particle physics. [[#19596](https://github.com/OpenRA/OpenRA/pull/19596)]
