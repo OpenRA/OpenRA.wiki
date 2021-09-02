@@ -10,7 +10,7 @@ Existing upgrade sources include:
   * Crates, via the `GrantExternalConditionCrateAction` crate effect.
   * Proximity to another actor, via the `ProximityExternalCondition` trait on the source actor.
   * Deploying, via the `GrantConditionOnDeploy` trait.
-* The `ConditionManager` trait on each actor tracks these events and then notifies the traits consuming conditions.  There is also a `GrantConditionOnPrerequisiteManager` trait that must be included on the player actor if you wish to use `GrantConditionOnPrerequisite` sources.
+* Each actor tracks these events and then notifies the traits consuming conditions.  There is also a `GrantConditionOnPrerequisiteManager` trait that must be included on the player actor if you wish to use `GrantConditionOnPrerequisite` sources.
 * Consumers respond to these events and activate additional functionality or apply attribute modifiers.  Traits that define a `RequiresCondition` property (see our [Trait Documentation](https://github.com/OpenRA/OpenRA/wiki/Traits)) can can be enabled or disabled using a condition expression.  The simplest condition expressions are boolean equations that combine condition variables with `&&` (and) or `||` (or).
 
 ### Examples
