@@ -28,6 +28,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Polished the spectator UI for mission replays and multiplayer missions. [[#19635](https://github.com/OpenRA/OpenRA/pull/19635)]
 * Changed harvesters to only search for refineries when needing to unload. [[#18586](https://github.com/OpenRA/OpenRA/pull/18586)]
 * Changed force setting a rallypoint to changing the closest production building to Primary. [[#19493](https://github.com/OpenRA/OpenRA/pull/19493)]
+* Changed the default game name to `player's game`. [[#19626](https://github.com/OpenRA/OpenRA/pull/19626)]
 * Removed unnecessary chrome yaml declarations. [[#18436](https://github.com/OpenRA/OpenRA/pull/18436)]
 * Removed global fallback to software cursors on error in favor of per-cursor fallback. [[#19387](https://github.com/OpenRA/OpenRA/pull/19387), [#19590](https://github.com/OpenRA/OpenRA/pull/19590)]
 * Removed superfluous tooltips from dummy actors. [[#19440](https://github.com/OpenRA/OpenRA/pull/19440)]
