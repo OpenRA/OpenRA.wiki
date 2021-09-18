@@ -20,6 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed inconsistencies with text fields yielding keyboard focus when pressing `esc`. [[#19484](https://github.com/OpenRA/OpenRA/pull/19484)]
 * Fixed `LockHandicap` having no effect. [[#19462](https://github.com/OpenRA/OpenRA/pull/19462)]
 * Fixed icons on KDE environments. [[#19553](https://github.com/OpenRA/OpenRA/pull/19553)]
+* Fixed multiplayer servers lingering on the public game list after they have shut down. [[#19627](https://github.com/OpenRA/OpenRA/pull/19627)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
