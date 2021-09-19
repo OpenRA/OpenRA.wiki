@@ -121,6 +121,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added disabled HitShape rendering to the "Show Combat Geometry" debug rendering. [[#19467](https://github.com/OpenRA/OpenRA/pull/19467)]
 * Added support for specifying the type and amount of resources destroyed by `DestroyResourceWarhead`. [[#18795](https://github.com/OpenRA/OpenRA/pull/18795)]
 * Added support for TS-style tinted target flashes. [[#19479](https://github.com/OpenRA/OpenRA/pull/19479)]
+* Added support for mod defined application titles. [[#19533](https://github.com/OpenRA/OpenRA/pull/19533)]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610)]
 * Fixed bogus `SpriteFrameType` channel handling. [[#18938](https://github.com/OpenRA/OpenRA/pull/18938), [#18990](https://github.com/OpenRA/OpenRA/pull/18990)]
 * Fixed several depth buffer issues. [[#19561](https://github.com/OpenRA/OpenRA/pull/19561), [#19622](https://github.com/OpenRA/OpenRA/pull/19622)]
