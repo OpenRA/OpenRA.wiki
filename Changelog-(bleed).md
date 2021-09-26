@@ -190,8 +190,5 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added `GrantConditionOnTileSet` trait and applied it to igloos in RA and TD. [[#19502](https://github.com/OpenRA/OpenRA/pull/19502)]
 
 **Packaging**
-
-* Changed script to remove rcedit after building windows packages. [[#19293](https://github.com/OpenRA/OpenRA/pull/19293)]
-* Changed the Makefile to use .NET 5. [[#19389](https://github.com/OpenRA/OpenRA/pull/19389)]
-* Switched release packages to .NET 5. [[#18947](https://github.com/OpenRA/OpenRA/pull/18947), [#17989](https://github.com/OpenRA/OpenRA/pull/17989), [#18955](https://github.com/OpenRA/OpenRA/pull/18955), [#19045](https://github.com/OpenRA/OpenRA/pull/19045), [#19026](https://github.com/OpenRA/OpenRA/pull/19026), [#19225](https://github.com/OpenRA/OpenRA/pull/19225), [#19325](https://github.com/OpenRA/OpenRA/pull/19325), [#19379](https://github.com/OpenRA/OpenRA/pull/19379), [#19389](https://github.com/OpenRA/OpenRA/pull/19389)]
+* Changed toolchain and release packages to use .NET 5 by default. [[#18947](https://github.com/OpenRA/OpenRA/pull/18947), [#17989](https://github.com/OpenRA/OpenRA/pull/17989), [#18955](https://github.com/OpenRA/OpenRA/pull/18955), [#19045](https://github.com/OpenRA/OpenRA/pull/19045), [#19026](https://github.com/OpenRA/OpenRA/pull/19026), [#19225](https://github.com/OpenRA/OpenRA/pull/19225), [#19293](https://github.com/OpenRA/OpenRA/pull/19293), [#19325](https://github.com/OpenRA/OpenRA/pull/19325), [#19379](https://github.com/OpenRA/OpenRA/pull/19379), [#19389](https://github.com/OpenRA/OpenRA/pull/19389)]
 * Fixed several issues with the macOS compatibility build. [[#19539](https://github.com/OpenRA/OpenRA/pull/19539)]
