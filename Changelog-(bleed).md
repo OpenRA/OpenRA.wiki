@@ -139,6 +139,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed duplicate Actor ID detection in the map editor. [[#19530](https://github.com/OpenRA/OpenRA/pull/19530)]
 * Fixed an edge case where the wrong sheet may be mapped to a depth sprite. [[#19563](https://github.com/OpenRA/OpenRA/pull/19563)]
 * Fixed formatting issues in the trait/Lua/weapon documentation outputs. [[#19403](https://github.com/OpenRA/OpenRA/pull/19403), [#19664](https://github.com/OpenRA/OpenRA/pull/19664)]
+* Fixed a crash when a capturable actor replaces itself with a non-capturable actor while being captured. [[#19617](https://github.com/OpenRA/OpenRA/pull/19617)]
 * Significantly overhauled map resources and rendering. [[#19059](https://github.com/OpenRA/OpenRA/pull/19059), [#19080](https://github.com/OpenRA/OpenRA/pull/19080), [#19090](https://github.com/OpenRA/OpenRA/pull/19090), [#19321](https://github.com/OpenRA/OpenRA/pull/19321), [#19656](https://github.com/OpenRA/OpenRA/pull/19656)]
 * Replaced hardcoded tilesets with mod-defined tileset loaders. [[#18728](https://github.com/OpenRA/OpenRA/pull/18728)]
 * Replaced custom placement preview palettes with explicit alpha values. [[#18942](https://github.com/OpenRA/OpenRA/pull/18942)]
