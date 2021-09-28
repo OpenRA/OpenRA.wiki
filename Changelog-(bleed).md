@@ -157,6 +157,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved UPnP port-forwarding behaviour. [[#19021](https://github.com/OpenRA/OpenRA/pull/19021), [#19114](https://github.com/OpenRA/OpenRA/pull/19114)]
 * Improved handling of game speed options. [[#19297](https://github.com/OpenRA/OpenRA/pull/19297)]
 * Improved minimap creation. [[#19572](https://github.com/OpenRA/OpenRA/pull/19572)]
+* Improved the `launch-game.sh` zenity mod selector. [[#19703](https://github.com/OpenRA/OpenRA/pull/19703)]
 * Removed unused code from .aud reader. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911)]
 * Removed the incomplete MiniYaml based translation system. [[#18959](https://github.com/OpenRA/OpenRA/pull/18959)]
 * Removed requirement for a palette to be defined for 32bpp assets. [[#19445](https://github.com/OpenRA/OpenRA/pull/19445), [#19476](https://github.com/OpenRA/OpenRA/pull/19476)]
