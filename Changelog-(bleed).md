@@ -19,6 +19,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that server could freeze under certain circumstances. [[#19429](https://github.com/OpenRA/OpenRA/pull/19429)]
 * Fixed inconsistencies with text fields yielding keyboard focus when pressing `esc`. [[#19484](https://github.com/OpenRA/OpenRA/pull/19484)]
 * Fixed `LockHandicap` having no effect. [[#19462](https://github.com/OpenRA/OpenRA/pull/19462)]
+* Fixed sound bug. [[#19660](https://github.com/OpenRA/OpenRA/pull/19660)]
 * Fixed icons on KDE environments. [[#19553](https://github.com/OpenRA/OpenRA/pull/19553)]
 * Fixed multiplayer servers lingering on the public game list after they have shut down. [[#19627](https://github.com/OpenRA/OpenRA/pull/19627)]
 * Fixed renderer initialization failing on OSX Catalina 10.15.7. [[#19675](https://github.com/OpenRA/OpenRA/pull/19675), [#19698](https://github.com/OpenRA/OpenRA/pull/19698)]
