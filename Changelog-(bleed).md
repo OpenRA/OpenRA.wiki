@@ -81,6 +81,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Dune 2000**
 
+* Fixed a crash if a Carryall is killed at the same instant it is unloading. [[#19587](https://github.com/OpenRA/OpenRA/pull/19587)]
 * Fixed a script error in Harkonnen 08. [[#19344](https://github.com/OpenRA/OpenRA/pull/19344)]
 * Fixed visual glitches on several buildings. [[#19409](https://github.com/OpenRA/OpenRA/pull/19409), [#19439](https://github.com/OpenRA/OpenRA/pull/19439)]
 * Fixed the impact sound of the Devastator's warhead. [[#19411](https://github.com/OpenRA/OpenRA/pull/19411)]
