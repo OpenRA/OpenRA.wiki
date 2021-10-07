@@ -131,7 +131,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for specifying the type and amount of resources destroyed by `DestroyResourceWarhead`. [[#18795](https://github.com/OpenRA/OpenRA/pull/18795)]
 * Added support for TS-style tinted target flashes. [[#19479](https://github.com/OpenRA/OpenRA/pull/19479)]
 * Added support for mod defined application titles. [[#19533](https://github.com/OpenRA/OpenRA/pull/19533)]
-* Added support for having the Discord Rich Presence button link to a website. [[#19676](https://github.com/OpenRA/OpenRA/pull/19676)]
+* Added support for having the Discord Rich Presence button link to a website. [[#19676](https://github.com/OpenRA/OpenRA/pull/19676), [#19719](https://github.com/OpenRA/OpenRA/pull/19719)]
 * Added support for twinkle effects on resources. [[#18711](https://github.com/OpenRA/OpenRA/pull/18711)]
 * Added logging for exceptions when the server list query fails. [[#19628](https://github.com/OpenRA/OpenRA/pull/19628)]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610)]
