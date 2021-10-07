@@ -48,9 +48,14 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * **[[Contributing]]** - Detailed guide on how to contribute to the project
   * [[Reviewing]]
 * **[[Compiling]]** - How to setup your development environment
-* [[Hacking]] - Understand the organisation of the source code
 * [[Branches and Releases]] - Source code organisation and schedules
 * [License](https://github.com/OpenRA/OpenRA/blob/bleed/COPYING) - Legal blurb about Free/Libre Open Source Software
+* [[Coding Standard]] - please follow those when contributing patches
+* [[Playtest or Release Checklist]] - how to fire up the build server and quality assurance
+
+### Architecture and Notes
+
+* [[Hacking]] - Understand the organisation of the source code and some architecture notes
 * [[Mod manifest]] - Structure and meaning of `mod.yaml` entries
 * [[Sequences]] Introduction and Initialization - How to define sprite animation sequences
 * [[Palettes and Remaps]] - How player colors are applied to sprites
@@ -60,8 +65,9 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * **[[Map scripting]]** - How to write mission scripts in Lua
   * [[Lua API]] and [[Lua API (playtest)]]
 * [[Veterancy]] - How the unit promotion system works
-* [[Coding Standard]] - please follow those when contributing patches
-* [[Playtest or Release Checklist]] - how to fire up the build server and quality assurance
+
+### Other Topics
+
 * [[Reverse Engineering]] - Documentation on Westwood game files
 * [[Translation]] - Localisation
 * [[Glossary]] - Abbreviations and developer slang explained
