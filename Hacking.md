@@ -55,3 +55,4 @@ Other things we probably want to put in here:
 - Trait inheritance (and the magicness of ^ActorType)
 - Removing inherited traits (prepend `-` to the trait name)
 - Multiple instances of a trait (`@` and all subsequent characters are ignored for the purposes of looking up the trait).
+- Notes on networking and distributed state simulation (see OpenRA.Game/Network/OrderManager.cs, SyncReport.cs)
