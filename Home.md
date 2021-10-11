@@ -17,11 +17,11 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [Master Server Stats](https://activity.openra.net/) - Player activity graphs
 * [API Reference](https://docs.openra.net) - Documentation for modders [![Documentation Status](https://readthedocs.org/projects/openra/badge/?version=latest)](https://docs.openra.net/en/latest/?badge=latest)
 * [OpenRA - Resources](https://resource.openra.net) - Exchange units, maps and replays
-* IRC: [#openra](irc://chat.freenode.net/openra) on freenode ([webchat](https://kiwiirc.com/client/irc.freenode.org/openra/))
+* IRC: [#openra](ircs://irc.libera.chat:6697/openra) on Libera.Chat ([webchat](https://web.libera.chat/#openra))
 * Mumble Server:
   * Can be found in public server list under _Europe -> Germany -> [64H] Multiplayer_
   * Also under direct address: _64h.mine.nu_ or _mumble.openra.net_ (Port: 64738)
-* [Official Community Discord server](https://discord.openra.net) ![Discord Badge](https://discordapp.com/api/guilds/153649279762694144/widget.png)
+* [Official Community Discord server](https://discord.openra.net) ![Shield](https://img.shields.io/discord/153649279762694144)
 * [Forums](https://forum.openra.net) - Bulletin Board
 * [Game Replays](https://www.gamereplays.org/openra/)
 * [Tournament/League Replays](http://64h.mine.nu:5534/mIRROR/ora_replays/)
