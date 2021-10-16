@@ -1,3 +1,11 @@
+**[RA - October-December 2021, 1v1 Red Alert Global League (RAGL) Season 11](http://ragl.org/)**
+* Support: .1, TTTPPP, anjew
+* Versions: release-20210321
+* Maps: [Dirge [RAGL-11]](https://resource.openra.net/maps/44337/), [Discovery [RAGL-11]](https://resource.openra.net/maps/44277/), [Kosovo 1v1 [RAGL-11]](https://resource.openra.net/maps/44278/), [Moonopoly [RAGL-11]](https://resource.openra.net/maps/44279/), [Myriad [RAGL-11]](https://resource.openra.net/maps/44280/), [Pity Light [RAGL-11]](https://resource.openra.net/maps/44281/), [Scorched Earth [RAGL-11]](https://resource.openra.net/maps/44282/), [Spearhead [RAGL-11]](https://resource.openra.net/maps/44283/), [The Great Divide [RAGL-11]](https://resource.openra.net/maps/44284/), [Timorous Expansions 2 [RAGL-11]](https://resource.openra.net/maps/44285/), [Twin Observatories [RAGL-11]](https://resource.openra.net/maps/44286/), [Yukon Territory [RAGL-11]](https://resource.openra.net/maps/44287/)
+* Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution))
+* Players: 33
+* Prizes: $1600
+
 **[The Dark Tournament V](https://forum.openra.net/viewtopic.php?f=85&t=21437)**
 * Support: Pinkthoth
 * Version: release-20200503
