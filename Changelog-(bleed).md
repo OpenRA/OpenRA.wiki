@@ -43,7 +43,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Overhauled player color logic. [[#19335](https://github.com/OpenRA/OpenRA/pull/19335)], [[#19474](https://github.com/OpenRA/OpenRA/pull/19474), [#19497](https://github.com/OpenRA/OpenRA/pull/19497)]
 * Unified debug slash command names. [[#19414](https://github.com/OpenRA/OpenRA/pull/19414)], [[#19597](https://github.com/OpenRA/OpenRA/pull/19597)]
 * Added templates for up to five ingame menu tabs. [[#19490](https://github.com/OpenRA/OpenRA/pull/19490)]
-* Disabled chat for the first 5s (configurable) after joining a server. [[#19486](https://github.com/OpenRA/OpenRA/pull/19486)], [[#19486](https://github.com/OpenRA/OpenRA/pull/19486)]
+* Disabled chat for the first 5s (configurable) after joining a server. [[#19486](https://github.com/OpenRA/OpenRA/pull/19486)], [[#19754](https://github.com/OpenRA/OpenRA/pull/19754)]
 * Reworded lobby option tooltips to consider both disabled and enabled states. [[#19754](https://github.com/OpenRA/OpenRA/pull/19754)]
 
 **Red Alert**
