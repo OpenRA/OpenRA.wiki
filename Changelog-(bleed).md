@@ -55,7 +55,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed Phase Transports not uncloaking while unloading [[#19659](https://github.com/OpenRA/OpenRA/pull/19659)]
 * Fixed a typo in the briefing of the first ant mission. [[#19702](https://github.com/OpenRA/OpenRA/pull/19702)]
 * Fixed issues on the Europe map. [[#19742](https://github.com/OpenRA/OpenRA/pull/19742)]
-* Added missions Allies 05b and 05c. [[#19119](https://github.com/OpenRA/OpenRA/pull/19119), [#19155](https://github.com/OpenRA/OpenRA/pull/19155)]
+* Added missions Allies 05b, 05c and 10a. [[#19119](https://github.com/OpenRA/OpenRA/pull/19119), [#19155](https://github.com/OpenRA/OpenRA/pull/19155), [#19336](https://github.com/OpenRA/OpenRA/pull/19336)]
 * Added missions Soviet 10, 11a and 11b. [[#19158](https://github.com/OpenRA/OpenRA/pull/19158), [#19165](https://github.com/OpenRA/OpenRA/pull/19165), [#19191](https://github.com/OpenRA/OpenRA/pull/19191)]
 * Added Counterstrike mission `Fall of Greece 2: Evacuation`. [[#19179](https://github.com/OpenRA/OpenRA/pull/19179)]
 * Added Counterstrike mission `Siberian Conflict 3: Wasteland`. [[#18997](https://github.com/OpenRA/OpenRA/pull/18997)]
