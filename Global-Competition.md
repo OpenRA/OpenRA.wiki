@@ -6,6 +6,15 @@
 * Players: 33
 * Prizes: $1600
 
+**[Open League](https://forum.openra.net/viewtopic.php?f=85&t=21482)**
+* Support: Kaution, Orb, Pinkthoth, N/a, Netnazgul, tttppp
+* Version: release-20200503
+* Maps: https://resource.openra.net/search/[OLv10]
+* Cast: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution))
+* Players: 8
+* Prizes: $3255
+* ![master](http://i.imgur.com/P1sxEnN.png) ![de](http://i.imgur.com/dyFFjKj.png) Dang_shot
+
 **[The Dark Tournament V](https://forum.openra.net/viewtopic.php?f=85&t=21437)**
 * Support: Pinkthoth
 * Version: release-20200503
