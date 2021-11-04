@@ -24,6 +24,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed multiplayer servers lingering on the public game list after they have shut down. [[#19627](https://github.com/OpenRA/OpenRA/pull/19627)]
 * Fixed renderer initialization failing on OSX Catalina 10.15.7. [[#19675](https://github.com/OpenRA/OpenRA/pull/19675), [#19698](https://github.com/OpenRA/OpenRA/pull/19698)]
 * Fixed kill statistics including walls and non-player actors. [[#19773](https://github.com/OpenRA/OpenRA/pull/19773)]
+* Fixed the default production scaling with multiple production buildings not providing a linear production speed-up. [[#19791](https://github.com/OpenRA/OpenRA/pull/19791)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
