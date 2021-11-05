@@ -99,5 +99,5 @@ OpenRA uses among others the <kbd>ALT</kbd> key for some hotkeys. This can confl
 
 - Gnome: You can use the GnomeTweakTool to modify the default window action key. Open the tool and go to "Windows -> Window Action Key" and set it to "Super" or disable it.
 - Cinnamon: Go to "Windows -> Behavior -> Special key to move and resize windows". After setting that to "Disabled" the <kbd>ALT</kbd> key should work properly in OpenRA.
-- KDE: Go to "System settings > Window behaviour > Window behaviour (again) > Window actions tab". Set the modifier key to meta to disable window dragging when holding down <kbd>ALT</kbd> while left-clicking.
+- KDE: Open the "System Settings" and go to "Window Management > Window Behavior > Window Actions tab". In the "Inner Window, Tilebar and..." panel, set the modifier key to Meta to disable window effect when holding down <kbd>ALT</kbd>.
 - OpenBox: Users reported that this StackOverflow [answer](https://stackoverflow.com/a/29200453) has helped them.
