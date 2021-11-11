@@ -144,6 +144,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for having the Discord Rich Presence button link to a website. [[#19676](https://github.com/OpenRA/OpenRA/pull/19676), [#19719](https://github.com/OpenRA/OpenRA/pull/19719)]
 * Added support for twinkle effects on resources. [[#18711](https://github.com/OpenRA/OpenRA/pull/18711)]
 * Added logging for exceptions when the server list query fails. [[#19628](https://github.com/OpenRA/OpenRA/pull/19628)]
+* Added support for gapless looping music. [[#19629](https://github.com/OpenRA/OpenRA/pull/19629)]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610)]
 * Fixed bogus `SpriteFrameType` channel handling. [[#18938](https://github.com/OpenRA/OpenRA/pull/18938), [#18990](https://github.com/OpenRA/OpenRA/pull/18990)]
 * Fixed several depth buffer issues. [[#19561](https://github.com/OpenRA/OpenRA/pull/19561), [#19622](https://github.com/OpenRA/OpenRA/pull/19622)]
