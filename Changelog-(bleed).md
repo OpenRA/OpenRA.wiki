@@ -28,7 +28,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
-* Added option to hide UI feedback messages from the in-game chat. [[#18905](https://github.com/OpenRA/OpenRA/pull/18905)]
+* Added option to hide UI feedback messages from the in-game chat. [[#18905](https://github.com/OpenRA/OpenRA/pull/18905)] [[#19794](https://github.com/OpenRA/OpenRA/pull/19794)]
 * Added a panel displaying the lobby options to the ingame menu. [[#19461](https://github.com/OpenRA/OpenRA/pull/19461)]
 * Added transient notifications to the bottom left of the screen. [[#19458](https://github.com/OpenRA/OpenRA/pull/19458)]
 * Improved tooltip display for long map names in the server list, lobby and map chooser. [[#19544](https://github.com/OpenRA/OpenRA/pull/19544), [#19543](https://github.com/OpenRA/OpenRA/pull/19543)]
