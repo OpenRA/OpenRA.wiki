@@ -88,6 +88,14 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed the in-game chat to be styled with faction colors. [[#19488](https://github.com/OpenRA/OpenRA/pull/19488), [#19501](https://github.com/OpenRA/OpenRA/pull/19501), [#19503](https://github.com/OpenRA/OpenRA/pull/19503)]
 * Removed the unused multi-directional landing craft. [[#19153](https://github.com/OpenRA/OpenRA/pull/19153)]
 * Removed 'Civilian killed' EVA notification. [[#19285](https://github.com/OpenRA/OpenRA/pull/19285)]
+* Balance changes [[#19778](https://github.com/OpenRA/OpenRA/pull/19778)]
+  * Orca: Health changed from 9000 to 10000; AA missile speed increased from 298 to 341.
+  * Apache: AA damage vs Light armor increased from 50% to 55%; reload count increased from 1 to 2, and reload delay increased from 40 to 70.
+  * Artillery: Damage vs Wood armor decreased from 120% to 100%
+  * Stealth Tank: CloakDelay decreased from 90 to 85.
+  * Guard Tower: Power consumption increased from 10 to 20.
+  * Advanced Guard Tower: Burst increased from 1 to 2; BurstDelays set to 8; ReloadDelay increased from 15 to 30
+  * Hand of Nod: Backup exit added.
 
 **Dune 2000**
 
