@@ -26,6 +26,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed kill statistics including walls and non-player actors. [[#19773](https://github.com/OpenRA/OpenRA/pull/19773)]
 * Fixed the default production scaling with multiple production buildings not providing a linear production speed-up. [[#19791](https://github.com/OpenRA/OpenRA/pull/19791)]
 * Fixed a crash when exits of dead buildings were determined. [[#19709](https://github.com/OpenRA/OpenRA/pull/19709)]
+* Fixed end game chat not yielding keyboard focus. [[#19722](https://github.com/OpenRA/OpenRA/pull/19722)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
