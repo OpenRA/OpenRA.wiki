@@ -75,6 +75,21 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed Technicians to have their own selection class. [[#19251](https://github.com/OpenRA/OpenRA/pull/19251)]
 * Changed unit speeds to account for movement code fix. [[#19348](https://github.com/OpenRA/OpenRA/pull/19348)]
 * Lowered selection priority of Thief. [[#19301](https://github.com/OpenRA/OpenRA/pull/19301)]
+* Balance changes [[#19792](https://github.com/OpenRA/OpenRA/pull/19792)]
+  * Longbow anti-ground reload delay 34 (up from 30), burst delay 10 (up from 7)
+  * Longbow anti-ground reload delay 34 (up from 30), burst delay 10 (up from 7)
+  * Radar Dome cost 1500 (down from 1800)
+  * Ranger speed 160 (down from 170), vision 7c0 (down from 8c0)
+  * Tanya cost 1500 (up from 1200)
+  * Dog chew time 20 (down from 45)
+  * Dog jump 3c0 (up from 2c0)
+  * Iron Curtain duration is 400 ticks (down from 500)
+  * SAM missile max range 11c0 (up from 9c0)
+  * Husks are restored with 15% health (down from 25%)
+  * Demo truck health 2800 (down from 5000), speed 75 (down from 85)
+  * Mine health 5000 (down from 10000)
+  * Parabombs come from a single badger (down from 3), with health 40000 (up from 30000) and 10 bombs (up from 5)
+    * Each bomb has range 6c0 (up from 3c0), fall speed 50 (up from 40), spread 1000 (up from 768), damage vs none 40 (up from 30) and vs wood 60 (up from 30)
 
 **Tiberian Dawn**
 
