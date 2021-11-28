@@ -28,6 +28,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when exits of dead buildings were determined. [[#19709](https://github.com/OpenRA/OpenRA/pull/19709)]
 * Fixed end game chat not yielding keyboard focus. [[#19722](https://github.com/OpenRA/OpenRA/pull/19722)]
 * Fixed `Launch.Map` not accepting map names. [[#19602](https://github.com/OpenRA/OpenRA/pull/19602)]
+* Fixed launch scripts not running from other working directories. [[#19799](https://github.com/OpenRA/OpenRA/pull/19799)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
