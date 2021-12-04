@@ -2,7 +2,7 @@
 * Support: .1, TTTPPP, anjew
 * Versions: release-20210321
 * Maps: [Dirge [RAGL-11]](https://resource.openra.net/maps/44337/), [Discovery [RAGL-11]](https://resource.openra.net/maps/44277/), [Kosovo 1v1 [RAGL-11]](https://resource.openra.net/maps/44278/), [Moonopoly [RAGL-11]](https://resource.openra.net/maps/44279/), [Myriad [RAGL-11]](https://resource.openra.net/maps/44280/), [Pity Light [RAGL-11]](https://resource.openra.net/maps/44281/), [Scorched Earth [RAGL-11]](https://resource.openra.net/maps/44282/), [Spearhead [RAGL-11]](https://resource.openra.net/maps/44283/), [The Great Divide [RAGL-11]](https://resource.openra.net/maps/44284/), [Timorous Expansions 2 [RAGL-11]](https://resource.openra.net/maps/44285/), [Twin Observatories [RAGL-11]](https://resource.openra.net/maps/44286/), [Yukon Territory [RAGL-11]](https://resource.openra.net/maps/44287/)
-* Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution))
+* Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution)), ZxGanon ([Twitch](https://www.twitch.tv/zxganon)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001))
 * Players: 33
 * Prizes: $1600
 
@@ -45,7 +45,7 @@
 * Support: .1, Happy, anjew
 * Versions: playtest-20201213, playtest-20210131, release-20210321
 * Maps: [Amsterdamned[RAGL-X]](https://resource.openra.net/maps/39927/), [Annihilate[RAGL-X]](https://resource.openra.net/maps/39928/), [Behind The Curtain[RAGL-X]](https://resource.openra.net/maps/39929/), [Darkside Aftermath[RAGL-X]](https://resource.openra.net/maps/39930/), [Devils Marsh[RAGL-X]](https://resource.openra.net/maps/39931/), [Mounds[RAGL-X]](https://resource.openra.net/maps/39932/), [Nomad[RAGL-X]](https://resource.openra.net/maps/39933/), [Off My Lawn, Punks ![RAGL-X]](https://resource.openra.net/maps/39934/), [Pitfight[RAGL-X]](https://resource.openra.net/maps/39935/), [Polemos[RAGL-X]](https://resource.openra.net/maps/39936/), [Timian[RAGL-X]](https://resource.openra.net/maps/39937/), [Winding Woods[RAGL-X]](https://resource.openra.net/maps/39938/),
-* Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution)), [FiveAces](https://www.youtube.com/channel/UClQOALAB4bjaO_Q82G03wUg)
+* Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution)), [FiveAces](https://www.youtube.com/channel/UClQOALAB4bjaO_Q82G03wUg), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001)
 * Players: 37
 * Prizes: $260
 * ![master](http://i.imgur.com/P1sxEnN.png) ![dk](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/16px-Flag_of_Denmark.svg.png) Goat
