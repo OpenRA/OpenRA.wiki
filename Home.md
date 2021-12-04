@@ -31,7 +31,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [OpenRA 1v1 Ladder](http://oraladder.net/)
 
 ### Status
-* [OpenHub Code Metrics](https://www.openhub.net/p/openra) ![OpenHub badge](https://www.openhub.net/p/openra/widgets/project_thin_badge?format=gif&ref=Thin+badge)
+* [OpenHub Code Metrics](https://www.openhub.net/p/openra)
 * [GitHub Actions](https://github.com/OpenRA/OpenRA/actions) ![Continuous Integration](https://github.com/OpenRA/OpenRA/workflows/Continuous%20Integration/badge.svg)
 
 ## Guides
