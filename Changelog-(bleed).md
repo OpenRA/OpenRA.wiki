@@ -31,6 +31,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed launch scripts not running from other working directories. [[#19799](https://github.com/OpenRA/OpenRA/pull/19799)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
+* Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831)]
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
 * Added option to hide UI feedback messages from the in-game chat. [[#18905](https://github.com/OpenRA/OpenRA/pull/18905)] [[#19794](https://github.com/OpenRA/OpenRA/pull/19794)]
 * Added a panel displaying the lobby options to the ingame menu. [[#19461](https://github.com/OpenRA/OpenRA/pull/19461)]
