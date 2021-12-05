@@ -176,6 +176,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added logging for exceptions when the server list query fails. [[#19628](https://github.com/OpenRA/OpenRA/pull/19628)]
 * Added support for gapless looping music. [[#19629](https://github.com/OpenRA/OpenRA/pull/19629)]
 * Added an `EngineCreditsFile` overwrite option to `mod.yaml`. [[#19739](https://github.com/OpenRA/OpenRA/pull/19739)]
+* Fixed various spelling errors. [[#19839](https://github.com/OpenRA/OpenRA/pull/19839)]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610)]
 * Fixed bogus `SpriteFrameType` channel handling. [[#18938](https://github.com/OpenRA/OpenRA/pull/18938), [#18990](https://github.com/OpenRA/OpenRA/pull/18990)]
 * Fixed several depth buffer issues. [[#19561](https://github.com/OpenRA/OpenRA/pull/19561), [#19622](https://github.com/OpenRA/OpenRA/pull/19622)]
