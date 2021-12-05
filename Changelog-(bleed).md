@@ -220,6 +220,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed style rules to not highlight missing braces for oneliners in VSCode. [[#19058](https://github.com/OpenRA/OpenRA/pull/19058)]
 * Changed to use pattern matching. [[#19018](https://github.com/OpenRA/OpenRA/pull/19018), [#19200](https://github.com/OpenRA/OpenRA/pull/19200)]
 * Changed BuildingInfluence to track overlapping buildings in the same cell. [[#19294](https://github.com/OpenRA/OpenRA/pull/19294)]
+* Changed SupportPower descriptors. [[#19669](https://github.com/OpenRA/OpenRA/pull/19669)]
 * Moved sprite scaling support from RenderSprites to Sequences. [[#18986](https://github.com/OpenRA/OpenRA/pull/18986)]
 * Moved Text notification handling from Game to its own class. [[#19436](https://github.com/OpenRA/OpenRA/pull/19436)]
 * Moved a using into the Mono specific code path. [[#19796](https://github.com/OpenRA/OpenRA/pull/19796)]
