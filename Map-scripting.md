@@ -5,11 +5,18 @@ A basic guide to Lua can be found on the [`Programming in Lua (first edition)`](
 
 IDE support
 -----------
-You can use any programmers text editor or [Lua supporting IDE](http://lua-users.org/wiki/LuaIntegratedDevelopmentEnvironments) (integrated development environment).
+You can use any programmer's text editor or [Lua supporting IDE](http://lua-users.org/wiki/LuaIntegratedDevelopmentEnvironments) (integrated development environment).
+
+### Visual Studio Code
+Download the [OpenRA Visual Studio Code Lua extension](https://marketplace.visualstudio.com/items?itemName=openra.vscode-openra-lua) to get [[Lua-API]] auto-completion and map globals (requires pressing the `Reload` button in the popup at the bottom). You can then leverage the Lua language server for enhanced error detection.
+
+:bulb: **Pro-Tip:** On an empty `.lua` file, press <kbd>CTRL</kbd> + <kbd>SPACE</kbd> then select `New OpenRA mission script` and press <kbd>ENTER</kbd> to get a skeleton of the required functions.
+
+![intelli sense](https://media.discordapp.net/attachments/809254981151752202/900403642048344104/unknown.png)
 
 ### ZeroBrane Studio
 [ZeroBrane Studio](https://studio.zerobrane.com/) is cross-platform Open Source Lua IDE. Download the 
-[openra.lua](https://raw.githubusercontent.com/pkulchenko/ZeroBranePackage/master/openra.lua) file and place it in  in `ZBS/packages/` or `HOME/.zbstudio/packages`. Then restart and select `Project` - `Lua Interpreter` - `OpenRA`. The file then gets code completion and tooltips based on the [[Lua-API]] definition.
+[openra.lua](https://raw.githubusercontent.com/pkulchenko/ZeroBranePackage/master/openra.lua) file and place it in `ZBS/packages/` or `HOME/.zbstudio/packages`. Then restart and select `Project` - `Lua Interpreter` - `OpenRA`. The file then gets code completion and tooltips based on the [[Lua-API]] definition.
 
 ![ZeroBrane Studio OpenRA Lua](https://i.imgur.com/wsh2oKP.png)
 
