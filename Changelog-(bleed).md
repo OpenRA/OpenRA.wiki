@@ -41,6 +41,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved tooltip display for long map names in the server list, lobby and map chooser. [[#19544](https://github.com/OpenRA/OpenRA/pull/19544), [#19543](https://github.com/OpenRA/OpenRA/pull/19543)]
 * Improved the error message displayed when fetching the battlefield news fails. [[#19776](https://github.com/OpenRA/OpenRA/pull/19776)]
 * Polished the spectator UI for mission replays and multiplayer missions. [[#19635](https://github.com/OpenRA/OpenRA/pull/19635)]
+* Polished contrail colors and length. [[#19089](https://github.com/OpenRA/OpenRA/pull/19089)]
 * Changed harvesters to only search for refineries when needing to unload. [[#18586](https://github.com/OpenRA/OpenRA/pull/18586)]
 * Changed force setting a rallypoint to changing the closest production building to Primary. [[#19493](https://github.com/OpenRA/OpenRA/pull/19493)]
 * Changed the default game name to `player's game`. [[#19626](https://github.com/OpenRA/OpenRA/pull/19626)]
