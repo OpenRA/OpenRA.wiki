@@ -31,7 +31,7 @@ The map title that is shown in the game UI.
 
 ###### Author
 
-The map author that is shown in the game UI.
+The map author who is shown in the game UI.
 
 ###### Tileset
 
@@ -125,22 +125,22 @@ Inline rule overrides may also be included as child nodes, as demonstrated with 
 
 Previous map formats also included the Videos and Options sections. These have been removed and their settings moved to the appropriate traits:
 
-* [`MissionData`](Traits#missiondata) (Description and videos)
-* [`MapOptions`](Traits#mapoptions) (Tech level, difficulties, short game)
-* [`Shroud`](Traits#shroud) (Fog, Shroud, Explored Map)
-* [`CrateSpawner`](Traits#cratespawner) (Crates)
-* [`MapBuildRadius`](Traits#mapbuildradius) (Build off Allies' Conyards)
-* [`PlayerResources`](Traits#playerresources) (Starting cash)
-* [`SpawnMPUnits`](Traits#spawnmpunits) (Starting units)
-* [`MapCreeps`](Traits#mapcreeps) (Viceroids, Worms)
-* [`DeveloperMode`](Traits#developermode) (Cheats)
+* [`MissionData`](https://docs.openra.net/en/latest/release/traits/#missiondata) (Description and videos)
+* [`MapOptions`](https://docs.openra.net/en/latest/release/traits/#mapoptions) (Tech level, difficulties, short game)
+* [`Shroud`](https://docs.openra.net/en/latest/release/traits/#shroud) (Fog, Shroud, Explored Map)
+* [`CrateSpawner`](https://docs.openra.net/en/latest/release/traits/#cratespawner) (Crates)
+* [`MapBuildRadius`](https://docs.openra.net/en/latest/release/traits/#mapbuildradius) (Build off Allies' Conyards)
+* [`PlayerResources`](https://docs.openra.net/en/latest/release/traits/#playerresources) (Starting cash)
+* [`SpawnMPUnits`](https://docs.openra.net/en/latest/release/traits/#spawnmpunits) (Starting units)
+* [`MapCreeps`](https://docs.openra.net/en/latest/release/traits/#mapcreeps) (Viceroids, Worms)
+* [`DeveloperMode`](https://docs.openra.net/en/latest/release/traits/#developermode) (Cheats)
 
 ### Upgrading the map format
 
 Previous OpenRA releases (up to release-20151224) used to upgrade maps on the first launch. Starting with playtest-20160403, this is no longer the case. To upgrade your map now, you have two options:
 
 1. Manually update it using the OpenRA utility, or
-2. Upload it to the [OpenRA Resource Center](http://resource.openra.net) and use its map upgrade capability.
+2. Upload it to the [OpenRA Resource Center](https://resource.openra.net) and use its map upgrade capability.
 
 To upgrade your map using the utility, run the following command:
 
