@@ -57,6 +57,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added templates for up to five ingame menu tabs. [[#19490](https://github.com/OpenRA/OpenRA/pull/19490)]
 * Disabled chat for the first 5s (configurable) after joining a server. [[#19486](https://github.com/OpenRA/OpenRA/pull/19486)], [[#19754](https://github.com/OpenRA/OpenRA/pull/19754)]
 * Reworded lobby option tooltips to consider both disabled and enabled states. [[#19754](https://github.com/OpenRA/OpenRA/pull/19754)]
+* Streamlined sizes of several UI panels. [[#19681](https://github.com/OpenRA/OpenRA/pull/19681)]
 
 **Red Alert**
 
