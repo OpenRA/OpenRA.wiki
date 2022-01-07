@@ -182,6 +182,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an `EngineCreditsFile` overwrite option to `mod.yaml`. [[#19739](https://github.com/OpenRA/OpenRA/pull/19739), [#19858](https://github.com/OpenRA/OpenRA/pull/19858)]
 * Added support for a disabled click sound in scrollbar widget. [[#19851](https://github.com/OpenRA/OpenRA/pull/19851)]
 * Fixed various spelling errors. [[#19839](https://github.com/OpenRA/OpenRA/pull/19839)]
+* Fixed passing of target line color and a wrong comment in `Land` activity. [[#19865](https://github.com/OpenRA/OpenRA/pull/19865)]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610)]
 * Fixed bogus `SpriteFrameType` channel handling. [[#18938](https://github.com/OpenRA/OpenRA/pull/18938), [#18990](https://github.com/OpenRA/OpenRA/pull/18990)]
 * Fixed several depth buffer issues. [[#19561](https://github.com/OpenRA/OpenRA/pull/19561), [#19622](https://github.com/OpenRA/OpenRA/pull/19622)]
