@@ -4,7 +4,7 @@ You can download the OpenRA source code either from the Releases page (we sugges
 
 If you have an old Git version downloaded and `make all` returns errors, execute `make clean` first to fix those ([#16370](https://github.com/OpenRA/OpenRA/issues/16370)).
 
-### Windows
+## Windows
 
 OpenRA includes a helper script called `make.cmd` that can automatically configure and build the source code without requiring external tools.
 
@@ -12,14 +12,20 @@ You can then run `make.cmd` again and choose the `all` option to compile the cod
 
 If you download the source code using Git and want to play online you must run `make.cmd` with the `version` command to set the in-game version string.  This step is not required if you download the source tarball.
 
-If you'd like to edit or compile the source code using Visual Studio:
+### If you'd like to edit or compile the source code using Visual Studio:
 
-* Open **OpenRA.sln** with Visual Studio 2019 or newer. Then Build → Build Solution (F6).
-* Right click on the OpenRA project (Solution 'OpenRA') in Solution Explorer → Properties. Change Single startup project into "OpenRA.Launcher".
-* Start the game by going to Debug → Start Without Debugging / Start Debugging. (F5)
+* Open **OpenRA.sln** with Visual Studio 2022 *(OpenRA uses .NET 6, which VS2019 and previous versions don't work with)*.
+* Right click on the OpenRA project (Solution 'OpenRA') in Solution Explorer → Properties. Change Single startup project into **"OpenRA.Launcher"**.
+* Compile by going to `Build → Build Solution` (`F6` / `Ctrl + Shift + B`).
+* Start the game by going to `Debug → Start Debugging` (`F5`) or `Debug → Start Without Debugging` (`Ctrl + F5`).
 * If you want to run the unit tests, go to the NuGet - Solution tab, in the Browse tab, search for "Nunit3TestAdapter" and install it.
 
-### Linux/Mac
+### If you'd like to edit or compile the source code using Visual Studio Code:
+*May require manually installing the C# extension for VSCode!*
+* Open OpenRA's folder with Visual Studio Code.
+* Start the game by going to `Run → Start Debugging` (`F5`) or `Run → Start Without Debugging` (`Ctrl + F5`).
+
+## Linux/Mac
 OpenRA uses several external libraries to provide low-level functionality.  Most systems will already include these, but if OpenRA fails to compile or run then you should make sure that these are available:
 
 * [Mono framework](http://www.mono-project.com/download/) (macOS: **Do not** install `mono` via `brew`. This installs libraries to the wrong location for OpenRA)
