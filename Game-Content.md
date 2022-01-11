@@ -23,7 +23,7 @@ Tiberian Dawn (no expansion)
 Please keep in mind that the CD extracting algorithm is hard-coded to those CD-Images. Localized installation CDs and expansion packs will not work. The BitLocker drive encryption feature has been reported to cause issues with the CD detection, so try removing any encrypted external drives if you encounter problems. OpenRA can also copy the assets from the games installed via EA's Origin client.
 
 ### Game media within Linux (normal installation)
-When running OpenRA directly without sandboxing, and adding the original game content from a game ISO image, you have +multiple path options:
+When running OpenRA directly without sandboxing, and adding the original game content from a game ISO image, you have multiple path options:
 - `/media/openra`
 - `/media/{user}/openra`
 - `/mnt/openra`
