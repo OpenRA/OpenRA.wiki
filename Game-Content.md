@@ -22,6 +22,17 @@ Tiberian Dawn (no expansion)
 
 Please keep in mind that the CD extracting algorithm is hard-coded to those CD-Images. Localized installation CDs and expansion packs will not work. The BitLocker drive encryption feature has been reported to cause issues with the CD detection, so try removing any encrypted external drives if you encounter problems. OpenRA can also copy the assets from the games installed via EA's Origin client.
 
+### Game media within Linux (normal installation)
+When running OpenRA directly without sandboxing, and adding the original game content from a game ISO image, you have +multiple path options:
+- `/media/openra`
+- `/media/{user}/openra`
+- `/mnt/openra`
+
+Example:
+```
+$ mount -o loop CD1_ALLIED_DISC.ISO /media/openra
+```
+ 
 ### Game media within Linux Flatpak installation
 By default the [OpenRA Flatpak](https://flathub.org/apps/details/net.openra.OpenRA) has no access to files on your system; it is sandboxed. When trying to add the original game content from a game CD or .ISO image this poses a problem: OpenRA cannot find those files. This can be solved by allowing the OpenRA Flatpak access to a path on your system where you make the game content available.
 
