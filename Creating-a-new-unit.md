@@ -36,7 +36,7 @@ MSUB:
 		Type: Light
 	Mobile:
 		TurnSpeed: 12
-		Speed: 44
+		Speed: 42
 	RevealsShroud:
 		MinRange: 5c0
 		Range: 8c0
@@ -84,7 +84,7 @@ MSUB:
 		EmptyWeapon: UnitExplodeSubmarine
 	-MustBeDestroyed:
 	Selectable:
-		DecorationBounds: 1877, 1877
+		DecorationBounds: 44,44
 ```
 
 At first it might look overwhelming, but trust me it all makes sense.
@@ -173,7 +173,7 @@ OHIOSUB:
 		EmptyWeapon: UnitExplodeSubmarine
 	-MustBeDestroyed:
 	Selectable:
-		DecorationBounds: 1877, 1877
+		DecorationBounds: 44,44
 	RenderSprites:
 		Image: MSUB
 ```
