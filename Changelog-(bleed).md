@@ -230,7 +230,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed obsolete `GenericSelectTarget` base order generator. [[#18820](https://github.com/OpenRA/OpenRA/pull/18820)]
 * Removed the enforcement of StyleCop rules in thirdparty mods. [[#19615](https://github.com/OpenRA/OpenRA/pull/19615)]
 * Changed renderer to downscale framebuffer resolution for large world viewports. [[#18940](https://github.com/OpenRA/OpenRA/pull/18940)]
-* Changed style rules to not highlight missing braces for oneliners in VSCode. [[#19058](https://github.com/OpenRA/OpenRA/pull/19058)]
+* Updated code style rules. [[#19058](https://github.com/OpenRA/OpenRA/pull/19058), [#19871](https://github.com/OpenRA/OpenRA/pull/19871), [#19890](https://github.com/OpenRA/OpenRA/pull/19890)]
 * Changed to use pattern matching. [[#19018](https://github.com/OpenRA/OpenRA/pull/19018), [#19200](https://github.com/OpenRA/OpenRA/pull/19200)]
 * Changed BuildingInfluence to track overlapping buildings in the same cell. [[#19294](https://github.com/OpenRA/OpenRA/pull/19294)]
 * Changed SupportPower descriptors. [[#19669](https://github.com/OpenRA/OpenRA/pull/19669)]
