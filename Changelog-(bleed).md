@@ -240,6 +240,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Moved a using into the Mono specific code path. [[#19796](https://github.com/OpenRA/OpenRA/pull/19796)]
 * Moved selection hotkeys from world interaction widget into individual hotkey logic. [[#19673](https://github.com/OpenRA/OpenRA/pull/19673)]  
 * Made ISpriteLoader aware of the source file name. [[#19228](https://github.com/OpenRA/OpenRA/pull/19228)]
+* Made control group hotkeys configurable. [[#19666](https://github.com/OpenRA/OpenRA/pull/19666)]
 * Updated code to C#7.3 conventions. [[#18995](https://github.com/OpenRA/OpenRA/pull/18995), [#19189](https://github.com/OpenRA/OpenRA/pull/19189), [#19199](https://github.com/OpenRA/OpenRA/pull/19199), [#19222](https://github.com/OpenRA/OpenRA/pull/19222)]
 * Specify interaction bounds relative to the mod tile size. [[#19174](https://github.com/OpenRA/OpenRA/pull/19174)]
 * Trait Changes:
