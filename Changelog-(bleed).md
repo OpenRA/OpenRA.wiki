@@ -160,6 +160,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a lint check for invalid mouse cursor definitions. [[#17933](https://github.com/OpenRA/OpenRA/pull/17933), [#19351](https://github.com/OpenRA/OpenRA/pull/19351), [#19388](https://github.com/OpenRA/OpenRA/pull/19388)]
 * Added terrain orientation support for Mobile. [[#19569](https://github.com/OpenRA/OpenRA/pull/19569)]
 * Added support for super weapon detected notifications on support powers. [[#19811](https://github.com/OpenRA/OpenRA/pull/19811)]
+* Added support for always showing detection circles. [[#19899](https://github.com/OpenRA/OpenRA/pull/19899)]
 * Added multi-sheet/palette rendering to TerrainSpriteLayer. [[#18982](https://github.com/OpenRA/OpenRA/pull/18982)]
 * Added alpha support to TerrainSpriteLayer. [[#19172](https://github.com/OpenRA/OpenRA/pull/19172)]
 * Added support for displaying voxels in the asset browser. [[#17803](https://github.com/OpenRA/OpenRA/pull/17803)]
