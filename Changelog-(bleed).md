@@ -265,6 +265,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added `AmmoUsage` property to `Armament` and `Minelayer`. [[#19362](https://github.com/OpenRA/OpenRA/pull/19362)]
    * Added `GrantConditionOnTileSet` trait and applied it to igloos in RA and TD. [[#19502](https://github.com/OpenRA/OpenRA/pull/19502)]
    * Added per actor name `CarryableConditions` to `Carryall`. [[#19842](https://github.com/OpenRA/OpenRA/pull/19842)]
+   * Added `GrantExternalConditionPower` footprint sequence to linting and docs. [[#19884](https://github.com/OpenRA/OpenRA/pull/19884)]
 
 **Utility**
 * Fixed memory leaks during map lint checks. [[#19649](https://github.com/OpenRA/OpenRA/pull/19649)]
