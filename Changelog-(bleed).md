@@ -189,6 +189,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an `EngineCreditsFile` overwrite option to `mod.yaml`. [[#19739](https://github.com/OpenRA/OpenRA/pull/19739), [#19858](https://github.com/OpenRA/OpenRA/pull/19858)]
 * Added support for a disabled click sound in scrollbar widget. [[#19851](https://github.com/OpenRA/OpenRA/pull/19851)]
 * Added Lua scripting support for Carryalls. [[#19312](https://github.com/OpenRA/OpenRA/pull/19312)]
+* Added contexts to the hotkey definitions. [[#19900](https://github.com/OpenRA/OpenRA/pull/19900)]
 * Fixed various spelling errors. [[#19839](https://github.com/OpenRA/OpenRA/pull/19839)]
 * Fixed passing of target line color and a wrong comment in `Land` activity. [[#19865](https://github.com/OpenRA/OpenRA/pull/19865)]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610)]
