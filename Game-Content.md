@@ -53,7 +53,7 @@ $ sudo flatpak override --filesystem=/run/media net.openra.OpenRA
 I (re)started OpenRA after this and it was now able to automatically find and install the game content files.
 
 ### Game media within Linux Snap installation
-We assumed that openra has been installed by :
+We assume that OpenRA has been installed by :
 ```
 $ sudo snap install openra
 ```
