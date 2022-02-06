@@ -148,7 +148,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an unbuildable area overlay to the editor. [[#18434](https://github.com/OpenRA/OpenRA/pull/18434), [#19469](https://github.com/OpenRA/OpenRA/pull/19469), [#19893](https://github.com/OpenRA/OpenRA/pull/19893)]
 * Added an error message when saving a map that exceeds the maximum player limit. [[#18781](https://github.com/OpenRA/OpenRA/pull/18781)]
 * Copy/paste will no longer clear brush each paste. [[#19508](https://github.com/OpenRA/OpenRA/pull/19508), [#19624](https://github.com/OpenRA/OpenRA/pull/19624)]
-* Grouped overlay options in a dropdown. [[#19895](https://github.com/OpenRA/OpenRA/pull/19895)]
+* Grouped overlay options in a dropdown. [[#19895](https://github.com/OpenRA/OpenRA/pull/19895), [#19901](https://github.com/OpenRA/OpenRA/pull/19901)]
 
 **Engine and Modding**
 
