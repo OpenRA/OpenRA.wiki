@@ -5,6 +5,7 @@
 * Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution)), ZxGanon ([Twitch](https://www.twitch.tv/zxganon)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001))
 * Players: 33
 * Prizes: $1600
+* ![master](http://i.imgur.com/P1sxEnN.png) ![dk](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9c/Flag_of_Denmark.svg/16px-Flag_of_Denmark.svg.png) Goat
 
 **[Open League](https://forum.openra.net/viewtopic.php?f=85&t=21482)**
 * Support: Kaution, Orb, Pinkthoth, N/a, Netnazgul, tttppp
