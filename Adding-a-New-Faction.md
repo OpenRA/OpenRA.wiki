@@ -15,7 +15,7 @@ The files we need to edit are:
 First, you need to edit your world.yaml file, located in the /rules/ directory, which contains stuff about your mod's world; such as the factions the game will render.
 
 Look for this code snippet:
-```salt
+```miniyaml
 	Faction@0:
 		Name: Allies
 		InternalName: allies
@@ -35,7 +35,7 @@ Replace the Name: trait with the faction's name. This should be the name that wi
 
 Replace the `InternalName:` trait with a name too. This one is special though, because this is what the game engine uses to read across your mod as the faction you define, so to make it easier for you, name it something short, sweet, and simple (Our name "spain" is short enough, but for countrys like "People's Republic of China").
 The final code should look like this:
-```salt
+```miniyaml
 	Faction@7:
 		Name: Spain
 		InternalName: spain
@@ -45,7 +45,7 @@ The final code should look like this:
 So all of that helps "define" our faction. Now the game knows it exists by definition. But you will not get much else, because there is some more to do to make it truly playable.
 
 For our next step, we need to fix the starting units for our new faction. Search for this code now:
-```salt
+```miniyaml
 	MPStartUnits@mcvonly:
 		Class: none
 		ClassName: MCV Only
@@ -67,7 +67,7 @@ Now if you clone allies or soviet, copy and paste the MPStartUnit@light(soviet/a
 The BaseActor is our main unit, the MCV. The Support Actors are the support units, like the spare soldiers/tanks you get. In the light starting unit class we start with 3 rifle infantry (e1), 2 rocket infantry (e3), one ranger (jeep), and a light tank (1tnk). These codes can be found under the /rules/ directory, in the infantry.yaml, vehicles.yaml, ships.yaml and aircraft.yaml files to get the unit codes. When you start designing your own units, you can throw your definitions here for your team to start with.
 
 The edited code should look like this now:
-```salt
+```miniyaml
 	MPStartUnits@mcvonly:
 		Class: none
 		ClassName: MCV Only
@@ -103,7 +103,7 @@ We're done with the world.yaml file now. Save it and close.
 
 # chrome.yaml
 At first, if you don't want to use an own look for your faction, go into the metrics.yaml:
-```salt
+```miniyaml
 	FactionSuffix-allies: allies
 	FactionSuffix-england: allies
 	FactionSuffix-france: allies
@@ -113,7 +113,7 @@ At first, if you don't want to use an own look for your faction, go into the met
 	FactionSuffix-ukraine: soviet
 ```
 Add your Faction below this list:
-```salt
+```miniyaml
 	FactionSuffix-spain: allies
 ```
 Now your faction uses the allied look.
@@ -122,7 +122,7 @@ If you want to add your own look, go into the chrome.yaml file, located in the m
 This is the file that maintains your User Interface. Without this code the game will crash.
 
 Start by copying/pasting this code:
-```salt
+```miniyaml
 sidebar-allies: chrome.png
 	background-top: 0,167,238,290
 	background-iconrow: 0,457,238,47
@@ -138,7 +138,7 @@ Replace anything that says "allies" with your faction's `InternalName` (here "sp
 (You can make your own UI interfaces. Use your favorite image editor that supports transparency, such as Photoshop or GIMP, to make your own custom UI. Then you can point your faction's chrome definitions to the new file.)
 
 The next part to edit in this file is this part of the code:
-```salt
+```miniyaml
 sidebar-button-allies: chrome.png
 	background: 59,31,22,22
 	border-r: 81,31,3,22
@@ -236,8 +236,8 @@ These are the buttons that display the things you build in the game, such as uni
 You can make your own tab images and cookie-cuts. But just to keep it simple, we will use the allies one for now.
 We are almost done here. The last bit of code to change is the flags to represent your faction in the game.
 
-Our Spain flag does already exsist in buttons.png but is unused:
-```salt
+Our Spain flag does already exist in buttons.png but is unused:
+```miniyaml
 flags: buttons.png
 	soviet: 0,112,30,15
 	allies: 30,112,30,15
@@ -271,7 +271,7 @@ Save the chrome.yaml file and close it.
 The next of the files we need to edit is the voices.yaml file, located in the audio folder. This is the file that controls your units' voices.
 
 The code we want is right on the top of the file. It looks like this:
-```salt
+```miniyaml
 GenericVoice:
 	Variants:
 		allies: .v01,.v03
@@ -313,7 +313,7 @@ Altogether, say you are telling a Soviet tank to move (`Action:`). It will look 
 So, choose which voice set you want your faction to sound like. Copy-paste the piece you want, and use your faction's race name in its place.
 
 The code should look like this now:
-```salt
+```miniyaml
 GenericVoice:
 	Variants:
 		allies: .v01,.v03
@@ -355,7 +355,7 @@ VehicleVoice:
 Now that we have our faction exist, have an interface, and a set of voices, it now needs its arsenal.
 
 Go into the structures.yaml file, located in the /rules/ directory, and look for this snippet:
-```salt
+```miniyaml
 FACT:
 	Inherits: ^Building
 	Building:
