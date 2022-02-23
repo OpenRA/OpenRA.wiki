@@ -63,7 +63,7 @@ The `Metadata` block defines some basic properties that are shown in the mod cho
 If you don't require any mods, it is still good practice to mention the modchooser here, with the version set to whatever OpenRA version your mod works with.
 
 Example:
-```salt
+```miniyaml
 RequiresMods:
 	ra: playtest-20160424
 	modchooser: playtest-20160424
@@ -74,7 +74,7 @@ RequiresMods:
 The `Assemblies` block lists all the game logic .dlls that your mod needs to work, one per each line. You will very likely need at least the `OpenRA.Mods.Common.dll`, since it contains the bulk of the game logic.
 
 Example:
-```salt
+```miniyaml
 Assemblies:
 	common|OpenRA.Mods.Common.dll
 	ts|OpenRA.Mods.TS.dll
@@ -108,7 +108,7 @@ List of special characters:
 | \|        | Used to denote references to explicit packages (e.g. "ra\|missions.yaml") |
 
 Example for a fictional XY mod:
-```salt
+```miniyaml
 Packages:
 	.
 	~^Contents/xy
