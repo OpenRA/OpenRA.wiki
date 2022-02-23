@@ -14,7 +14,7 @@ Scroll up to the start of your new code and lets get to editing it.
 Note: If you are running a different release, some of these values may be different. It is fine, but if you copy this next section it might not work for your release.
 
 
-```salt
+```miniyaml
 MSUB:
 	Inherits: ^Ship
 	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
@@ -103,7 +103,7 @@ Trait | Property | Description | Link |
 
 Our code should be changed to this, but of course you can change the speed and cost etc.:
 
-```salt
+```miniyaml
 OHIOSUB:
 	Inherits: ^Ship
 	Inherits@AUTOTARGET: ^AutoTargetAllAssaultMove
@@ -191,20 +191,20 @@ Lets head on to the next step, shall we. The above code will work and add a ball
 
 We can add `JamsMissiles:` to our code:
 
-```salt
+```miniyaml
 	JamsMissiles:
 		Range: 20c0
 		DeflectionRelationships: Neutral, Enemy
 ```
 The unit will be able to deflect missiles in a range of 20 cells. We have to change relationships for the submarine to not jam itself. By default DeflectionRelationships is set to `Enemy, Neutral, Ally` as you can see in [JamsMissiles](https://docs.openra.net/en/latest/release/traits/#jamsmissiles).
 
-```salt
+```miniyaml
 	RenderRangeCircle:
 ```
 This will add a range circle around your unit so you know exactly how far your unit can fire. A nice little function.
 
 Turret code example:
-```salt
+```miniyaml
 	Turreted:
 		TurnSpeed: 28
 		Offset: 469,0,128
@@ -225,7 +225,7 @@ Turret code example:
 
 In this example I've taken the code from the allied `Destroyer`. It has a turret, turret rotation is `28`, and the turret is offsetted by `469,0,128` from the center of the unit. Its primary weapon is a `Stinger` and the secondary weapon is a depth charge against subs. The tertiary weapon is for airunits (AA = AntiAir). 
 You have to delete our old weapons. `#` means you comment something and the game will ignore it.
-```salt
+```miniyaml
 	#Armament@PRIMARY:
 	#	Weapon: SubMissile
 	#	LocalOffset: 0,-171,0, 0,171,0
@@ -246,7 +246,7 @@ Either way you're done. Save the file and close it down, test your new unit! :)
 # Creating a new unit from scratch
 The not so simple way to do it. If you want to do this use the above example code of the Ohio Ballistic Sub. But do not add this code:
 
-```salt
+```miniyaml
 	RenderSprites:
 		Image: MSUB
 ```
@@ -256,7 +256,7 @@ Remember if you want to create a unit from scratch you will need `.shp` files fo
 Go into your sequence folder and open the right yaml file (in this case `ships.yaml`)
 
 Search for the unit you cloned. In this case I searched for `msub` and found this, copy and paste it at the bottom (maps: `sequences`). Make the last code look like this:
-```salt
+```miniyaml
 	msub:
 		idle:
 			Facings: 16
@@ -266,7 +266,7 @@ Search for the unit you cloned. In this case I searched for `msub` and found thi
 			Facings: 16
 		icon: ohiosubicon
 ```
-Note: If you don't explicitely define a frame to start the animation with (e.g. `Start: 1` to start with the second frame of the `.shp` file), the game will automatically use the first frame (= `Start: 0` is default).
+Note: If you don't explicitly define a frame to start the animation with (e.g. `Start: 1` to start with the second frame of the `.shp` file), the game will automatically use the first frame (= `Start: 0` is default).
 
 ### What now?
 Well, we gone through two ways to add a new unit. Now it's time for you to save all the edited files and test the game!
