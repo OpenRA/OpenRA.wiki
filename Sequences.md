@@ -4,7 +4,7 @@ These SHPS, however, may (and usually do) contain several of the sprite-animatio
 ## Sequences.yaml
 Each top-level node in that YAML corresponds to a unit/building, with the next sub-level defining the available animations for that unit. As an example, take a look at the second node in the file called "fact". That just happens to be the internal name for the Construction Yard. The second level of nodes are: idle, make, build, build, damaged-idle, damaged-build, which represent the animations associated with the Yard. Let's take a look at them:
 
-```salt
+```miniyaml
 	idle:
 		Start: 0
 	make: factmake
