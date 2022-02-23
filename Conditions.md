@@ -20,7 +20,7 @@ Existing upgrade sources include:
 The Iron Curtain in the Red Alert mod is now implemented using conditions.
 
 The Iron Curtain structure (`IRON` in mods/ra/rules/structures.yaml) defines a condition source that activates the `invulnerability` condition on targeted actors:
-```salt
+```miniyaml
 GrantExternalConditionPower@IRONCURTAIN:
 	PauseOnCondition: disabled
 	Icon: invuln
@@ -38,7 +38,7 @@ GrantExternalConditionPower@IRONCURTAIN:
 ```
 
 The invulnerability effect is implemented using consumers defined on the `^IronCurtainable` default (in mods/ra/rules/defaults.yaml).
-```salt
+```miniyaml
 ^IronCurtainable:
 	WithColoredOverlay@IRONCURTAIN:
 		RequiresCondition: invulnerability
@@ -62,7 +62,7 @@ Conditions accepted from external sources (e.g. map scripts, warheads, or other 
 ### Thumpers
 
 Another example of this is the Thumper infantry in Dune 2000, which includes the following yaml (in mods/d2k/rules/infantry.yaml):
-```salt
+```miniyaml
 	GrantConditionOnDeploy:
 		DeployedCondition: deployed
 		Facing: 128
@@ -94,7 +94,7 @@ The `GrantConditionOnDeploy` trait grants a condition named `deployed` when the 
 
 The Stealth Generator in the Tiberian Sun mod (`NASTLH` in mods/ts/rules/structures.yaml) defines a proximity condition source that activates the `cloakgenerator` upgrade on actors within a range of 12 cells:
 
-```salt
+```miniyaml
 ProximityExternalCondition:
 	RequiresCondition: !disabled
 	Condition: cloakgenerator
@@ -107,7 +107,7 @@ ProximityExternalCondition:
 The `AffectsParent` property allows the upgrade to be granted to the stealth generator actor itself.
 
 Each of the base default type `^Cloakable` in mods/ts/rules/defaults.yaml includes a cloak trait definition:
-```salt
+```miniyaml
 ^Cloakable:
 	Cloak@EXTERNALCLOAK:
 		RequiresCondition: cloakgenerator || crate-cloak
@@ -128,7 +128,7 @@ All cloakable actors inherit this base type.
 #### EMP Weapons
 
 The EMP weapons in the Tiberian Sun mod are implemented using a warhead as source.  The `EMPulseCannon` weapon in mods/ts/superweapons.yaml defines:
-```salt
+```miniyaml
 EMPulseCannon:
 	ReloadDelay: 100
 	Range: 40c0
@@ -152,7 +152,7 @@ EMPulseCannon:
 The `GrantExternalCondition` warhead enables the `empdisable` condition for 250 ticks (10 seconds) on any actor within its impact range.
 
 The `^EmpDisable:` default in mods/ts/rules/defaults.yaml then defines traits that implement the disabling effect:
-```salt
+```miniyaml
 ^EmpDisable:
 	WithColoredOverlay@EMPDISABLE:
 		RequiresCondition: empdisable
@@ -176,7 +176,7 @@ The `^EmpDisable:` default in mods/ts/rules/defaults.yaml then defines traits th
 The `WithColoredOverlay` trait produces the disabled overlay effect by changing the default palette.
 The `TimedConditionBar` trait displays the remaining duration as a white bar.
 The `empdisable` condition is used to conditionally disable the `Mobile` and `Attack*` traits in various actors.  For example in the `^Cyborg` base trait:
-```salt
+```miniyaml
 Mobile:
 	RequiresCondition: !empdisable
 ```
@@ -188,7 +188,7 @@ The ability to purchase upgrades and switch weapons is illustrated by adding an 
 First check that the `Player` actor (mods/cnc/rules/player.yaml) defines the `GlobalUpgradeManager` trait.  The Tiberian Dawn mod already includes this, so we can move to the next step.
 
 Next, we define a system actor that allows the upgrade to be purchased.  In mods/cnc/rules/misc.yaml we add:
-```salt
+```miniyaml
 upgrade.lasertanks:
 	Tooltip:
 		Name: Light Tank Lasers
@@ -210,7 +210,7 @@ upgrade.lasertanks:
 (`RenderSprites` is needed to get the icon of `ltnk` to display for our upgrade.)
 
 We must now tweak the construction yard rules so that it can produce the upgrade actor.  Change the `FACT` definition in mods/cnc/rules/structures.yaml to specify:
-```salt
+```miniyaml
 	Production:
 		Produces: Building.GDI, Buildings.Nod, Defence.GDI, Defence.Nod
 		MoveIntoWorld: false
@@ -219,7 +219,7 @@ We must now tweak the construction yard rules so that it can produce the upgrade
 The combination of `MoveIntoWorld: false` and the empty `Exit` trait allows the construction to complete, spawning the system actor outside the world.
 
 Finally, we can modify the `ltnk` definition (in mods/cnc/rules/vehicles.yaml) to enable the upgrade.  Replace the existing armament definition with:
-```salt
+```miniyaml
 	GrantConditionOnPrerequisite:
 		Condition: ltnklaser
 		Prerequisites: ltnklaser
