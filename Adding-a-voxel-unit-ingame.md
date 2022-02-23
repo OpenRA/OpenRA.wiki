@@ -27,7 +27,7 @@ All of the above files can be found in the Tiberian Sun content files.  You will
 # Unit YAML
 Lets start with the code for the unit. Open up our unit yaml file, in this example we would open the aircraft.yaml inside the rules folder. For simplicity you can just add this code at the bottom of the file. The most important part is that the name APACHE is the same name as the voxel.
 
-```salt
+```miniyaml
 APACHE:
 	Inherits: ^Helicopter
 	-SpawnActorOnDeath:
@@ -99,7 +99,7 @@ Now lets open up the Aircraft.yaml file in the sequences folder for our Apache H
 
 We need to add this line of code inside the aircraft.yaml (at the top, bottom or somewhere in the middle. Your choice)
 
-```salt
+```miniyaml
 apache:
 	icon: apchicon
 		Start: 0
@@ -121,14 +121,14 @@ Create a new file if you do not have a voxels.yaml and name it exactly that. Add
 
 Luckily for us, we aren't doing a tank, we are doing a helicopter so all we need to add is this.
 
-```salt
+```miniyaml
 apache:
 	idle:
 ```
 
 If you are interested in how the code for a tank should look like then here's an example.
 
-```salt
+```miniyaml
 4tnk:
 	idle:
 	turret: 4tnktur
@@ -145,7 +145,7 @@ Save and close `voxels.yaml` down. It's time to move on.
 # Palettes YAML
 The absolute first thing we will do is to insert the palette under the ^Palettes: trait. Insert this code:
 
-```salt
+```miniyaml
 PaletteFromFile@tibsun:
 	Name: tibsun
 	Filename: unittem.pal
@@ -166,7 +166,7 @@ PlayerColorPalette@tibsun:
 
 Your code should look something like this in palettes.yaml (From the beginning of the file):
 
-```salt
+```miniyaml
 ^Palettes:
 	PaletteFromFile@tibsun:
 		Name: tibsun
@@ -200,7 +200,7 @@ Lets save the palettes.yaml file and close it down. Almost done here.
 # Mod.yaml
 The Mod.yaml file is a very important file, the game reads this and the file tells the game what files to read, so you need to add all the files that are new. Search after sequences, something like this should pop up:
 
-```salt
+```miniyaml
 Sequences:
 	mods/yourmod/sequences/ships.yaml
 	mods/yourmod/sequences/vehicles.yaml
@@ -213,13 +213,13 @@ Sequences:
 
 Create this under sequences but above cursors:
 
-```salt
+```miniyaml
 ModelSequences:
 	mods/yormod/sequences/voxels.yaml
 ```
 You will also need to change ModelSequenceFormat to support voxels.
 
-```salt
+```miniyaml
 ModelSequenceFormat: VoxelModelSequence
 ```
 
