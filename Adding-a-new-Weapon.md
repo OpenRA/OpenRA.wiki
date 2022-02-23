@@ -10,7 +10,7 @@ First of all open the `missiles.yaml` from this location:
 *OpenRA\mods\ra\weapons*
 
 Then search for the `SCUD` entry and copy this part of the code:
-```salt
+```miniyaml
 SCUD:
 	Inherits: ^AntiGroundMissile
 	ReloadDelay: 240
@@ -35,7 +35,7 @@ Trait | Description |
 (See [World-Coordinate-System](https://github.com/OpenRA/OpenRA/wiki/World-Coordinate-System#world) for more information about cells.)
 
 In our tutorial, we change the values like that:
-```salt
+```miniyaml
 LRSCUD:
 	Inherits: ^AntiGroundMissile
 	ReloadDelay: 400
@@ -48,7 +48,7 @@ LRSCUD:
 
 Let's look on the next part. Copy and paste it too:
 
-```salt
+```miniyaml
 	Projectile: Bullet
 		Speed: 170
 		Blockable: false
@@ -76,7 +76,7 @@ Trait | Property | Description |
 
 We are also changing the values a bit:
 
-```salt
+```miniyaml
 	Projectile: Bullet
 		Speed: 150
 		Blockable: false
@@ -92,7 +92,7 @@ We are also changing the values a bit:
 
 After that, we are looking into the last part of the `SCUD`. Again, copy and paste the code.
 
-```salt
+```miniyaml
 	Warhead@1Dam: SpreadDamage
 		Spread: 341
 		Damage: 45
@@ -125,7 +125,7 @@ Warhead| Type | Property | Description |
 
 We are changing the values a bit:
 
-```salt
+```miniyaml
 	Warhead@1Dam: SpreadDamage
 		Spread: 2c256 # you can also use cell values here.
 		Damage: 75
@@ -155,7 +155,7 @@ Now go to:
 *OpenRA\mods\ra\rules*
 
 Open the `vehicles.yaml` file and search for `V2RL:` (It will most likely be at the top for just find it using Ctrl + F). now look for `Armament:` and change `SCUD` to `LRSCUD`:
-```salt
+```miniyaml
 V2RL:
 # ...
 	Armament:
