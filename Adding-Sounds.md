@@ -8,7 +8,7 @@ You can get Audacity from this [page](http://audacityteam.org/) and the XCC Mixe
 
 Now go into your mod directory and if you have not already added the voices.yaml file, then add it. Open the file and you will see this code:
 
-```salt
+```miniyaml
 GenericVoice:
 	Variants:
 		soviet: .r01,.r03
