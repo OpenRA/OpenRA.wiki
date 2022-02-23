@@ -51,7 +51,7 @@ An unzipped folder containing the necessary files will also work which is useful
 ## Singleplayer missions
 
 Singleplayer missions will appear in the missions menu if they are specified in a mission group in one of the mission files referenced from `mod.yaml` and have the following set
-```yaml
+```miniyaml
 Visibility: MissionSelector
 
 Categories: Campaign
