@@ -112,7 +112,7 @@ These sections are optional (they are not saved to map.yaml if they aren't used)
 
 Overrides can be specified in two ways, which are best demonstrated by example:
 
-```salt
+```miniyaml
 Rules: cnc|rules/campaign-palettes.yaml, rules.yaml
 	World:
 		LuaScript:
