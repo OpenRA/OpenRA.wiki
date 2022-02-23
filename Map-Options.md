@@ -9,7 +9,7 @@ Add a line starting with `Rules:` at the end of the map file and copy-paste the 
 
 
 Example:
-```salt
+```miniyaml
 Rules:
 	Player:
 		Shroud:
@@ -17,7 +17,7 @@ Rules:
 			ExploredMapCheckboxLocked: true
 ```
 sets the map shroud to _off_ while
-```salt
+```miniyaml
 Rules:
 Player: # 1) wrong indentation
 		Shroud:
@@ -34,7 +34,7 @@ In general:
 * XYZEnabled: #checked or unchecked
 * XYZLocked: #can't be changed by the players
 * XYZVisible: #is displayed in the option menu at all.
-```salt
+```miniyaml
 Rules: 
 	World:
 		MapOptions:
@@ -83,7 +83,7 @@ Rules:
 ```
 ## Advanced
 In missions often the multiplayer starting units, starting spawn points or defeating players with no units on the map is not wanted. Remove those rules with:
-```salt
+```miniyaml
 Rules:
 	World:
 		-MPStartLocations:
@@ -95,21 +95,21 @@ Rules:
 		-ConquestVictoryConditions: #disable defeating a player with no units/buildings
 ``` 
 Add a mission script lua file to your map to actually defeat someone if something happens. See Lua API for more information.
-```salt
+```miniyaml
 Rules:
 	World:
 		LuaScript:
 			Scripts: Your_Mission_Script_file.lua
 ```
 Add a mission briefing which can be read in the mission browser (singleplayer) or in the lobby chat (multiplayer) and ingame in the briefing tab.
-```salt
+```miniyaml
 Rules:
 	World:
 		MissionData:
 			Briefing: \nThis is your mission!\n  * Go defeat our enemies!
 ```
 You can define new dropdowns which you then can use in your mission script. Also custom checkboxes are possible and can be used in yaml files like any other prerequisites.
-``` salt
+```miniyaml
 Rules:
 	World:
 		ScriptLobbyDropdown@Your_custom_dropdown: #do not use the same name twice after @
@@ -155,7 +155,7 @@ end
 To get more space for your own options you can hide the default ones like "Fog", "Shroud" or "Game Speed". Just add an entry called `Visible: false` or `CheckboxVisible: false` or `<option>CheckBoxVisible: false`. Test it out or see the [traits wiki](https://docs.openra.net/en/latest/release/traits) which one is correct.
 
 For developing and testing your map faster, condsider enabling cheats by default:
-```salt
+```miniyaml
 Rules:
 	Player:
 		DeveloperMode:
@@ -165,7 +165,7 @@ Rules:
 
 Finally, also very helpful for missions is the option to keep a custom map preview after editing a map and the option to show the map in the mission browser instead of the multiplayer lobby.<br>
 Unlike the other options, those must not be preceded by `Rules:`, just paste them directly into the `map.yaml`
-```salt
+```miniyaml
 LockPreview: true #keep map preview
 Visibility: MissionSelector #show only in the missions menu
 ```
