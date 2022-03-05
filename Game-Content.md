@@ -1,9 +1,9 @@
-Automatic installation (recommended)
+Automatic installation
 -----
 
-On the first run the game will ask whether you want to download a stripped down version automatically as both the full motion video and music soundtrack are optional. For the full experience you should install the complete asset set from the original game CD.
+On the first run the game will ask whether you want to download a stripped down version automatically as both the full motion video and music soundtrack are optional. For the full experience, you should install the complete asset set from the original game CD.
 
-OpenRA can automatically copy this additional content if you have the original games installed via C&C The Ultimate Collection on Origin (Windows only), or insert/mount a CD/DVD/disc image of the original freeware or The First Decade releases. Open "Manage Content" from the main game menu and press the "Detect Disc or Installation" button.
+OpenRA can automatically copy this additional content if you have the original games installed via C&C The Ultimate Collection on Origin (Windows only), or insert/mount a CD/DVD/disc image of the original freeware or The First Decade releases. Open "Manage Content" from the main game menu and press the "Detect Disc or Installation" button. This is the recommended way.
 
 -----
 ### Downloading Original Game CDs
@@ -22,7 +22,7 @@ Tiberian Dawn (no expansion)
 
 Please keep in mind that the CD extracting algorithm is hard-coded to those CD-Images. Localized installation CDs and expansion packs will not work. The BitLocker drive encryption feature has been reported to cause issues with the CD detection, so try removing any encrypted external drives if you encounter problems. OpenRA can also copy the assets from the games installed via EA's Origin client.
 
-### Game media within Linux (normal installation)
+### Linux
 When running OpenRA directly without sandboxing, and adding the original game content from a game ISO image, you have multiple path options:
 - `/media/openra`
 - `/media/{user}/openra`
@@ -33,7 +33,7 @@ Example:
 $ mount -o loop CD1_ALLIED_DISC.ISO /media/openra
 ```
  
-### Game media within Linux Flatpak installation
+### Flatpak
 By default the [OpenRA Flatpak](https://flathub.org/apps/details/net.openra.OpenRA) has no access to files on your system; it is sandboxed. When trying to add the original game content from a game CD or .ISO image this poses a problem: OpenRA cannot find those files. This can be solved by allowing the OpenRA Flatpak access to a path on your system where you make the game content available.
 
 After extracting the downloaded archives you end up with .ISO CD image files. These can be mounted to make the files available. There are multiple way to do this, one of the most simple is right-clicking the .ISO file in your file manager and selecting "Open with Disk Image Mounter". The disc image is now mounted and made available in your system's file tree. On Fedora this is usually somewhere within `/run/media` and on Ubuntu usually within `/media`. 
@@ -52,7 +52,7 @@ $ sudo flatpak override --filesystem=/run/media net.openra.OpenRA
 
 I (re)started OpenRA after this and it was now able to automatically find and install the game content files.
 
-### Linux Snap
+### Snap
 We assume that OpenRA has been installed by:
 
 ```
