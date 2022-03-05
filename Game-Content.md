@@ -66,4 +66,4 @@ $ sudo connect openra:removable-media
 ```
 
 ## Manual installation
-An [unofficial guide to installing the files manually](https://gist.github.com/abcdefg30/a4fe1110c2727c3960e340ae2ce45bc0) is available, bu this procedure is not recommended.
+An [unofficial guide to installing the files manually](https://gist.github.com/abcdefg30/a4fe1110c2727c3960e340ae2ce45bc0) is available, but this procedure is not recommended.
