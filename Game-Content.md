@@ -52,17 +52,18 @@ $ sudo flatpak override --filesystem=/run/media net.openra.OpenRA
 
 I (re)started OpenRA after this and it was now able to automatically find and install the game content files.
 
-### Game media within Linux Snap installation
-We assume that OpenRA has been installed by :
+### Linux Snap
+We assume that OpenRA has been installed by:
+
 ```
 $ sudo snap install openra
 ```
-In this case OpenRA is also sandboxed and can't access the Game CD or .ISO image
 
-Solution (works on Ubuntu) :
+In this case, OpenRA is also sandboxed and can't access the Game CD or .ISO image. This can be resolved with the following command
+
 ```
 $ sudo connect openra:removable-media
 ```
 
-## Manual installation (not recommended)
-An unofficial guide to installing the files by hand can be found [here](https://gist.github.com/abcdefg30/a4fe1110c2727c3960e340ae2ce45bc0).
+## Manual installation
+An [unofficial guide to installing the files manually](https://gist.github.com/abcdefg30/a4fe1110c2727c3960e340ae2ce45bc0) is available, bu this procedure is not recommended.
