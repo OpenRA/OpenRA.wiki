@@ -213,6 +213,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the map editor defaulting to save system maps into user directories. [[#19904](https://github.com/OpenRA/OpenRA/pull/19904)] 
 * Fixed projectile shadows not being rendered properly with player palettes. [[#19917](https://github.com/OpenRA/OpenRA/pull/19917)]
 * Fixed `ZRamp` only allowing integer values. [[#19942](https://github.com/OpenRA/OpenRA/pull/19942)]
+* Fixed the Lua Flash function. [[#19943](https://github.com/OpenRA/OpenRA/pull/19943)]
 * Significantly overhauled map resources and rendering. [[#19059](https://github.com/OpenRA/OpenRA/pull/19059), [#19080](https://github.com/OpenRA/OpenRA/pull/19080), [#19090](https://github.com/OpenRA/OpenRA/pull/19090), [#19321](https://github.com/OpenRA/OpenRA/pull/19321), [#19656](https://github.com/OpenRA/OpenRA/pull/19656), [#19789](https://github.com/OpenRA/OpenRA/pull/19789)]
 * Replaced hardcoded tilesets with mod-defined tileset loaders. [[#18728](https://github.com/OpenRA/OpenRA/pull/18728)]
 * Replaced custom placement preview palettes with explicit alpha values. [[#18942](https://github.com/OpenRA/OpenRA/pull/18942)]
