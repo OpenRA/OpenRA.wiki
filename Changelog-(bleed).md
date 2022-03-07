@@ -63,6 +63,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Disabled chat for the first 5s (configurable) after joining a server. [[#19486](https://github.com/OpenRA/OpenRA/pull/19486)], [[#19754](https://github.com/OpenRA/OpenRA/pull/19754)]
 * Reworded lobby option tooltips to consider both disabled and enabled states. [[#19754](https://github.com/OpenRA/OpenRA/pull/19754)]
 * Streamlined sizes of several UI panels. [[#19681](https://github.com/OpenRA/OpenRA/pull/19681)]
+* Polished the coloring of input labels. [[#19938](https://github.com/OpenRA/OpenRA/pull/19938)]
 * Removed Huntable from support aircraft. [[#19854](https://github.com/OpenRA/OpenRA/pull/19854)]
 * Removed `RemoveFromControlGroupHotkeyLogic` from spectators. [[#19923](https://github.com/OpenRA/OpenRA/pull/19923)]
 
