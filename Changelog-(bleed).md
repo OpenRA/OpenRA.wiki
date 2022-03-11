@@ -138,6 +138,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed wrong animation frames on 'Hide Map' crate effect. [[#19552](https://github.com/OpenRA/OpenRA/pull/19552)]
 * Fixed handicap modifiers changing terrain damage to buildings. [[#19695](https://github.com/OpenRA/OpenRA/pull/19695)]
 * Fixed a crash when building placements are moved out of the map. [[#19732](https://github.com/OpenRA/OpenRA/pull/19732)]
+* Added Force-Move undeploy to Thumper Infantry. [[#19945](https://github.com/OpenRA/OpenRA/pull/19945)]
 * Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
 * Vehicles under 50% health now move at 75% speed. [[#19468](https://github.com/OpenRA/OpenRA/pull/19468)], [[#19720](https://github.com/OpenRA/OpenRA/pull/19720)]
 * Production overlay for multiple Heavy and Light Factories will only display on the primary building. [[#19507](https://github.com/OpenRA/OpenRA/pull/19507)]
