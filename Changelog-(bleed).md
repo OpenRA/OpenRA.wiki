@@ -34,6 +34,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed AIs always using the same direction for sending in support powers. [[#19856](https://github.com/OpenRA/OpenRA/pull/19856)]
 * Fixed projectile shadow rendering. [[#19920](https://github.com/OpenRA/OpenRA/pull/19920)]
 * Fixed aircraft which don't take off after being produced blocking the exit. [[#19918](https://github.com/OpenRA/OpenRA/pull/19918)]
+* Fixed trails overlapping when actors change direction. [[#18503](https://github.com/OpenRA/OpenRA/pull/18503)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831)]
