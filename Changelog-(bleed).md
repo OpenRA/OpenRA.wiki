@@ -44,6 +44,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added transient notifications to the bottom left of the screen. [[#19458](https://github.com/OpenRA/OpenRA/pull/19458), [#19869](https://github.com/OpenRA/OpenRA/pull/19869)]
 * Added support for non-overlapping speech, voice and sound notifications. [[#19667](https://github.com/OpenRA/OpenRA/pull/19667), [#19838](https://github.com/OpenRA/OpenRA/pull/19838), [#19843](https://github.com/OpenRA/OpenRA/pull/19843)]
 * Added a script triggers overlay. [#19745](https://github.com/OpenRA/OpenRA/pull/19745)
+* Added l10n support to server messages. [[#19847](https://github.com/OpenRA/OpenRA/pull/19847)]
 * Improved tooltip display for long map names in the server list, lobby and map chooser. [[#19544](https://github.com/OpenRA/OpenRA/pull/19544), [#19543](https://github.com/OpenRA/OpenRA/pull/19543)]
 * Improved the error message displayed when fetching the battlefield news fails. [[#19776](https://github.com/OpenRA/OpenRA/pull/19776)]
 * Polished the spectator UI for mission replays and multiplayer missions. [[#19635](https://github.com/OpenRA/OpenRA/pull/19635)]
