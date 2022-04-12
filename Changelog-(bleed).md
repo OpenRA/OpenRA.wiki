@@ -202,6 +202,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for overriding the `CannotPlaceNotification` per queue. [[#19944](https://github.com/OpenRA/OpenRA/pull/19944)]
 * Added support for Tiberian Sun style forest fires via the `SpreadsCondition` trait. [[#18730](https://github.com/OpenRA/OpenRA/pull/18730)]
 * Added a backward moving option for `Mobile`. [[#19393](https://github.com/OpenRA/OpenRA/pull/19393)]
+* Added `MissileImage` to `NukePower`. [[#19955](https://github.com/OpenRA/OpenRA/pull/19955)]
 * Fixed various spelling errors. [[#19839](https://github.com/OpenRA/OpenRA/pull/19839)]
 * Fixed passing of target line color and a wrong comment in `Land` activity. [[#19865](https://github.com/OpenRA/OpenRA/pull/19865)]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610)]
