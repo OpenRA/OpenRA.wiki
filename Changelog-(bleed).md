@@ -75,7 +75,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed paratroopers showing two shadows. [[#19315](https://github.com/OpenRA/OpenRA/pull/19315)]
 * Fixed ore mines overlapping the artwork of Service Depots. [[#19137](https://github.com/OpenRA/OpenRA/pull/19137)]
 * Fixed haystacks being selectable. [[#19499](https://github.com/OpenRA/OpenRA/pull/19499)]
-* Fixed sonar pulse being deployable on land. [[#17982](https://github.com/OpenRA/OpenRA/pull/17892)]
+* Fixed sonar pulse being deployable on land. [[#17982](https://github.com/OpenRA/OpenRA/pull/17982)]
 * Fixed Phase Transports not uncloaking while unloading [[#19659](https://github.com/OpenRA/OpenRA/pull/19659)]
 * Fixed a typo in the briefing of the first ant mission. [[#19702](https://github.com/OpenRA/OpenRA/pull/19702)]
 * Fixed issues on the Europe map. [[#19742](https://github.com/OpenRA/OpenRA/pull/19742)]
