@@ -269,6 +269,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Made ISpriteLoader aware of the source file name. [[#19228](https://github.com/OpenRA/OpenRA/pull/19228)]
 * Made control group hotkeys configurable. [[#19666](https://github.com/OpenRA/OpenRA/pull/19666)]
 * Made `WithDockingAnimation` optional for sprite harvesters. [[#19940](https://github.com/OpenRA/OpenRA/pull/19940)]
+* Made `PortableChrono` pausible by conditions. [[#19952](https://github.com/OpenRA/OpenRA/pull/19952)]
 * Updated code to C#7.3 conventions. [[#18995](https://github.com/OpenRA/OpenRA/pull/18995), [#19189](https://github.com/OpenRA/OpenRA/pull/19189), [#19199](https://github.com/OpenRA/OpenRA/pull/19199), [#19222](https://github.com/OpenRA/OpenRA/pull/19222)]
 * Specify interaction bounds relative to the mod tile size. [[#19174](https://github.com/OpenRA/OpenRA/pull/19174)]
 * Corrected synchronization between `StartBurstReport` and `FireDelay`. [[#19931](https://github.com/OpenRA/OpenRA/pull/19931)]
