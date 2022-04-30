@@ -96,6 +96,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed Technicians to have their own selection class. [[#19251](https://github.com/OpenRA/OpenRA/pull/19251)]
 * Changed unit speeds to account for movement code fix. [[#19348](https://github.com/OpenRA/OpenRA/pull/19348)]
 * Lowered selection priority of Thief. [[#19301](https://github.com/OpenRA/OpenRA/pull/19301)]
+* Added voice lines to the Thief. [[#20017](https://github.com/OpenRA/OpenRA/pull/20017)]
 * Balance changes [[#19792](https://github.com/OpenRA/OpenRA/pull/19792)]
   * Longbow anti-ground reload delay 34 (up from 30), burst delay 10 (up from 7)
   * Radar Dome cost 1500 (down from 1800)
