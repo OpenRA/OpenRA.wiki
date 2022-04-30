@@ -42,7 +42,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added configurable hotkeys for team chat (`Enter`) and general chat (`Shift` + `Enter`). [[#19460](https://github.com/OpenRA/OpenRA/pull/19460)]
 * Added option to hide UI feedback messages from the in-game chat. [[#18905](https://github.com/OpenRA/OpenRA/pull/18905)] [[#19794](https://github.com/OpenRA/OpenRA/pull/19794)]
 * Added a panel displaying the lobby options to the ingame menu. [[#19461](https://github.com/OpenRA/OpenRA/pull/19461)]
-* Added transient notifications to the bottom left of the screen. [[#19458](https://github.com/OpenRA/OpenRA/pull/19458), [#19869](https://github.com/OpenRA/OpenRA/pull/19869)]
+* Added text notifications to the bottom left of the screen. [[#19458](https://github.com/OpenRA/OpenRA/pull/19458), [#19869](https://github.com/OpenRA/OpenRA/pull/19869), [#19872](https://github.com/OpenRA/OpenRA/pull/19872)]
 * Added support for non-overlapping speech, voice and sound notifications. [[#19667](https://github.com/OpenRA/OpenRA/pull/19667), [#19838](https://github.com/OpenRA/OpenRA/pull/19838), [#19843](https://github.com/OpenRA/OpenRA/pull/19843)]
 * Added a script triggers overlay. [[#19745](https://github.com/OpenRA/OpenRA/pull/19745)]
 * Added l10n support to server messages. [[#19847](https://github.com/OpenRA/OpenRA/pull/19847), [#19989](https://github.com/OpenRA/OpenRA/pull/19989)]
