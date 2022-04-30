@@ -148,6 +148,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
 * Vehicles under 50% health now move at 75% speed. [[#19468](https://github.com/OpenRA/OpenRA/pull/19468)], [[#19720](https://github.com/OpenRA/OpenRA/pull/19720)]
 * Production overlay for multiple Heavy and Light Factories will only display on the primary building. [[#19507](https://github.com/OpenRA/OpenRA/pull/19507)]
+* Auto-Concrete will no longer spawn on the Freman Sietch actor. [[#20016](https://github.com/OpenRA/OpenRA/pull/20016)]
 
 **Map Editor**
 
