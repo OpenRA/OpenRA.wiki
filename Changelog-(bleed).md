@@ -5,6 +5,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General improvements**
 
+* Clear cached notifications when initializing a new map/mod. [[#20039](https://github.com/OpenRA/OpenRA/pull/20039)]
 * Fixed map-player bots not working on dedicated servers. [[#19418](https://github.com/OpenRA/OpenRA/pull/19418)]
 * Fixed suicides counting as kill in the game score. [[#19625](https://github.com/OpenRA/OpenRA/pull/19625)]
 * Fixed player color in the introduction panel not getting applied. [[#19631](https://github.com/OpenRA/OpenRA/pull/19631)]
