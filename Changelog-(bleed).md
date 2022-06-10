@@ -48,7 +48,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for non-overlapping speech, voice and sound notifications. [[#19667](https://github.com/OpenRA/OpenRA/pull/19667), [#19838](https://github.com/OpenRA/OpenRA/pull/19838), [#19843](https://github.com/OpenRA/OpenRA/pull/19843)]
 * Added a script triggers overlay. [[#19745](https://github.com/OpenRA/OpenRA/pull/19745)]
 * Added l10n support to server messages. [[#19847](https://github.com/OpenRA/OpenRA/pull/19847), [#19989](https://github.com/OpenRA/OpenRA/pull/19989)]
-* Added settings for many previously hardcoded hotkeys. [[#19460](https://github.com/OpenRA/OpenRA/pull/19460), [#19673](https://github.com/OpenRA/OpenRA/pull/19673), [#19666](https://github.com/OpenRA/OpenRA/pull/19666), [#20030](https://github.com/OpenRA/OpenRA/pull/20030)]
+* Added settings for many previously hardcoded hotkeys. [[#19460](https://github.com/OpenRA/OpenRA/pull/19460), [#19673](https://github.com/OpenRA/OpenRA/pull/19673), [#19666](https://github.com/OpenRA/OpenRA/pull/19666), [#20030](https://github.com/OpenRA/OpenRA/pull/20030), [#20029](https://github.com/OpenRA/OpenRA/pull/20029)]
 * Improved tooltip display for long map names in the server list, lobby and map chooser. [[#19544](https://github.com/OpenRA/OpenRA/pull/19544), [#19543](https://github.com/OpenRA/OpenRA/pull/19543)]
 * Improved the error message displayed when fetching the battlefield news fails. [[#19776](https://github.com/OpenRA/OpenRA/pull/19776)]
 * Made range modifiers apply to AreaBeam projectile. [[#20023](https://github.com/OpenRA/OpenRA/pull/20023)]
