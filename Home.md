@@ -13,13 +13,13 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 
 ### Community Resources
 
-* [Serverbrowser](https://openra.net/games/) - List of current OpenRA games
-* [Master Server Stats](https://activity.openra.net/) - Player activity graphs
+* [Server Browser](https://openra.net/games/) - List of current OpenRA games ![Master](https://img.shields.io/website?label=master&up_message=online&url=https%3A%2F%2Fmaster.openra.net)
+* [Master Server Stats](https://activity.openra.net/) - Player activity graphs ![Master Server Stats](https://img.shields.io/website?label=activitiy&up_message=online&url=https%3A%2F%2Factivity.openra.net)
 * [API Reference](https://docs.openra.net) - Documentation for modders [![Documentation Status](https://readthedocs.org/projects/openra/badge/?version=latest)](https://docs.openra.net/en/latest/?badge=latest)
-* [OpenRA - Resources](https://resource.openra.net) - Exchange units, maps and replays
+* [OpenRA - Resources](https://resource.openra.net) - Exchange units, maps and replays ![Resources](https://img.shields.io/website?label=resources&up_message=online&url=https%3A%2F%2Fresource.openra.net)
 * IRC: [#openra](ircs://irc.libera.chat:6697/openra) on Libera.Chat ([webchat](https://web.libera.chat/#openra))
 * [Official Community Discord server](https://discord.openra.net) ![Shield](https://img.shields.io/discord/153649279762694144)
-* [Forums](https://forum.openra.net) - Bulletin Board
+* [Forums](https://forum.openra.net) - Bulletin Board ![Forums](https://img.shields.io/website?label=forum&up_message=online&url=https%3A%2F%2Fforum.openra.net)
 * [Game Replays](https://www.gamereplays.org/openra/)
 * [OpenRA - Red Alert Wiki](http://openra-red-alert.wikia.com/)
 * [PC Gaming Wiki](https://pcgamingwiki.com/wiki/OpenRA)
@@ -45,7 +45,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
   * [[Reviewing]]
 * **[[Compiling]]** - How to setup your development environment
 * [[Branches and Releases]] - Source code organisation and schedules
-* [License](https://github.com/OpenRA/OpenRA/blob/bleed/COPYING) - Legal blurb about Free/Libre Open Source Software
+* [License](https://github.com/OpenRA/OpenRA/blob/bleed/COPYING) - Legal blurb about Free/Libre Open Source Software ![GPL](https://img.shields.io/github/license/OpenRA/OpenRA)
 * [[Coding Standard]] - please follow those when contributing patches
 * [[Playtest or Release Checklist]] - how to fire up the build server and quality assurance
 
