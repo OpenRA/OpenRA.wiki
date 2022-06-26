@@ -174,9 +174,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added sprite loaders for C&C Remastered Collection. [[#18543](https://github.com/OpenRA/OpenRA/pull/18543)]
 * Added engine support for RGBA remap hue/saturation colour shifts. [[#19367](https://github.com/OpenRA/OpenRA/pull/19367)]
 * Added a loader for WSA files. [[#17984](https://github.com/OpenRA/OpenRA/pull/17984), [#19498](https://github.com/OpenRA/OpenRA/pull/19498)]
-* Added a lint check for trait placement on hardcoded actor names. [[#19239](https://github.com/OpenRA/OpenRA/pull/19239)]
-* Added a lint check for invalid tile definitions. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
-* Added a lint check for invalid mouse cursor definitions. [[#17933](https://github.com/OpenRA/OpenRA/pull/17933), [#19351](https://github.com/OpenRA/OpenRA/pull/19351), [#19388](https://github.com/OpenRA/OpenRA/pull/19388)]
 * Added terrain orientation support for Mobile. [[#19569](https://github.com/OpenRA/OpenRA/pull/19569)]
 * Added support for super weapon detected notifications on support powers. [[#19811](https://github.com/OpenRA/OpenRA/pull/19811)]
 * Added support for always showing detection circles. [[#19899](https://github.com/OpenRA/OpenRA/pull/19899)]
@@ -194,7 +191,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a hidden `Game.EnableDiscordService` setting to disable the Discord client integration. [[#19343](https://github.com/OpenRA/OpenRA/pull/19343), [#19537](https://github.com/OpenRA/OpenRA/pull/19537)]
 * Added EngineRootPath csproj property to simplify SDK inheritance. [[#19413](https://github.com/OpenRA/OpenRA/pull/19413)]
 * Added ValidRelationships checks to BlocksProjectiles and Gate. [[#18796](https://github.com/OpenRA/OpenRA/pull/18796)]
-* Added linting for the Dune 2K building placement preview. [[#19437](https://github.com/OpenRA/OpenRA/pull/19437)]
 * Added support for mod defined flash images. [[#19444](https://github.com/OpenRA/OpenRA/pull/19444)]
 * Added disabled HitShape rendering to the "Show Combat Geometry" debug rendering. [[#19467](https://github.com/OpenRA/OpenRA/pull/19467)]
 * Added support for specifying the type and amount of resources destroyed by `DestroyResourceWarhead`. [[#18795](https://github.com/OpenRA/OpenRA/pull/18795)]
@@ -304,6 +300,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Utility**
 * Fixed memory leaks during map lint checks. [[#19649](https://github.com/OpenRA/OpenRA/pull/19649)]
+* Added a lint check for trait placement on hardcoded actor names. [[#19239](https://github.com/OpenRA/OpenRA/pull/19239)]
+* Added a lint check for invalid tile definitions. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
+* Added a lint check for invalid mouse cursor definitions. [[#17933](https://github.com/OpenRA/OpenRA/pull/17933), [#19351](https://github.com/OpenRA/OpenRA/pull/19351), [#19388](https://github.com/OpenRA/OpenRA/pull/19388)]
+* Added a lint check for the Dune 2K building placement preview. [[#19437](https://github.com/OpenRA/OpenRA/pull/19437)]
 * Added option to run in VSCode. [[#20009](https://github.com/OpenRA/OpenRA/pull/20009)]
 * Added EmmyLua export. [[#19763](https://github.com/OpenRA/OpenRA/pull/19763)]
 * Added ability to run commands directly from utility.cmd on Windows. [[#20010](https://github.com/OpenRA/OpenRA/pull/20010)]
