@@ -1,7 +1,7 @@
 **[RA - April-June 2022, 1v1 Red Alert Global League (RAGL) Season 12](http://ragl.org/)**
 * Support: TTTPPP, .1, anjew, milkman
 * Versions: release-20210321
-* Maps: 
+* Maps: [Agita [RAGL-12]](https://resource.openra.net/maps/46761/), [Annihilate [RAGL-12]](https://resource.openra.net/maps/46762/), [Chernobyl 1v1 [RAGL-12]](https://resource.openra.net/maps/46881/), [Dover [RAGL-12]](https://resource.openra.net/maps/46764/), [Enthrall [RAGL-12]](https://resource.openra.net/maps/46765/), [Jungle Boogie [RAGL-12]](https://resource.openra.net/maps/47309/), [Rediscovery [RAGL-12]](https://resource.openra.net/maps/46772/), [Schwerpunkt [RAGL-12]](https://resource.openra.net/maps/46767/), [Subjugated [RAGL-12]](https://resource.openra.net/maps/46768/), [Sullied Valleys [RAGL-12]](https://resource.openra.net/maps/46769/), [Summer Camp [RAGL-12]](https://resource.openra.net/maps/46770/), [Titan V.I.P [RAGL-12]](https://resource.openra.net/maps/46771/)
 * Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution)), FiveAces ([YouTube](https://www.youtube.com/user/CovertFlobert/videos)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001))
 * Players: 32
 * Prizes: $180
