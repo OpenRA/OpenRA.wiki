@@ -90,7 +90,7 @@ Drive it next to a new ore field and right-click on it, to convert it into a con
 
 ![8](http://i.imgur.com/DUewjPx.png)
 
-**Important:** Moving your build radius with your MCV, will have you lose the right to build on the old place. It is therefore advised to keep some defense turrets ore mobile units there to keep your buildings defended.
+**Important:** Moving your build radius with your MCV, will have you lose the right to build on the old place. It is therefore advised to keep some defense turrets or mobile units there to keep your buildings defended.
 
 A less risky method is building a weapons factory and a service depot. Together they grant you access to build additional MCVs. Not only will this allow you to construct while one truck is on the move, you will get additional build space on the map and buildings are constructed a little faster with more than one construction yard active.
 
