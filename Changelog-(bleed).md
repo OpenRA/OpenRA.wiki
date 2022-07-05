@@ -305,6 +305,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a lint check for invalid tile definitions. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927)]
 * Added a lint check for invalid mouse cursor definitions. [[#17933](https://github.com/OpenRA/OpenRA/pull/17933), [#19351](https://github.com/OpenRA/OpenRA/pull/19351), [#19388](https://github.com/OpenRA/OpenRA/pull/19388)]
 * Added a lint check for the Dune 2K building placement preview. [[#19437](https://github.com/OpenRA/OpenRA/pull/19437)]
+* Added a lint check for maps without playable player. [[#20095](https://github.com/OpenRA/OpenRA/pull/20095)]
 * Added option to run in VSCode. [[#20009](https://github.com/OpenRA/OpenRA/pull/20009)]
 * Added EmmyLua export. [[#19763](https://github.com/OpenRA/OpenRA/pull/19763)]
 * Added ability to run commands directly from utility.cmd on Windows. [[#20010](https://github.com/OpenRA/OpenRA/pull/20010)]
