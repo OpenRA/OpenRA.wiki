@@ -39,6 +39,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed new maps requiring a reload of the game to be shown. [[#19885](https://github.com/OpenRA/OpenRA/pull/19885), [#20005](https://github.com/OpenRA/OpenRA/pull/20005)]
 * Fixed actors trying to find paths outside of map. [[#20001](https://github.com/OpenRA/OpenRA/pull/20001)]
 * Fixed starting units game crash. [[#20043](https://github.com/OpenRA/OpenRA/pull/20043)]
+* Fixed a crash when loading empty video files. [[#20006](https://github.com/OpenRA/OpenRA/pull/20006)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831)]
