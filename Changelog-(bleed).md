@@ -106,7 +106,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed unit speeds to account for movement code fix. [[#19348](https://github.com/OpenRA/OpenRA/pull/19348)]
 * Lowered selection priority of Thief. [[#19301](https://github.com/OpenRA/OpenRA/pull/19301)]
 * Added voice lines to the Thief. [[#20017](https://github.com/OpenRA/OpenRA/pull/20017)]
-* Balance changes [[#19792](https://github.com/OpenRA/OpenRA/pull/19792)]
+* Balance changes [[#19792](https://github.com/OpenRA/OpenRA/pull/19792), [#20007](https://github.com/OpenRA/OpenRA/pull/20007)]
   * Longbow anti-ground reload delay 34 (up from 30), burst delay 10 (up from 7)
   * Radar Dome cost 1500 (down from 1800)
   * Ranger speed 160 (down from 170), vision 7c0 (down from 8c0)
@@ -120,6 +120,9 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Mine health 5000 (down from 10000)
   * Parabombs come from a single badger (down from 3), with health 40000 (up from 30000) and 10 bombs (up from 5)
     * Each bomb has range 6c0 (up from 3c0), fall speed 50 (up from 40), spread 1000 (up from 768), damage vs none 40 (up from 30) and vs wood 60 (up from 30)
+  * Pillbox attack speed increased from 30 to 35
+  * Flame Tower attack speed increased from 65 to 70
+  * Infantry prone duration reduced from 100 to 50 (from 4 to 2 seconds)
 
 **Tiberian Dawn**
 
