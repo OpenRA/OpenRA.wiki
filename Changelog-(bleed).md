@@ -120,8 +120,8 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Mine health 5000 (down from 10000)
   * Parabombs come from a single badger (down from 3), with health 40000 (up from 30000) and 10 bombs (up from 5)
     * Each bomb has range 6c0 (up from 3c0), fall speed 50 (up from 40), spread 1000 (up from 768), damage vs none 40 (up from 30) and vs wood 60 (up from 30)
-  * Pillbox attack speed increased from 30 to 35
-  * Flame Tower attack speed increased from 65 to 70
+  * Pillbox attack speed decreased from 30 to 35
+  * Flame Tower attack speed decreased from 65 to 70
   * Infantry prone duration reduced from 100 to 50 (from 4 to 2 seconds)
 
 **Tiberian Dawn**
