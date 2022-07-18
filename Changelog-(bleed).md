@@ -221,8 +221,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for mods to replace UnitOrderGenerator with their own default. [[#19504](https://github.com/OpenRA/OpenRA/pull/19504)]
 * Added automatic documentation generation for sequences. [[#19986](https://github.com/OpenRA/OpenRA/pull/19986), [#20087](https://github.com/OpenRA/OpenRA/pull/20087)]
 * Added a sequence check to `PaletteFromEmbeddedSpritePalette` [[20111](https://github.com/OpenRA/OpenRA/pull/20111)]
-* Added palette `PaletteFromGreyscale` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044)]
-* Fixed field `RemapIndex` always needing a value in `paletteColorPickerPalette`, `FixedColorPalette`, `IndexedPlayerPalette`, `PlayerColorPalette` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044)]
 * Fixed various spelling errors. [[#19839](https://github.com/OpenRA/OpenRA/pull/19839)]
 * Fixed passing of target line color and a wrong comment in `Land` activity. [[#19865](https://github.com/OpenRA/OpenRA/pull/19865)]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610)]
@@ -309,6 +307,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added per actor name `CarryableConditions` to `Carryall`. [[#19842](https://github.com/OpenRA/OpenRA/pull/19842)]
    * Added `GrantExternalConditionPower` footprint sequence to linting and docs. [[#19884](https://github.com/OpenRA/OpenRA/pull/19884)]
    * Added palette `PaletteFromGreyscale` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044)]
+   * Fixed field `RemapIndex` requiring a value in `paletteColorPickerPalette`, `FixedColorPalette`, `IndexedPlayerPalette`, `PlayerColorPalette` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044)]
 
 
 **Utility**
