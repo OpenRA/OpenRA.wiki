@@ -79,6 +79,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed Huntable from support aircraft. [[#19854](https://github.com/OpenRA/OpenRA/pull/19854)]
 * Removed `RemoveFromControlGroupHotkeyLogic` from spectators. [[#19923](https://github.com/OpenRA/OpenRA/pull/19923)]
 * Changed how `PlayerExperience` is calculated. [[#20110](https://github.com/OpenRA/OpenRA/pull/20110)]
+* Refactored checkbox. [[#20081](https://github.com/OpenRA/OpenRA/pull/20081)]
 
 **Red Alert**
 
