@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed actors trying to find paths outside of map. [[#20001](https://github.com/OpenRA/OpenRA/pull/20001)]
 * Fixed starting units game crash. [[#20043](https://github.com/OpenRA/OpenRA/pull/20043)]
 * Fixed a crash when loading empty video files. [[#20006](https://github.com/OpenRA/OpenRA/pull/20006)]
+* Fixed games starting with only spectators. [[#20086](https://github.com/OpenRA/OpenRA/pull/20086)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831)]
@@ -315,8 +316,6 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added palette `PaletteFromGreyscale` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044)]
    * Fixed field `RemapIndex` requiring a value in `paletteColorPickerPalette`, `FixedColorPalette`, `IndexedPlayerPalette`, `PlayerColorPalette` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044)]
    * Fixed `GrantConditionOnPowerState` not being usable on player actors. [[#20027](https://github.com/OpenRA/OpenRA/pull/20027)]
-
-
 
 **Utility**
 * Fixed memory leaks during map lint checks. [[#19649](https://github.com/OpenRA/OpenRA/pull/19649)]
