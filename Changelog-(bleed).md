@@ -314,6 +314,8 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added `GrantExternalConditionPower` footprint sequence to linting and docs. [[#19884](https://github.com/OpenRA/OpenRA/pull/19884)]
    * Added palette `PaletteFromGreyscale` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044)]
    * Fixed field `RemapIndex` requiring a value in `paletteColorPickerPalette`, `FixedColorPalette`, `IndexedPlayerPalette`, `PlayerColorPalette` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044)]
+   * Fixed `GrantConditionOnPowerState` not being usable on player actors. [[#20027](https://github.com/OpenRA/OpenRA/pull/20027)]
+
 
 
 **Utility**
