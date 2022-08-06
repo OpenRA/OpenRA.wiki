@@ -41,6 +41,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed starting units game crash. [[#20043](https://github.com/OpenRA/OpenRA/pull/20043)]
 * Fixed a crash when loading empty video files. [[#20006](https://github.com/OpenRA/OpenRA/pull/20006)]
 * Fixed games starting with only spectators. [[#20086](https://github.com/OpenRA/OpenRA/pull/20086)]
+* Fixed actors with `AttackFollow` ignoring their current target when ordered to attack move. [[#20038](https://github.com/OpenRA/OpenRA/pull/20038)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980)]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043)]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831)]
