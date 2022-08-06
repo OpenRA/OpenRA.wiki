@@ -228,6 +228,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added automatic documentation generation for sequences. [[#19986](https://github.com/OpenRA/OpenRA/pull/19986), [#20087](https://github.com/OpenRA/OpenRA/pull/20087)]
 * Added a sequence check to `PaletteFromEmbeddedSpritePalette` [[#20111](https://github.com/OpenRA/OpenRA/pull/20111)]
 * Added support for specifying defenses in `BaseBuilderBotModule`. [[#20155](https://github.com/OpenRA/OpenRA/pull/20155)]
+* Added additional performance graph colors. [[#20160](https://github.com/OpenRA/OpenRA/pull/20160)]
 * Fixed various spelling errors. [[#19839](https://github.com/OpenRA/OpenRA/pull/19839)]
 * Fixed passing of target line color and a wrong comment in `Land` activity. [[#19865](https://github.com/OpenRA/OpenRA/pull/19865)]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610)]
