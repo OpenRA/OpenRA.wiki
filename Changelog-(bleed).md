@@ -164,6 +164,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash in the legacy map import when walls are present. [[#19954](https://github.com/OpenRA/OpenRA/pull/19954)]
 * Added original faction colors in single-player campaign. [[#19954](https://github.com/OpenRA/OpenRA/pull/19954)]
 * Added Force-Move undeploy to Thumper Infantry. [[#19945](https://github.com/OpenRA/OpenRA/pull/19945)]
+* Added directional targeting support to Ornithopter strikes. [[#20148](https://github.com/OpenRA/OpenRA/pull/20148)]
 * Aligned weapons to better match the original. [[#20137](https://github.com/OpenRA/OpenRA/pull/20137)]
 * Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044)]
 * Vehicles under 50% health now move at 75% speed. [[#19468](https://github.com/OpenRA/OpenRA/pull/19468)], [[#19720](https://github.com/OpenRA/OpenRA/pull/19720)]
