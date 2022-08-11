@@ -231,6 +231,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a sequence check to `PaletteFromEmbeddedSpritePalette` [[#20111](https://github.com/OpenRA/OpenRA/pull/20111)]
 * Added support for specifying defenses in `BaseBuilderBotModule`. [[#20155](https://github.com/OpenRA/OpenRA/pull/20155)]
 * Added additional performance graph colors. [[#20160](https://github.com/OpenRA/OpenRA/pull/20160)]
+* Added Tiberian Sun Orca Carryall and Transport exhaust effects [[#18608](https://github.com/OpenRA/OpenRA/pull/18608)]
 * Fixed various spelling errors. [[#19839](https://github.com/OpenRA/OpenRA/pull/19839)]
 * Fixed passing of target line color and a wrong comment in `Land` activity. [[#19865](https://github.com/OpenRA/OpenRA/pull/19865)]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610)]
@@ -320,6 +321,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added `GrantExternalConditionPower` footprint sequence to linting and docs. [[#19884](https://github.com/OpenRA/OpenRA/pull/19884)]
    * Added palette `PaletteFromGreyscale` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044)]
    * Added support for multiple `AttackBase` traits to `With(Turret)AimAnimation` [[#20064](https://github.com/OpenRA/OpenRA/pull/20064)]
+   * Added `WithAircraftLandingEffect` [[#18608](https://github.com/OpenRA/OpenRA/pull/18608)]
    * Fixed field `RemapIndex` requiring a value in `paletteColorPickerPalette`, `FixedColorPalette`, `IndexedPlayerPalette`, `PlayerColorPalette` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044)]
    * Fixed `GrantConditionOnPowerState` not being usable on player actors. [[#20027](https://github.com/OpenRA/OpenRA/pull/20027)] 
 
