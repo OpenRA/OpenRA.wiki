@@ -36,7 +36,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed projectile shadow rendering. [[#19920](https://github.com/OpenRA/OpenRA/pull/19920)]
 * Fixed aircraft which don't take off after being produced blocking the exit. [[#19918](https://github.com/OpenRA/OpenRA/pull/19918)]
 * Fixed trails overlapping when actors change direction. [[#18503](https://github.com/OpenRA/OpenRA/pull/18503)]
-* Fixed new maps requiring a reload of the game to be shown. [[#19885](https://github.com/OpenRA/OpenRA/pull/19885), [#20005](https://github.com/OpenRA/OpenRA/pull/20005), [#20031](https://github.com/OpenRA/OpenRA/pull/20031)]
+* Fixed new maps requiring a reload of the game to be shown. [[#19885](https://github.com/OpenRA/OpenRA/pull/19885), [#20005](https://github.com/OpenRA/OpenRA/pull/20005), [#20031](https://github.com/OpenRA/OpenRA/pull/20031) [#20127](https://github.com/OpenRA/OpenRA/pull/20127)]
 * Fixed actors trying to find paths outside of map. [[#20001](https://github.com/OpenRA/OpenRA/pull/20001)]
 * Fixed starting units game crash. [[#20043](https://github.com/OpenRA/OpenRA/pull/20043)]
 * Fixed a crash when loading empty video files. [[#20006](https://github.com/OpenRA/OpenRA/pull/20006)]
