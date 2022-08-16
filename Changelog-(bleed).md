@@ -255,6 +255,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `LineBuild`s custom segment checks and the use of `Replacable` with `LineBuild`. [[#19946](https://github.com/OpenRA/OpenRA/pull/19946)]
 * Fixed Army Spectator tab not using `FactionImages`. [[#19956](https://github.com/OpenRA/OpenRA/pull/19956)]
 * Fixed tab completion to work for all available commands. [[#20147](https://github.com/OpenRA/OpenRA/pull/20147)]
+* Fixed faction names not getting truncated inside ingame menu [[#20176](https://github.com/OpenRA/OpenRA/pull/20176)]
 * Significantly overhauled map resources and rendering. [[#19059](https://github.com/OpenRA/OpenRA/pull/19059), [#19080](https://github.com/OpenRA/OpenRA/pull/19080), [#19090](https://github.com/OpenRA/OpenRA/pull/19090), [#19321](https://github.com/OpenRA/OpenRA/pull/19321), [#19656](https://github.com/OpenRA/OpenRA/pull/19656), [#19789](https://github.com/OpenRA/OpenRA/pull/19789)]
 * Replaced hardcoded tilesets with mod-defined tileset loaders. [[#18728](https://github.com/OpenRA/OpenRA/pull/18728)]
 * Replaced custom placement preview palettes with explicit alpha values. [[#18942](https://github.com/OpenRA/OpenRA/pull/18942)]
