@@ -74,7 +74,7 @@ Rules:
 		LobbyPrerequisiteCheckbox@GLOBALFACTUNDEPLOY: #enable re-deployable MCV (only RA and CNC)
 			Enabled: true
 			Locked: true
-		LobbyPrerequisiteCheckbox@REUSABLEENGINEERS:
+		LobbyPrerequisiteCheckbox@REUSABLEENGINEERS: #enable re-usable engineers (only RA)
 			Enabled: true
 			Locked: true
 		PlayerResources:
