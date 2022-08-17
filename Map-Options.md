@@ -56,7 +56,7 @@ Rules:
 			AllyBuildRadiusCheckboxEnabled: true #can build in allies base
 			AllyBuildRadiusCheckboxLocked: true
 			BuildRadiusCheckboxEnabled: true #no build radius limitations
-			BuildRadiusCheckboxLocked: true		
+			BuildRadiusCheckboxLocked: true
 		SpawnMPUnits:
 			DropdownLocked: true
 			StartingUnitsClass: none #this means MCV only
@@ -64,7 +64,7 @@ Rules:
 			
 	Player:
 		Shroud:
-			ExploredMapCheckboxEnabled: true	
+			ExploredMapCheckboxEnabled: true
 			ExploredMapCheckboxLocked: true
 			FogCheckboxLocked: true
 			FogCheckboxEnabled: true
@@ -73,11 +73,14 @@ Rules:
 			Locked: true
 		LobbyPrerequisiteCheckbox@GLOBALFACTUNDEPLOY: #enable re-deployable MCV (only RA and CNC)
 			Enabled: true
-			Locked: true		
+			Locked: true
+		LobbyPrerequisiteCheckbox@REUSABLEENGINEERS:
+			Enabled: true
+			Locked: true
 		PlayerResources:
-			SelectableCash: 2500, 5000, 7500, 10000 
+			SelectableCash: 2500, 5000, 7500, 10000
 			#these are the defaults, make sure to add your desired value into this list!
-			DefaultCash: 5000 
+			DefaultCash: 5000
 			#only set to something listed before (other players can't join your game if you don't)
 			DefaultCashDropdownLocked: true
 ```
