@@ -54,6 +54,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added settings for many previously hardcoded hotkeys. [[#19460](https://github.com/OpenRA/OpenRA/pull/19460), [#19673](https://github.com/OpenRA/OpenRA/pull/19673), [#19666](https://github.com/OpenRA/OpenRA/pull/19666), [#20030](https://github.com/OpenRA/OpenRA/pull/20030), [#20029](https://github.com/OpenRA/OpenRA/pull/20029), [#20033](https://github.com/OpenRA/OpenRA/pull/20033)]
 * Added an option to disable chat in replays. [[#20076](https://github.com/OpenRA/OpenRA/pull/20076)]
 * Added an anti-flooding mechanism for when several messages are sent in a short time span. [[#20125](https://github.com/OpenRA/OpenRA/pull/20215)]
+* Added per player mutes. [[#20100](https://github.com/OpenRA/OpenRA/pull/20100)]
 * Improved tooltip display for long map names in the server list, lobby and map chooser. [[#19544](https://github.com/OpenRA/OpenRA/pull/19544), [#19543](https://github.com/OpenRA/OpenRA/pull/19543)]
 * Improved the error message displayed when fetching the battlefield news fails. [[#19776](https://github.com/OpenRA/OpenRA/pull/19776)]
 * Made range modifiers apply to AreaBeam projectile. [[#20023](https://github.com/OpenRA/OpenRA/pull/20023)]
