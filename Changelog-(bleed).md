@@ -86,7 +86,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed `RemoveFromControlGroupHotkeyLogic` from spectators. [[#19923](https://github.com/OpenRA/OpenRA/pull/19923)]
 * Changed how `PlayerExperience` is calculated. [[#20110](https://github.com/OpenRA/OpenRA/pull/20110)]
 * Refactored `CheckboxWidget`. [[#20081](https://github.com/OpenRA/OpenRA/pull/20081)]
-* Refactored `ScrollItemWidget`. [[#20218](https://github.com/OpenRA/OpenRA/pull/20218)]
+* Refactored `ScrollItemWidget`. [[#20218](https://github.com/OpenRA/OpenRA/pull/20218), [#20231](https://github.com/OpenRA/OpenRA/pull/20231)]
 * Fixed a crash when missions have no briefing text. [[#20134](https://github.com/OpenRA/OpenRA/pull/20134)]
 
 **Red Alert**
