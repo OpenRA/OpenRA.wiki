@@ -38,6 +38,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed trails overlapping when actors change direction. [[#18503](https://github.com/OpenRA/OpenRA/pull/18503)]
 * Fixed new maps requiring a reload of the game to be shown. [[#19885](https://github.com/OpenRA/OpenRA/pull/19885), [#20005](https://github.com/OpenRA/OpenRA/pull/20005), [#20031](https://github.com/OpenRA/OpenRA/pull/20031), [#20127](https://github.com/OpenRA/OpenRA/pull/20127), [#20198](https://github.com/OpenRA/OpenRA/pull/20198), [#20123](https://github.com/OpenRA/OpenRA/pull/20123)]
 * Fixed actors trying to find paths outside of map. [[#20001](https://github.com/OpenRA/OpenRA/pull/20001), [#20199](https://github.com/OpenRA/OpenRA/pull/20199)]
+* Fixed impassable obstacles being ignored by the path finder. [[#20189](https://github.com/OpenRA/OpenRA/pull/20189)]
 * Fixed starting units game crash. [[#20043](https://github.com/OpenRA/OpenRA/pull/20043)]
 * Fixed a crash when loading empty video files. [[#20006](https://github.com/OpenRA/OpenRA/pull/20006)]
 * Fixed games starting with only spectators. [[#20086](https://github.com/OpenRA/OpenRA/pull/20086)]
