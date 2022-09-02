@@ -63,6 +63,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved the error message displayed when fetching the battlefield news fails. [[#19776](https://github.com/OpenRA/OpenRA/pull/19776)]
 * Made range modifiers apply to AreaBeam projectile. [[#20023](https://github.com/OpenRA/OpenRA/pull/20023)]
 * Made game timer in replays only blink on pause. [[#20116](https://github.com/OpenRA/OpenRA/pull/20116)]
+* Moved the game speed lobby dropdown before the time limit dropdown. [[#20242](https://github.com/OpenRA/OpenRA/pull/20242)]
 * Polished the spectator UI for mission replays and multiplayer missions. [[#19635](https://github.com/OpenRA/OpenRA/pull/19635)]
 * Polished contrail colors and length. [[#19089](https://github.com/OpenRA/OpenRA/pull/19089)]
 * Changed harvesters to only search for refineries when needing to unload. [[#18586](https://github.com/OpenRA/OpenRA/pull/18586)]
