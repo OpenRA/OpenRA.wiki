@@ -352,6 +352,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Packaging**
 * Changed toolchain and release packages to use .NET 6 by default. [[#18947](https://github.com/OpenRA/OpenRA/pull/18947), [#17989](https://github.com/OpenRA/OpenRA/pull/17989), [#18955](https://github.com/OpenRA/OpenRA/pull/18955), [#19045](https://github.com/OpenRA/OpenRA/pull/19045), [#19026](https://github.com/OpenRA/OpenRA/pull/19026), [#19225](https://github.com/OpenRA/OpenRA/pull/19225), [#19293](https://github.com/OpenRA/OpenRA/pull/19293), [#19325](https://github.com/OpenRA/OpenRA/pull/19325), [#19379](https://github.com/OpenRA/OpenRA/pull/19379), [#19389](https://github.com/OpenRA/OpenRA/pull/19389), [#19687](https://github.com/OpenRA/OpenRA/pull/19687), [#19737](https://github.com/OpenRA/OpenRA/pull/19737), [#19836](https://github.com/OpenRA/OpenRA/pull/19836), [#19780](https://github.com/OpenRA/OpenRA/pull/19780), [#19887](https://github.com/OpenRA/OpenRA/pull/19887), [#19902](https://github.com/OpenRA/OpenRA/pull/19902), [#20008](https://github.com/OpenRA/OpenRA/pull/20008)]
+* Modding documentation now requires Python 3. [[#19948](https://github.com/OpenRA/OpenRA/pull/19948)]
 * Fixed several issues with the macOS compatibility build. [[#19539](https://github.com/OpenRA/OpenRA/pull/19539), [#19886](https://github.com/OpenRA/OpenRA/pull/19886)]
 * Improved Makefile robustness. [[#20069](#https://github.com/OpenRA/OpenRA/pull/20069)]
 * Disabled markup in the error dialogue error messages. [[#20072](https://github.com/OpenRA/OpenRA/pull/20072)]
