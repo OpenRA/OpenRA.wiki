@@ -284,7 +284,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved handling of game speed options. [[#19297](https://github.com/OpenRA/OpenRA/pull/19297)]
 * Improved minimap creation. [[#19572](https://github.com/OpenRA/OpenRA/pull/19572)]
 * Improved the `launch-game.sh` zenity mod selector. [[#19703](https://github.com/OpenRA/OpenRA/pull/19703)]
-* Improved pathfinder performance for long travel distance. [[#19591](https://github.com/OpenRA/OpenRA/pull/19591)]
+* Improved pathfinder performance for long travel distance. [[#19591](https://github.com/OpenRA/OpenRA/pull/19591), [#20239](https://github.com/OpenRA/OpenRA/pull/20239)]
 * Improved weapon documentation. [[#20219](https://github.com/OpenRA/OpenRA/pull/20219)]
 * Added documentation to TeslaZap. [[#20249](https://github.com/OpenRA/OpenRA/pull/20249)]
 * Removed unused code from .aud reader. [[#18911](https://github.com/OpenRA/OpenRA/pull/18911)]
