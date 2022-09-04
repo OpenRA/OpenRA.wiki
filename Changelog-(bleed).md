@@ -60,6 +60,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added per player mutes. [[#20100](https://github.com/OpenRA/OpenRA/pull/20100)]
 * Added user dialog to map editor when saving on top of other maps [[#20123](https://github.com/OpenRA/OpenRA/pull/20123)]
 * Added `.png` to UID generation when saving maps as format `12`. [[#19891](https://github.com/OpenRA/OpenRA/pull/19891)]
+* Added an option to limit FPS to logic tick rate. [[#19595](https://github.com/OpenRA/OpenRA/pull/19595)]
 * Improved tooltip display for long map names in the server list, lobby and map chooser. [[#19544](https://github.com/OpenRA/OpenRA/pull/19544), [#19543](https://github.com/OpenRA/OpenRA/pull/19543)]
 * Improved the error message displayed when fetching the battlefield news fails. [[#19776](https://github.com/OpenRA/OpenRA/pull/19776)]
 * Made range modifiers apply to AreaBeam projectile. [[#20023](https://github.com/OpenRA/OpenRA/pull/20023)]
