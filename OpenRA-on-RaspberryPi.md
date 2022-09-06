@@ -5,6 +5,7 @@ OpenRA is now playable on an unmodified Raspberry Pi 4.  Improved performance is
 
 1. Install [Raspberry Pi OS](https://www.raspberrypi.org/downloads/raspberry-pi-os/) with desktop, Buster (version 10) or later.
 1. Install the latest Mono per [these instructions](https://mono-project.com/download/stable/#download-lin-raspbian)
+    1. If using 64-bit Raspberry Pi OS, you may need to install using the Debian repository (`stable-buster`) instead (of `stable-raspbianbuster`), as the `amd64` architecture may not be available in that release.
 1. Install required packages per [INSTALL.md](https://github.com/OpenRA/OpenRA/blob/bleed/INSTALL.md#debianubuntu)
 1. Following the [compiling instructions](https://github.com/OpenRA/OpenRA/wiki/Compiling), focusing on the Linux/Mac section or use this quick-start:
     1. Download the latest release source tarball (*.tar.bz2) from [here](https://github.com/OpenRA/OpenRA/releases)
