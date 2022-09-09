@@ -45,6 +45,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed actors with `AttackFollow` ignoring their current target when ordered to attack move. [[#20038](https://github.com/OpenRA/OpenRA/pull/20038 "Fix actors with AttackFollow moving away from their targets on amove")]
 * Fixed radar crashing when dealing with large heights on isometric maps. [[#19800](https://github.com/OpenRA/OpenRA/pull/19800 "Prevent radar crash when dealing with map height.")]
 * Fixed the game sometimes crashing when a player was kicked [[#20057](https://github.com/OpenRA/OpenRA/pull/20057 "Fix a crash with BlockingCollection in Connection")]
+* Fixed the game UI allowing empty input fields. [[#20272](https://github.com/OpenRA/OpenRA/pull/20272)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980 "Add player random faction info in the objectives panel")]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043 "Added a 'structure sold' notification")]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831 "Added configurable tooltips to the Discord integration")]
