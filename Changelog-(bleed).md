@@ -209,6 +209,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for displaying voxels in the asset browser. [[#17803](https://github.com/OpenRA/OpenRA/pull/17803 "Added voxel support to the assetbrowser")]
 * Added a scale slider to the asset browser. [[#19143](https://github.com/OpenRA/OpenRA/pull/19143 "Made some slight improvements to the AssetBrowser")]
 * Added audio playback support to the asset browser. [[#19143](https://github.com/OpenRA/OpenRA/pull/19143 "Made some slight improvements to the AssetBrowser")]
+* Added filtering by asset type in the AssetBrowser. [[#20025](https://github.com/OpenRA/OpenRA/pull/20025 "Added filtering by asset type in the AssetBrowser")]
 * Added support for custom settings panels. [[#18948](https://github.com/OpenRA/OpenRA/pull/18948 "Split settings panels logic and add support for custom panels")]
 * Added support to detect game installations by uninstaller location. [[#18916](https://github.com/OpenRA/OpenRA/pull/18916 "Added support to detect game installations by uninstaller location")]
 * Added `Cursor` override for buttons and new `ButtonCursor`, `DefaultCursor`, `WorldSelectCursor`, `WorldDefaultCursor` chrome metric properties. [[#18458](https://github.com/OpenRA/OpenRA/pull/18458 "Added UI cursor configuration to chrome metric")]
