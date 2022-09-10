@@ -323,7 +323,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * `SmokeTrailWhenDamaged`: Trait has been removed. Use `LeavesTrails` instead. [[#19152](https://github.com/OpenRA/OpenRA/pull/19152 "Remove SmokeTrailWhenDamaged")]
    * `WithAimAnimation`: Fixed that it would continue to aim after attack stopped. [[#19215](https://github.com/OpenRA/OpenRA/pull/19215 "Fixed aiming not propertly stopped.")]
    * Renamed `SpawnMPUnits` to `SpawnStartingUnits`, `MPStartUnits` to `StartingUnits`, `MPStartLocations` to `MapStartingLocations`, and `CreateMPPlayers` to `CreateMapPlayers`. [[#18836](https://github.com/OpenRA/OpenRA/pull/18836 "Rename several MP traits")]
-   * Renamed `VeteranProductionIconOverlay` to `ProductionIconOverlayManager` and added support for multiple overlays [[#19916](https://github.com/OpenRA/OpenRA/pull/19916 "Implement further customisation options for ProductionIconOverlays.")]
+   * Renamed `VeteranProductionIconOverlay` to `ProductionIconOverlayManager` and added support for multiple overlays [[#19916](https://github.com/OpenRA/OpenRA/pull/19916 "Implement further customisation options for ProductionIconOverlays."), [#20260](https://github.com/OpenRA/OpenRA/pull/20260)]
    * Added condition support to `Contrail`. [[#19076](https://github.com/OpenRA/OpenRA/pull/19076 "Make Contrail conditional and public")]
    * Added condition support to `ExplosionOnDamageTransition`. [[#19207](https://github.com/OpenRA/OpenRA/pull/19207 "ExplosionOnDamageTransition now Conditional.")]
    * Added condition support to `ActorLostNotification`. [[#19246](https://github.com/OpenRA/OpenRA/pull/19246 "Add condition support to ActorLostNotification.")]
