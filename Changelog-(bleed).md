@@ -46,6 +46,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed radar crashing when dealing with large heights on isometric maps. [[#19800](https://github.com/OpenRA/OpenRA/pull/19800 "Prevent radar crash when dealing with map height.")]
 * Fixed the game sometimes crashing when a player was kicked [[#20057](https://github.com/OpenRA/OpenRA/pull/20057 "Fix a crash with BlockingCollection in Connection")]
 * Fixed the game UI allowing empty input fields. [[#20272](https://github.com/OpenRA/OpenRA/pull/20272), [#20273](https://github.com/OpenRA/OpenRA/pull/20273)]
+* Fixed a crash when trying to pathfind from unusable custom movement layers. [[#20213](https://github.com/OpenRA/OpenRA/pull/20213)]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980 "Add player random faction info in the objectives panel")]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043 "Added a 'structure sold' notification")]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831 "Added configurable tooltips to the Discord integration")]
