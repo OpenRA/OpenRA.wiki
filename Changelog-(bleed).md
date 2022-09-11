@@ -179,6 +179,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added original faction colors in single-player campaign. [[#19954](https://github.com/OpenRA/OpenRA/pull/19954 "Add missing PlayerReferences in D2k map import")]
 * Added Force-Move undeploy to Thumper Infantry. [[#19945](https://github.com/OpenRA/OpenRA/pull/19945 "Add Force-Move undeploy to D2k Thumper Infantry")]
 * Added directional targeting support to Ornithopter strikes. [[#20148](https://github.com/OpenRA/OpenRA/pull/20148 "Add directional support to D2K ornithopters")]
+* Added an in-game encyclopedia [[#19506](https://github.com/OpenRA/OpenRA/pull/19506 "Added an in-game encyclopedia to Dune 2000")]
 * Aligned weapons to better match the original. [[#20137](https://github.com/OpenRA/OpenRA/pull/20137 "Align weapons to better match original d2k")]
 * Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044 "Allow custom system chat labels")]
 * Vehicles under 50% health now move at 75% speed. [[#19468](https://github.com/OpenRA/OpenRA/pull/19468 "Slower damaged units for Dune 2k mod")], [[#19720](https://github.com/OpenRA/OpenRA/pull/19720 "Exempt D2k Harvesters from slowness modifiers applied when damaged")]
