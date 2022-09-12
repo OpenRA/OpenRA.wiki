@@ -48,6 +48,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the game UI allowing empty input fields. [[#20272](https://github.com/OpenRA/OpenRA/pull/20272), [#20273](https://github.com/OpenRA/OpenRA/pull/20273)]
 * Fixed a crash when trying to pathfind from unusable custom movement layers. [[#20213](https://github.com/OpenRA/OpenRA/pull/20213)]
 * Fixed carryalls not removing influence on take off [[#20212](https://github.com/OpenRA/OpenRA/pull/20212 "Fix landed aircraft above ground level not removing influence on take off")]
+* Fixed game kicking the player from the multiplayer lobby when starting via checkboxes with unavailable map. [[#20101](https://github.com/OpenRA/OpenRA/pull/20101 "Prevent game from starting via checkboxes with unavailable map")]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980 "Add player random faction info in the objectives panel")]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043 "Added a 'structure sold' notification")]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831 "Added configurable tooltips to the Discord integration")]
