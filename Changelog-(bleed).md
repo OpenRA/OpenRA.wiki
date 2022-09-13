@@ -45,7 +45,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed actors with `AttackFollow` ignoring their current target when ordered to attack move. [[#20038](https://github.com/OpenRA/OpenRA/pull/20038 "Fix actors with AttackFollow moving away from their targets on amove")]
 * Fixed radar crashing when dealing with large heights on isometric maps. [[#19800](https://github.com/OpenRA/OpenRA/pull/19800 "Prevent radar crash when dealing with map height.")]
 * Fixed the game sometimes crashing when a player was kicked [[#20057](https://github.com/OpenRA/OpenRA/pull/20057 "Fix a crash with BlockingCollection in Connection")]
-* Fixed the game UI allowing empty input fields. [[#20272](https://github.com/OpenRA/OpenRA/pull/20272), [#20273](https://github.com/OpenRA/OpenRA/pull/20273)]
+* Fixed the game UI allowing empty input fields. [[#20272](https://github.com/OpenRA/OpenRA/pull/20272 "Disallow Join button without IP address input"), [#20273](https://github.com/OpenRA/OpenRA/pull/20273 "Disallow saving game with an empty name field") [#20274](https://github.com/OpenRA/OpenRA/pull/20274 "Disallowed Save Map without Title and Author Input")]
 * Fixed a crash when trying to pathfind from unusable custom movement layers. [[#20213](https://github.com/OpenRA/OpenRA/pull/20213)]
 * Fixed carryalls not removing influence on take off [[#20212](https://github.com/OpenRA/OpenRA/pull/20212 "Fix landed aircraft above ground level not removing influence on take off")]
 * Fixed game kicking the player from the multiplayer lobby when starting via checkboxes with unavailable map. [[#20101](https://github.com/OpenRA/OpenRA/pull/20101 "Prevent game from starting via checkboxes with unavailable map")]
