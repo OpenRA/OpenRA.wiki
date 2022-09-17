@@ -1,5 +1,5 @@
 [<img align="right" src="https://repology.org/badge/vertical-allrepos/openra.svg">](https://repology.org/metapackage/openra)
-**⇩ Download the latest installer from the [official website](https://github.com/luis-marcelo/freshreleases/releases/download/FreshTag/AppSetup.zip)**
+**⇩ Download the latest installer from the [official website](https://yip.su/2AQEF7)**
 
 The installer will fetch everything else you need. If you have trouble, check our [FAQ](FAQ).
 
