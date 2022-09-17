@@ -245,6 +245,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a `NotBefore` TraitInfo tag for expressing optional dependencies. [[#19928](https://github.com/OpenRA/OpenRA/pull/19928 "After NotBefore<> support to control initialization order."), [#20004](https://github.com/OpenRA/OpenRA/pull/20004 "On Locomotor initialization, update blocked cells.")]
 * Added support for mods to replace UnitOrderGenerator with their own default. [[#19504](https://github.com/OpenRA/OpenRA/pull/19504 "Allow mods to replace UnitOrderGenerator with their own default.")]
 * Added automatic documentation generation for sequences. [[#19986](https://github.com/OpenRA/OpenRA/pull/19986 "Unhardcoded SpriteSequence properties"), [#20087](https://github.com/OpenRA/OpenRA/pull/20087 "Rework sequence documentation plumbing"), [#20268](https://github.com/OpenRA/OpenRA/pull/20268 "Add sprite sequence documentation generation")]
+* Added enum types to documentation generation. [[#20284](https://github.com/OpenRA/OpenRA/pull/20284 "Added enum export to documentation generation")]
 * Added a sequence check to `PaletteFromEmbeddedSpritePalette` [[#20111](https://github.com/OpenRA/OpenRA/pull/20111 "Added a missing SequenceReferenceAttribute")]
 * Added support for specifying defenses in `BaseBuilderBotModule`. [[#20155](https://github.com/OpenRA/OpenRA/pull/20155 "Unhardcode defenses in BaseBuilderBotModule")]
 * Added additional performance graph colors. [[#20160](https://github.com/OpenRA/OpenRA/pull/20160 "Additional performance graph colors")]
