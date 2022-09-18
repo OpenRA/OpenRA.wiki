@@ -1,3 +1,8 @@
+**[RA - October-December 2022, 1v1 Red Alert Global League (RAGL) Season 13](https://forum.openra.net/viewtopic.php?f=85&t=21648)**
+* Support: TTTPPP, .1, anjew, milkman
+* Versions: release-20210321
+* Prizes: $1100 (mix of crypto and cash)
+
 **[RA - April-June 2022, 1v1 Red Alert Global League (RAGL) Season 12](http://ragl.org/)**
 * Support: TTTPPP, .1, anjew, milkman
 * Versions: release-20210321
