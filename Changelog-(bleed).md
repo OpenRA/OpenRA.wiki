@@ -368,5 +368,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Modding documentation now requires Python 3. [[#19948](https://github.com/OpenRA/OpenRA/pull/19948 "Rework trait and weapon docs page generation")]
 * Fixed several issues with the macOS compatibility build. [[#19539](https://github.com/OpenRA/OpenRA/pull/19539 "Fix several issues with the macOS compatibility build"), [#19886](https://github.com/OpenRA/OpenRA/pull/19886 "Rename macOS compat packages to mono.")]
 * Improved Makefile robustness. [[#20069](#https://github.com/OpenRA/OpenRA/pull/20069 "Makefile: More robust check-scripts")]
+* Improved error handling in shell scripts. [[#20059](https://github.com/OpenRA/OpenRA/pull/20059 "Error handling in shell scripts")]
 * Disabled markup in the error dialogue error messages. [[#20072](https://github.com/OpenRA/OpenRA/pull/20072 "Scripts: Disable markup in error messages")]
 * Updated several dependencies to newer versions. [[#19679](https://github.com/OpenRA/OpenRA/pull/19679 "Bump SharpZipLib from 1.3.1 to 1.3.3"), [#19846](https://github.com/OpenRA/OpenRA/pull/19846 "Bumped dependency versions"), [#19897](https://github.com/OpenRA/OpenRA/pull/19897 "Update SDL to 2.0.20"), [#19983](https://github.com/OpenRA/OpenRA/pull/19983 "Update Mono.NAT to version 3.0.3")]
