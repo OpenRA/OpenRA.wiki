@@ -92,6 +92,8 @@ You are right. This is, in fact, intended. OpenRA is not a clone. We have introd
 
 If you want the true legacy experience, visit our friends at [Play Red Alert 1 Online](https://redalert1.com/) and [Command & Conquer Gold: Project 1.06](http://nyerguds.arsaneus-design.com/cnc95upd/cc95p106/). They use the Open Source [CnCNet - Command & Conquer Online Service](https://cncnet.org/) for matches and chatting via the internet.
 
+There is also [Vanilla-Conquer](https://github.com/TheAssemblyArmada/Vanilla-Conquer/), a project which provides clean, cross-platform builds of the C&C Remastered Collection and the standalone legacy games. It uses C++ and SDL.
+
 There is also [D2k+](https://d2kplus.com/), a website dedicated to Dune 2000 modding and reverse engineering. Without their help the d2k mod in OpenRA would not be possible. They also offer patches and tutorials on how to play the original on modern computers.
 
 ## Some hotkeys do not work under Linux!
