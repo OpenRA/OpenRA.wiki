@@ -362,6 +362,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a lint check for invalid mouse cursor definitions. [[#17933](https://github.com/OpenRA/OpenRA/pull/17933 "Added a lint check for mouse cursor definitions"), [#19351](https://github.com/OpenRA/OpenRA/pull/19351 "Added a lint check for the harvest cursor"), [#19388](https://github.com/OpenRA/OpenRA/pull/19388 "Improve yaml configuration and lint checks for move cursors")]
 * Added a lint check for the Dune 2K building placement preview. [[#19437](https://github.com/OpenRA/OpenRA/pull/19437 "Added linting for the Dune 2000 building placement preview")]
 * Added a lint check for maps without playable player. [[#20095](https://github.com/OpenRA/OpenRA/pull/20095 "Add a lint check for maps without playable player")]
+* Added a lint check for duplicated palettes. [[#20294](https://github.com/OpenRA/OpenRA/pull/20294 "Make CheckPalettes report duplicate palettes")]
 * Added option to run in VSCode. [[#20009](https://github.com/OpenRA/OpenRA/pull/20009 "Added launch profiles for the Utility project")]
 * Added EmmyLua export. [[#19763](https://github.com/OpenRA/OpenRA/pull/19763 "Added EmmyLua export")]
 * Added ability to run commands directly from utility.cmd on Windows. [[#20010](https://github.com/OpenRA/OpenRA/pull/20010 "Added an option to run utility.cmd programatically")]
