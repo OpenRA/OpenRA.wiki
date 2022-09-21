@@ -188,6 +188,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Production overlay for multiple Heavy and Light Factories will only display on the primary building. [[#19507](https://github.com/OpenRA/OpenRA/pull/19507 "Fixed production overlay being enabled for all selfsame factories")]
 * Auto-Concrete will no longer spawn on the Freman Sietch actor. [[#20016](https://github.com/OpenRA/OpenRA/pull/20016 "Use Building instead of D2kBuilding for the Sietch actor")]
 * Made Ornithopters targetable by anti-air units. [[#20139](https://github.com/OpenRA/OpenRA/pull/20139 "Make ornithopter targetable by anti-air units")]
+* Made carryalls visible below fog. [[#20299](https://github.com/OpenRA/OpenRA/pull/20299 Minor adjustment for D2k)]
+* Added a rallypoint to the Palace. [[#20299](https://github.com/OpenRA/OpenRA/pull/20299 Minor adjustment for D2k)]
+* Increased camera reveal duration for super powers. [[#20299](https://github.com/OpenRA/OpenRA/pull/20299 Minor adjustment for D2k)]
+* Changed harvesters to no longer need to be destroyed in the campaign to win. [[#20299](https://github.com/OpenRA/OpenRA/pull/20299 Minor adjustment for D2k)]
 
 **Map Editor**
 
