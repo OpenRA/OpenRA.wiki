@@ -34,23 +34,11 @@ $ mount -o loop CD1_ALLIED_DISC.ISO /media/openra
 ```
  
 ### Flatpak
-By default the [OpenRA Flatpak](https://flathub.org/apps/details/net.openra.OpenRA) has no access to files on your system; it is sandboxed. When trying to add the original game content from a game CD or .ISO image this poses a problem: OpenRA cannot find those files. This can be solved by allowing the OpenRA Flatpak access to a path on your system where you make the game content available.
-
-After extracting the downloaded archives you end up with .ISO CD image files. These can be mounted to make the files available. There are multiple way to do this, one of the most simple is right-clicking the .ISO file in your file manager and selecting "Open with Disk Image Mounter". The disc image is now mounted and made available in your system's file tree. On Fedora this is usually somewhere within `/run/media` and on Ubuntu usually within `/media`. 
-
-Now you can allow the OpenRA Flatpak access to this path by opening a terminal, checking where the files are and typing a single instruction for the Flatpak's permission system. Let's see where the files of the RA Allied CD are made available on my Fedora system:
+By default, the [OpenRA Flatpak](https://flathub.org/apps/details/net.openra.OpenRA) has read access to the default UDisk2 path when mounting .iso files. If you mount to a different path, you have to add another exception to the sandbox rules.
 
 ```
-$ mount | grep iso9660 | cut -d' ' -f3
-/run/media/<username>/CD1
+$ sudo flatpak override --filesystem=/media/openra net.openra.OpenRA
 ```
-
-This can be multiple paths when you mounted multiple images at once. The important part is the path they all share: `/run/media` in my case. Let's instruct Flatpak to allow OpenRA access to that path:
-```
-$ sudo flatpak override --filesystem=/run/media net.openra.OpenRA
-```
-
-I (re)started OpenRA after this and it was now able to automatically find and install the game content files.
 
 ### Snap
 We assume that OpenRA has been installed by:
