@@ -357,6 +357,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Utility**
 * Fixed memory leaks during map lint checks. [[#19649](https://github.com/OpenRA/OpenRA/pull/19649 "Make yaml check utility load each map separately to reduce memory usage.")]
 * Fixed sequences on the world actor not being checked. [[#20112](https://github.com/OpenRA/OpenRA/pull/20112 "Fix sequences only being checked on actors with RenderSprites")]
+* Fixed utility exiting with 0 on error. [[#20330](https://github.com/OpenRA/OpenRA/pull/20330 "Fixed utility exiting with 0 on error")]
 * Improved lint check error handling. [[#20082](https://github.com/OpenRA/OpenRA/pull/20082 "Report proper errors instead of NREs during trait and weapon linting"), [#20188](https://github.com/OpenRA/OpenRA/pull/20188 "Added try/catch for TypeDictionary errors in Lint code")]
 * Added a lint check for trait placement on hardcoded actor names. [[#19239](https://github.com/OpenRA/OpenRA/pull/19239 "Added a lint check for trait placement on hardcoded actor names")]
 * Added a lint check for invalid tile definitions. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927 "Replace invalid map tiles with the default on load.")]
