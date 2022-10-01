@@ -30,14 +30,14 @@ When running OpenRA directly without sandboxing, and adding the original game co
 
 Example:
 ```
-$ mount -o loop CD1_ALLIED_DISC.ISO /media/openra
+$ mount -o loop CD1_ALLIED_DISC.ISO /mnt/openra
 ```
  
 ### Flatpak
 By default, the [OpenRA Flatpak](https://flathub.org/apps/details/net.openra.OpenRA) has read access to the default UDisk2 path when mounting .iso files. If you mount to a different path, you have to add another exception to the sandbox rules.
 
 ```
-$ sudo flatpak override --filesystem=/media/openra net.openra.OpenRA
+$ sudo flatpak override --filesystem=/mnt/openra net.openra.OpenRA
 ```
 
 ### Snap
