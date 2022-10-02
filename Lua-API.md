@@ -1,1 +1,1 @@
-See https://docs.openra.net/en/latest/release/lua/
+See https://docs.openra.net/en/release/lua/
