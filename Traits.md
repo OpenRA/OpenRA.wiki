@@ -1,1 +1,2 @@
-See https://docs.openra.net/en/latest/release/traits/
+Moved to documentation for [Release](https://docs.openra.net/en/release/traits/) and [Playtest](https://docs.openra.net/en/playtest/traits/)
+
