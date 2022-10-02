@@ -1,1 +1,1 @@
-See https://docs.openra.net/en/latest/playtest/traits/
+See https://docs.openra.net/en/playtest/traits/
