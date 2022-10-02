@@ -1,1 +1,1 @@
-See https://docs.openra.net/en/latest/playtest/lua/
+See https://docs.openra.net/en/playtest/lua/
