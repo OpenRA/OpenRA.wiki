@@ -1,5 +1,5 @@
 ## Coordinates System
-OpenRA is a 2.5D engine. Although 3D is supported and widely used, much of the logic treats the game as being 2D. Moving along the X and Y axes is referred to as - `horizontal` movement. Upwards direction is defined via Z axis. Movement across this axis is referred to as - `vertical` movement.
+OpenRA is a 2.5D engine. Although 3D is supported and widely used, much of the logic treats the game as being 2D. Moving along the X and Y axes is referred to as `horizontal` movement. Upwards direction is defined via Z axis. Movement across this axis is referred to as `vertical` movement.
 
 ## World
 World coordinates are independent from screen coordinates, allowing the player to scroll and zoom the playfield. They represent actors, special effects and anything not related to the GUI.
