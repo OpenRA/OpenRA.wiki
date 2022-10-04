@@ -257,6 +257,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added support for specifying defenses in `BaseBuilderBotModule`. [[#20155](https://github.com/OpenRA/OpenRA/pull/20155 "Unhardcode defenses in BaseBuilderBotModule")]
 * Added additional performance graph colors. [[#20160](https://github.com/OpenRA/OpenRA/pull/20160 "Additional performance graph colors")]
 * Added Tiberian Sun Orca Carryall and Transport exhaust effects [[#18608](https://github.com/OpenRA/OpenRA/pull/18608 "Added Orca Carryall and Transport exhaust effects")]
+* Added support for conditional `Demolition`. [[#20341](https://github.com/OpenRA/OpenRA/pull/20341 "Make demolition conditional")]
 * Fixed various spelling errors. [[#19839](https://github.com/OpenRA/OpenRA/pull/19839 "Run spell check over solution")]
 * Fixed passing of target line color and a wrong comment in `Land` activity. [[#19865](https://github.com/OpenRA/OpenRA/pull/19865 "Update an outdated comment in Land.cs")]
 * Fixed odd sprite size "frame hopping". [[#19610](https://github.com/OpenRA/OpenRA/pull/19610 "Fixed odd sprite size 'frame hopping'.")]
