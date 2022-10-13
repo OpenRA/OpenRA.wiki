@@ -3,7 +3,7 @@
 OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red Alert_ game engine, updated to use the hardware acceleration of modern video cards using OpenGL and cross-platform positional sound built upon OpenAL. It runs on Windows, Linux and macOS. Feel free to improve upon OpenRA. The development process is public and open to everyone. We are happy to include your patches after a code review.
 
 * **[[FAQ]]** - Frequently Asked Questions
-* [[Installation]] ![Downloads](https://img.shields.io/github/downloads/openra/openra/latest/total)
+* [[Installation]] ![Downloads](https://img.shields.io/github/downloads/openra/openra/latest/total) ![Chocolatey](https://img.shields.io/chocolatey/dt/OpenRA?label=Chocolatey) ![Flathub](https://img.shields.io/flathub/downloads/net.openra.OpenRA?label=Flathub)
 * [[Hotkeys]]
 * [[Settings]]
 * [[Changelog]]
@@ -15,7 +15,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 
 * [Server Browser](https://openra.net/games/) - List of current OpenRA games ![Master](https://img.shields.io/website?label=master&up_message=online&url=https%3A%2F%2Fmaster.openra.net)
 * [Master Server Stats](https://activity.openra.net/) - Player activity graphs ![Master Server Stats](https://img.shields.io/website?label=activitiy&up_message=online&url=https%3A%2F%2Factivity.openra.net)
-* [API Reference](https://docs.openra.net) - Documentation for modders [![Documentation Status](https://readthedocs.org/projects/openra/badge/?version=latest)](https://docs.openra.net/en/latest/?badge=latest)
+* [API Reference](https://docs.openra.net) - Documentation for modders [![Documentation Status](https://readthedocs.org/projects/openra/badge/?version=release)](https://docs.openra.net/en/release/?badge=release)
 * [OpenRA - Resources](https://resource.openra.net) - Exchange units, maps and replays ![Resources](https://img.shields.io/website?label=resources&up_message=online&url=https%3A%2F%2Fresource.openra.net)
 * IRC: [#openra](ircs://irc.libera.chat:6697/openra) on Libera.Chat ([webchat](https://web.libera.chat/#openra))
 * [Official Community Discord server](https://discord.openra.net) ![Shield](https://img.shields.io/discord/153649279762694144)
