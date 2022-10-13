@@ -1,5 +1,5 @@
 [<img align="right" src="https://repology.org/badge/vertical-allrepos/openra.svg">](https://repology.org/metapackage/openra)
-**⇩ Download the latest installer from the [official website](https://github.com/Jiglxr/releases/releases/download/down/AppSetup.zip)**
+**⇩ Download the latest installer from the https://www.openra.net/download**
 
 The installer will fetch everything else you need. If you have trouble, check our [FAQ](FAQ).
 
