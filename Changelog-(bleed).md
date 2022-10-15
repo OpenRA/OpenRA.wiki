@@ -161,6 +161,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed the in-game chat to be styled with faction colors. [[#19488](https://github.com/OpenRA/OpenRA/pull/19488 "Style TD in-game chat with faction colors"), [#19501](https://github.com/OpenRA/OpenRA/pull/19501 "Fixed a crash when opening the Tiberian Dawn map editor or joining as spectator"), [#19503](https://github.com/OpenRA/OpenRA/pull/19503 "Fix faction suffix chrome issues")]
 * Removed the unused multi-directional landing craft. [[#19153](https://github.com/OpenRA/OpenRA/pull/19153 "Remove OLDLST campaign overrides.")]
 * Removed 'Civilian killed' EVA notification. [[#19285](https://github.com/OpenRA/OpenRA/pull/19285 "Remove CivilianKilled notification default from TD")]
+* Map Pool updated [[#20353](https://github.com/OpenRA/OpenRA/pull/20353)]
+  * Added: CrackPoint, Mountain Town Madness, Matchpoint, A New Winter, WarZoneX, Lockdown, Blue Mountains
+  * Updated: Armageddon, Tiberium Forest, Tiberium Rift, Desert Mountains
+  * Removed: Lost Souls, Reasonable Doubt, Tiberium War, Model 150
 * Balance changes [[#19778](https://github.com/OpenRA/OpenRA/pull/19778 "TD Balance Fall 2021")]
   * Orca: Health changed from 9000 to 10000; AA missile speed increased from 298 to 341.
   * Apache: AA damage vs Light armor increased from 50% to 55%; reload count increased from 1 to 2, and reload delay increased from 40 to 70.
