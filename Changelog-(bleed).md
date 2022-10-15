@@ -152,6 +152,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed civilian field terrain overlapping the artwork of Repair Facilities. [[#19137](https://github.com/OpenRA/OpenRA/pull/19137 "Lower Z-Offsets of decorations that overlap FIX")]
 * Fixed and improved several smaller issues in various missions. [[#19139](https://github.com/OpenRA/OpenRA/pull/19139 "Improve AI responsiveness in Nod03a and 03b"), [#19412](https://github.com/OpenRA/OpenRA/pull/19412 "Use correct TD mission overrides")]
 * Fixed visceroids collecting crates. [[#19395](https://github.com/OpenRA/OpenRA/pull/19395 "Remove crate crushing from visceroids in TD and TS")]
+* Fixed dinosaurs not collecting crates. [[#20365](https://github.com/OpenRA/OpenRA/pull/20365)]
 * Added missions GDI 05c and 08b. [[#19355](https://github.com/OpenRA/OpenRA/pull/19355 "Add mission GDI 8b"), [#19353](https://github.com/OpenRA/OpenRA/pull/19353 "Add GDI 05c")]
 * Polished mission difficulty dropdowns. [[#19426](https://github.com/OpenRA/OpenRA/pull/19426 "Polish issues with mission difficulty dropdowns")]
 * Polished unit voice lines. [[#19067](https://github.com/OpenRA/OpenRA/pull/19067 "Correct Tiberian Dawn voice lines audio."), [#19746](https://github.com/OpenRA/OpenRA/pull/19746 "Fixed a crash in mission GDI04b "), [#19779](https://github.com/OpenRA/OpenRA/pull/19779 "Fix TD voice patch regressions")]
