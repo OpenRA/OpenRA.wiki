@@ -20,6 +20,10 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * IRC: [#openra](ircs://irc.libera.chat:6697/openra) on Libera.Chat ([webchat](https://web.libera.chat/#openra))
 * [Official Community Discord server](https://discord.openra.net) ![Shield](https://img.shields.io/discord/153649279762694144)
 * [Forums](https://forum.openra.net) - Bulletin Board ![Forums](https://img.shields.io/website?label=forum&up_message=online&url=https%3A%2F%2Fforum.openra.net)
+* [Twitter](https://twitter.com/openra) ![Follower](https://img.shields.io/twitter/follow/openra)
+* [Reddit](https://www.reddit.com/r/openra/) ![Redditors](https://img.shields.io/reddit/subreddit-subscribers/openra?style=social)
+* [YouTube](https://www.youtube.com/c/OpenRAnet) ![Subscribers](https://img.shields.io/youtube/channel/subscribers/UCRoiPL1J4K1-EhQeNazrYig)
+* [Facebook](https://facebook.com/openra)
 * [Game Replays](https://www.gamereplays.org/openra/)
 * [OpenRA - Red Alert Wiki](http://openra-red-alert.wikia.com/)
 * [PC Gaming Wiki](https://pcgamingwiki.com/wiki/OpenRA)
@@ -28,7 +32,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 
 ### Status
 * [OpenHub Code Metrics](https://www.openhub.net/p/openra)
-* [GitHub Actions](https://github.com/OpenRA/OpenRA/actions) ![Continuous Integration](https://github.com/OpenRA/OpenRA/workflows/Continuous%20Integration/badge.svg)
+* [GitHub Actions](https://github.com/OpenRA/OpenRA/actions) ![Continuous Integration](https://img.shields.io/github/workflow/status/OpenRA/OpenRA/Continuous%20Integration)
 
 ## Guides
 * [[Playing the game]] - Learn the basics of gameplay
