@@ -51,6 +51,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed game kicking the player from the multiplayer lobby when starting via checkboxes with unavailable map. [[#20101](https://github.com/OpenRA/OpenRA/pull/20101 "Prevent game from starting via checkboxes with unavailable map")]
 * Fixed repairing harvesters triggering `Harvester under attack!` notifications. [[#20302](https://github.com/OpenRA/OpenRA/pull/20302 "don't notify players a Harvester is under attack when it's healing")]
 * Fixed FAQ and Logs not opening on windows [[#20301](https://github.com/OpenRA/OpenRA/pull/20301 "Use SDL.SDL_OpenURL instead of Process.Start to open FAQ and Logs")]
+* Fixed the give-cash dev command not reporting an error when entering invalid values. [[#20379](https://github.com/OpenRA/OpenRA/pull/20397 "Fixed /givecash defaulting to 20000 $ when entering invalid values")]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980 "Add player random faction info in the objectives panel")]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043 "Added a 'structure sold' notification")]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831 "Added configurable tooltips to the Discord integration")]
