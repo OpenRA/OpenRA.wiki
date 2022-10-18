@@ -65,7 +65,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an anti-flooding mechanism for when several messages are sent in a short time span. [[#20125](https://github.com/OpenRA/OpenRA/pull/20215 "Path-debug is incredibly performance heavy")]
 * Added per player mutes. [[#20100](https://github.com/OpenRA/OpenRA/pull/20100 "Add per player mutes")]
 * Added user dialog to map editor when saving on top of other maps [[#20123](https://github.com/OpenRA/OpenRA/pull/20123 "Make map editor aware of dynamic map updates")]
-* Added `.png` to UID generation when saving maps as format `12`. [[#19891](https://github.com/OpenRA/OpenRA/pull/19891 "Update uid generation to include map.png and update map format")]
+* Added `.png` to UID generation when saving maps as format `12`. [[#19891](https://github.com/OpenRA/OpenRA/pull/19891 "Update uid generation to include map.png and update map format"), [#20368](https://github.com/OpenRA/OpenRA/pull/20368 "Fix a typo in the undefined MapFormat exception message")]
 * Added an option to limit FPS to logic tick rate. [[#19595](https://github.com/OpenRA/OpenRA/pull/19595 "Add option to limit render fps to game tick rate")]
 * Added observer vision stats. [[#18746](https://github.com/OpenRA/OpenRA/pull/18746 "Added observer vision stats")]
 * Improved tooltip display for long map names in the server list, lobby and map chooser. [[#19544](https://github.com/OpenRA/OpenRA/pull/19544 "Fix a couple of tooltip issues with map previews"), [#19543](https://github.com/OpenRA/OpenRA/pull/19543 "Show a tooltip for titles and author in map chooser")]
