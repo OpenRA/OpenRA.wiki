@@ -21,7 +21,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed that server could freeze under certain circumstances. [[#19429](https://github.com/OpenRA/OpenRA/pull/19429 "Replace server Select loop with individual client threads.")]
 * Fixed inconsistencies with text fields yielding keyboard focus when pressing `esc`. [[#19484](https://github.com/OpenRA/OpenRA/pull/19484 "Make text fields yield keyboard focus on 'Esc' in a consistent way")]
 * Fixed `LockHandicap` having no effect. [[#19462](https://github.com/OpenRA/OpenRA/pull/19462 "Fix/lock handicap")]
-* Fixed sound bug. [[#19660](https://github.com/OpenRA/OpenRA/pull/19660 "Fix OpenAlSound.Complete being incorrect when OpenAl source is reused.")]
+* Fixed music playing silent until next track. [[#19660](https://github.com/OpenRA/OpenRA/pull/19660 "Fix OpenAlSound.Complete being incorrect when OpenAl source is reused.")]
 * Fixed icons on KDE environments. [[#19553](https://github.com/OpenRA/OpenRA/pull/19553 "Set _KDE_NET_WM_DESKTOP_FILE x11 window property.")]
 * Fixed multiplayer servers lingering on the public game list after they have shut down. [[#19627](https://github.com/OpenRA/OpenRA/pull/19627 "Remove games from the server list when the host presses leave")]
 * Fixed renderer initialization failing on OSX Catalina 10.15.7. [[#19675](https://github.com/OpenRA/OpenRA/pull/19675 "Move OpenGL context creation to the main thread"), [#19698](https://github.com/OpenRA/OpenRA/pull/19698 "Restore threaded renderer.")]
