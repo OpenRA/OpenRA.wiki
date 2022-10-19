@@ -166,14 +166,25 @@ This is the **changelog for the development branch**, not the [changelog for the
   * Added: CrackPoint, Mountain Town Madness, Matchpoint, A New Winter, WarZoneX, Lockdown, Blue Mountains
   * Updated: Armageddon, Tiberium Forest, Tiberium Rift, Desert Mountains
   * Removed: Lost Souls, Reasonable Doubt, Tiberium War, Model 150
-* Balance changes [[#19778](https://github.com/OpenRA/OpenRA/pull/19778 "TD Balance Fall 2021")]
-  * Orca: Health changed from 9000 to 10000; AA missile speed increased from 298 to 341.
-  * Apache: AA damage vs Light armor increased from 50% to 55%; reload count increased from 1 to 2, and reload delay increased from 40 to 70.
-  * Artillery: Damage vs Wood armor decreased from 120% to 100%
+* Balance changes [[#19778](https://github.com/OpenRA/OpenRA/pull/19778 "TD Balance Fall 2021"), [#20375](https://github.com/OpenRA/OpenRA/pull/20375 "TD Fall 2022 Balance")]
+  * Orca: Health increased from 9000 to 10000; AA missile speed increased from 298 to 341.
+  * Apache: AA damage vs Light armour increased from 50% to 55%; Reload count increased from 1 to 2; Reload delay increased from 40 to 70.
+  * Chinook: Health increased from 9000 to 12500.
+  * Artillery: Damage vs Wood armour decreased from 120% to 100%; Damage vs None decreased from 150 to 140.
   * Stealth Tank: CloakDelay decreased from 90 to 85.
-  * Guard Tower: Power consumption increased from 10 to 20.
-  * Advanced Guard Tower: Burst increased from 1 to 2; BurstDelays set to 8; ReloadDelay increased from 15 to 30
+  * Advanced Guard Tower: Burst increased from 1 to 2; BurstDelays from 5 to 8; ReloadDelay decreased from 15 to 30; Damage increased from 2500 to 3000.
   * Hand of Nod: Backup exit added.
+  * Concrete armour has been added to defences and concrete walls. Equivalent to heavy armour, but flames and grenades do more damage.
+  * Concrete Wall: Health decreased from 25000 to 20000; BuildTime decreased from 330 to 230.
+  * Turret: Damage vs wood increased from 25% to 50%.
+  * MRLS: Vision increased from 5c0 to 6c0.
+  * Commando: Cost decreased from 1800 to 1500.
+  * Mammoth Tank: Turn Speed (and Turret) increased from 12 to 14.
+  * Hum-vee: Damage increased from 1000 to 1150, Light decreased from 80% to 70%.
+  * Light Tank: Health decreased from 34000 to 32000.
+  * Rocket Soldier: ReloadDelay decreased from 50 to 55.
+  * Veterancy: Elite Damage/Armor bonuses doubled: FirepowerMultiplier increased from 125% to 150%; DamageMultiplier increased from 80% to 65%; Exp requirement decreased from 750 to 700.
+  * MCV: Build requirements removed.
 
 **Dune 2000**
 
