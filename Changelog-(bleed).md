@@ -101,6 +101,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed how `PlayerExperience` is calculated. [[#20110](https://github.com/OpenRA/OpenRA/pull/20110 "Nerf supply truck XP gain")]
 * Refactored `CheckboxWidget`. [[#20081](https://github.com/OpenRA/OpenRA/pull/20081 "Refactor checkbox")]
 * Refactored `ScrollItemWidget`. [[#20218](https://github.com/OpenRA/OpenRA/pull/20218 "Refactor ScrollItemWidget to use stateful image names"), [#20231](https://github.com/OpenRA/OpenRA/pull/20231 "Fix shroud selector dropdown"), [#20303](https://github.com/OpenRA/OpenRA/pull/20303 "Add pressed state to D2K ScrollItemWidget"), [#20304](https://github.com/OpenRA/OpenRA/pull/20304 "Add pressed state to RA and TS ScrollItemWidget"), [#20285](https://github.com/OpenRA/OpenRA/pull/20285 "Polish TD ScrollItem UI"), [#20328](https://github.com/OpenRA/OpenRA/pull/20328 "Rename the remaining properties in ScrollItemWidget")]
+* Refactored widget image search functions. [[#20283](https://github.com/OpenRA/OpenRA/pull/20283 "Refactor image search functions to use Get and TryGet terminology")]
 * Fixed a crash when missions have no briefing text. [[#20134](https://github.com/OpenRA/OpenRA/pull/20134 "Fix a crash when there is no briefing text")]
 
 **Red Alert**
