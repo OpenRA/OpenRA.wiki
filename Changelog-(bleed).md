@@ -163,7 +163,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed the in-game chat to be styled with faction colors. [[#19488](https://github.com/OpenRA/OpenRA/pull/19488 "Style TD in-game chat with faction colors"), [#19501](https://github.com/OpenRA/OpenRA/pull/19501 "Fixed a crash when opening the Tiberian Dawn map editor or joining as spectator"), [#19503](https://github.com/OpenRA/OpenRA/pull/19503 "Fix faction suffix chrome issues")]
 * Removed the unused multi-directional landing craft. [[#19153](https://github.com/OpenRA/OpenRA/pull/19153 "Remove OLDLST campaign overrides.")]
 * Removed 'Civilian killed' EVA notification. [[#19285](https://github.com/OpenRA/OpenRA/pull/19285 "Remove CivilianKilled notification default from TD")]
-* Map Pool updated [[#20353](https://github.com/OpenRA/OpenRA/pull/20353)]
+* Map Pool updated [[#20353](https://github.com/OpenRA/OpenRA/pull/20353), [#20377](https://github.com/OpenRA/OpenRA/pull/20377)]
   * Added: CrackPoint, Mountain Town Madness, Matchpoint, A New Winter, WarZoneX, Lockdown, Blue Mountains
   * Updated: Armageddon, Tiberium Forest, Tiberium Rift, Desert Mountains
   * Removed: Lost Souls, Reasonable Doubt, Tiberium War, Model 150
