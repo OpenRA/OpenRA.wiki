@@ -341,6 +341,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed to use pattern matching. [[#19018](https://github.com/OpenRA/OpenRA/pull/19018 "Use pattern matching in FieldSaver"), [#19200](https://github.com/OpenRA/OpenRA/pull/19200 "Change to use pattern matching")]
 * Changed BuildingInfluence to track overlapping buildings in the same cell. [[#19294](https://github.com/OpenRA/OpenRA/pull/19294 "Allow BuildingInfluence to track overlapping buildings in the same cell. ")]
 * Changed SupportPower descriptors. [[#19669](https://github.com/OpenRA/OpenRA/pull/19669 "Changed SupportPower descriptors")]
+* Changed the documentation repository structure [[#20342](https://github.com/OpenRA/OpenRA/pull/20342 "Adapted the documentation build to the new repository structure")]
 * Moved sprite scaling support from RenderSprites to Sequences. [[#18986](https://github.com/OpenRA/OpenRA/pull/18986 "Move sprite scaling support from RenderSprites to Sequences")]
 * Moved Text notification handling from Game to its own class. [[#19436](https://github.com/OpenRA/OpenRA/pull/19436 "Move Text handling to its own class")]
 * Moved a using into the Mono specific code path. [[#19796](https://github.com/OpenRA/OpenRA/pull/19796 "Move a using into the Mono specific code path")]
