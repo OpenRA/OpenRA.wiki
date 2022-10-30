@@ -116,6 +116,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a typo in the briefing of the first ant mission. [[#19702](https://github.com/OpenRA/OpenRA/pull/19702 "Fix typo in rules.yaml")]
 * Fixed issues on the Europe map. [[#19742](https://github.com/OpenRA/OpenRA/pull/19742 "Fix Europe Map")]
 * Fixed the terrain types of several straight bridge tiles [[#19910](https://github.com/OpenRA/OpenRA/pull/19910 "Change terrain type of clear straight bridge tiles")]
+* Fixed anti-ground missiles damaging air units and anti-air hitting ground units. [[#20340](https://github.com/OpenRA/OpenRA/pull/20340 "Fix RA anti-ground missiles damaging air units and vice versa")]
 * Added missions Allies 05b, 05c and 10a. [[#19119](https://github.com/OpenRA/OpenRA/pull/19119 "Add Allies05b"), [#19155](https://github.com/OpenRA/OpenRA/pull/19155 "Add Allies05c"), [#19336](https://github.com/OpenRA/OpenRA/pull/19336 "Add Allies10a"), [#19859](https://github.com/OpenRA/OpenRA/pull/19859 "Update Allies10a to work with Lua cleanup")]
 * Added missions Soviet 10, 11a and 11b. [[#19158](https://github.com/OpenRA/OpenRA/pull/19158 "Add Soviet 11a"), [#19165](https://github.com/OpenRA/OpenRA/pull/19165 "Add Soviet11b"), [#19191](https://github.com/OpenRA/OpenRA/pull/19191 "Add Soviet10")]
 * Added Counterstrike mission `Fall of Greece 2: Evacuation`. [[#19179](https://github.com/OpenRA/OpenRA/pull/19179 "Add Counterstrike mission Fall of Greece 2: Evacuation")]
