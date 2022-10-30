@@ -200,6 +200,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed handicap modifiers changing terrain damage to buildings. [[#19695](https://github.com/OpenRA/OpenRA/pull/19695 "Ignore modifiers when applying initial placement damage.")]
 * Fixed a crash when building placements are moved out of the map. [[#19732](https://github.com/OpenRA/OpenRA/pull/19732 "Fixed a crash when building placements are moved out of the map")]
 * Fixed a crash in the legacy map import when walls are present. [[#19954](https://github.com/OpenRA/OpenRA/pull/19954 "Add missing PlayerReferences in D2k map import")]
+* Fixed worms respawning instantly in campaign missions. [[#20344](https://github.com/OpenRA/OpenRA/pull/20344 "Fix infinite worm re-spawn in campaign")]
 * Added original faction colors in single-player campaign. [[#19954](https://github.com/OpenRA/OpenRA/pull/19954 "Add missing PlayerReferences in D2k map import")]
 * Added Force-Move undeploy to Thumper Infantry. [[#19945](https://github.com/OpenRA/OpenRA/pull/19945 "Add Force-Move undeploy to D2k Thumper Infantry")]
 * Added directional targeting support to Ornithopter strikes. [[#20148](https://github.com/OpenRA/OpenRA/pull/20148 "Add directional support to D2K ornithopters")]
