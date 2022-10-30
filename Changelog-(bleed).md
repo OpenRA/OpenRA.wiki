@@ -52,6 +52,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed repairing harvesters triggering `Harvester under attack!` notifications. [[#20302](https://github.com/OpenRA/OpenRA/pull/20302 "don't notify players a Harvester is under attack when it's healing")]
 * Fixed FAQ and Logs not opening on windows [[#20301](https://github.com/OpenRA/OpenRA/pull/20301 "Use SDL.SDL_OpenURL instead of Process.Start to open FAQ and Logs")]
 * Fixed the give-cash dev command not reporting an error when entering invalid values. [[#20379](https://github.com/OpenRA/OpenRA/pull/20397 "Fixed /givecash defaulting to 20000 $ when entering invalid values")]
+* Fixed turret tracking units that go invisible after attacking. [[#20214](https://github.com/OpenRA/OpenRA/issues/20214 "Fix for turret tracking invisible pillbox")]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980 "Add player random faction info in the objectives panel")]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043 "Added a 'structure sold' notification")]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831 "Added configurable tooltips to the Discord integration")]
