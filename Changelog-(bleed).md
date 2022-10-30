@@ -41,7 +41,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed impassable obstacles being ignored by the path finder. [[#20189](https://github.com/OpenRA/OpenRA/pull/20189 "Teach HierarchicalPathFinder about Immovable actors")]
 * Fixed starting units game crash. [[#20043](https://github.com/OpenRA/OpenRA/pull/20043 "Ensure SpawnStartingUnits initializes after Locomotor.")]
 * Fixed a crash when loading empty video files. [[#20006](https://github.com/OpenRA/OpenRA/pull/20006 "Fixed a crash when loading empty video files")]
-* Fixed replays crashing when two players disconnect at the same time [[#20392](https://github.com/OpenRA/OpenRA/pull/20392)]
+* Fixed replays crashing when two players disconnect at the same time [[#20392](https://github.com/OpenRA/OpenRA/pull/20392 "Fix replay player disconnect handling")]
 * Fixed games starting with only spectators. [[#20086](https://github.com/OpenRA/OpenRA/pull/20086 "Disallow starting a game without players")]
 * Fixed actors with `AttackFollow` ignoring their current target when ordered to attack move. [[#20038](https://github.com/OpenRA/OpenRA/pull/20038 "Fix actors with AttackFollow moving away from their targets on amove")]
 * Fixed radar crashing when dealing with large heights on isometric maps. [[#19800](https://github.com/OpenRA/OpenRA/pull/19800 "Prevent radar crash when dealing with map height.")]
