@@ -28,7 +28,7 @@ We'll assume the upstream openra repository is aliased to `upstream`.
 * [Deploy itch.io Packages](https://github.com/OpenRA/OpenRA/actions/workflows/itch.yml)
 
 ### Announce
-* [Update the website](https://github.com/OpenRA/OpenRAWebsiteV3/) with the news, including the current playtest/release tags and the in-game notifier.
+* [Update the website](https://github.com/OpenRA/OpenRAWebsiteV3#updating-the-site) with the news, including the current playtest/release tags and the in-game notifier.
 * Link it on [Facebook](https://www.facebook.com/openra) and [Twitter](https://twitter.com/openra)
 * Copy the announcement on [ModDB](https://www.moddb.com/games/openra/) which also updates IndieDB.
 * Post it on [reddit](https://www.reddit.com/r/openra/)
@@ -36,3 +36,4 @@ We'll assume the upstream openra repository is aliased to `upstream`.
 ### Optional
 * Send false positive reports of .exe files to [Windows Defender](https://www.microsoft.com/en-us/wdsi/filesubmission?persona=SoftwareDeveloper)
 * Update [Chocolatey](https://github.com/OpenRA/Chocolatey)
+* Update [Flathub](https://github.com/flathub/net.openra.OpenRA)
