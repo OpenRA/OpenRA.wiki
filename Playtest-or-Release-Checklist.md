@@ -1,4 +1,4 @@
-We'll assume the upstream openra repository is aliased to `upstream`.
+We'll assume the upstream OpenRA repository is aliased to `upstream`.
 
 **Branching off a new stabilization branch while tagging a new playtest**
 
@@ -32,9 +32,10 @@ We'll assume the upstream openra repository is aliased to `upstream`.
 * Announce on [Discord](https://discord.com/channels/153649279762694144/256063291330265090/)
 * Link it on [Facebook](https://www.facebook.com/openra) and [Twitter](https://twitter.com/openra)
 * Copy the announcement on [ModDB](https://www.moddb.com/games/openra/) which also updates IndieDB.
-* Post it on [reddit](https://www.reddit.com/r/openra/)
+* Post on [reddit](https://www.reddit.com/r/openra/)
 
 ### Optional
 * Send false positive reports of .exe files to [Windows Defender](https://www.microsoft.com/en-us/wdsi/filesubmission?persona=SoftwareDeveloper)
 * Update [Chocolatey](https://github.com/OpenRA/Chocolatey)
 * Update [Flathub](https://github.com/flathub/net.openra.OpenRA)
+* Update [WinGet](https://github.com/microsoft/winget-pkgs/tree/master/manifests/o/OpenRA/OpenRA)
