@@ -29,6 +29,7 @@ We'll assume the upstream openra repository is aliased to `upstream`.
 
 ### Announce
 * [Update the website](https://github.com/OpenRA/OpenRAWebsiteV3#updating-the-site) with the news, including the current playtest/release tags and the in-game notifier.
+* Announce on [Discord](https://discord.com/channels/153649279762694144/256063291330265090/)
 * Link it on [Facebook](https://www.facebook.com/openra) and [Twitter](https://twitter.com/openra)
 * Copy the announcement on [ModDB](https://www.moddb.com/games/openra/) which also updates IndieDB.
 * Post it on [reddit](https://www.reddit.com/r/openra/)
