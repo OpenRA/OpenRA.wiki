@@ -72,6 +72,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an option to limit FPS to logic tick rate. [[#19595](https://github.com/OpenRA/OpenRA/pull/19595 "Add option to limit render fps to game tick rate")]
 * Added observer vision stats. [[#18746](https://github.com/OpenRA/OpenRA/pull/18746 "Added observer vision stats")]
 * Added mouse scrolling to the production sidebar. [[#20383](https://github.com/OpenRA/OpenRA/pull/20383 "Add mouse scroll to ProductionPaletteWidget")]
+* Added an option to sort maps by date in map chooser [[#20404](https://github.com/OpenRA/OpenRA/pull/20404 "Order maps by date")]
 * Improved tooltip display for long map names in the server list, lobby and map chooser. [[#19544](https://github.com/OpenRA/OpenRA/pull/19544 "Fix a couple of tooltip issues with map previews"), [#19543](https://github.com/OpenRA/OpenRA/pull/19543 "Show a tooltip for titles and author in map chooser")]
 * Improved the error message displayed when fetching the battlefield news fails. [[#19776](https://github.com/OpenRA/OpenRA/pull/19776 "Display error message instead of stack trace in battlefield news when failing to fetch news")]
 * Made range modifiers apply to AreaBeam projectile. [[#20023](https://github.com/OpenRA/OpenRA/pull/20023 "Make range modifiers apply to AreaBeam projectile.")]
