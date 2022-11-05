@@ -224,6 +224,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed invalid tiles being saved to disk. [[#18927](https://github.com/OpenRA/OpenRA/pull/18927 "Replace invalid map tiles with the default on load.")]
 * Fixed owners not updating properly. [[#19766](https://github.com/OpenRA/OpenRA/pull/19766 "Fix some issues regarding actor ownership and editor preview/brushes")]
+* Fixed actors which don't occupy space being placable outside of the map. [[#20432](https://github.com/OpenRA/OpenRA/pull/20432 "Fixed multiplayer spawn being allowed outside of the map in the editor")]
 * Added an unbuildable area overlay to the editor. [[#18434](https://github.com/OpenRA/OpenRA/pull/18434 "Added an unbuildable area overlay to the editor"), [#19469](https://github.com/OpenRA/OpenRA/pull/19469 "Allow mod code to access BuildableTerrainOverlay"), [#19893](https://github.com/OpenRA/OpenRA/pull/19893 "Fix buildable overlay not updating and make ramps appear unbuildable")]
 * Added an error message when saving a map that exceeds the maximum player limit. [[#18781](https://github.com/OpenRA/OpenRA/pull/18781 "Fix ability to create maps exceeding the maximum player count and show warning in lobby")]
 * Copy/paste will no longer clear brush each paste. [[#19508](https://github.com/OpenRA/OpenRA/pull/19508 "Fixed map editor resetting the brush each paste"), [#19624](https://github.com/OpenRA/OpenRA/pull/19624 "Fixed editor also pasting on mouse up")]
