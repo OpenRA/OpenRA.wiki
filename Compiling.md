@@ -10,7 +10,7 @@ OpenRA includes a helper script called `make.cmd` that can automatically configu
 
 You can then run `make.cmd` again and choose the `all` option to compile the code.  Run `launch-game.cmd` and select a mod to launch the game.
 
-If you download the source code using Git and want to play online you must run `make.cmd` with the `version` command to set the in-game version string.  This step is not required if you download the source tarball.
+If you download the source code using Git and want to play online, you must run `make.cmd` with the `version` command to set the in-game version string.  This step is not required if you download the source tarball.
 
 ### If you'd like to edit or compile the source code using Visual Studio:
 
@@ -26,14 +26,14 @@ If you download the source code using Git and want to play online you must run `
 * Start the game by going to `Run → Start Debugging` (`F5`) or `Run → Start Without Debugging` (`Ctrl + F5`).
 
 ## Linux/Mac
-OpenRA uses several external libraries to provide low-level functionality.  Most systems will already include these, but if OpenRA fails to compile or run then you should make sure that these are available:
+OpenRA uses several external libraries to provide low-level functionality.  Most systems will already include these, but if OpenRA fails to compile or run, then you should make sure that these are available:
 
-* [Mono framework](http://www.mono-project.com/download/) (macOS: **Do not** install `mono` via `brew`. This installs libraries to the wrong location for OpenRA)
-* [SDL 2](http://www.libsdl.org/download-2.0.php) (Linux only: OpenRA includes a custom macOS dylib)
-* [Lua 5.1](http://www.lua.org/) with dev libraries (Linux only: OpenRA includes a custom macOS dylib)'
+* [.NET Core](https://dotnet.microsoft.com/download)
+* [SDL 2](http://www.libsdl.org/download-2.0.php) (_optional_)
+* [Lua 5.1](http://www.lua.org/) with dev libraries (_optional_)
 * Make
-* FreeType
-* OpenAL
+* FreeType (_optional_)
+* OpenAL (_optional_)
 * curl or wget
 * unzip
 * xdg-utils (Linux only)
@@ -41,6 +41,6 @@ OpenRA uses several external libraries to provide low-level functionality.  Most
 Check INSTALL.md for the exact package names on a variety of distros.
 
 From a terminal in the OpenRA source directory:
-* Build the source with `make all RUNTIME=mono`
-* If you want to play online you must run `make version` to set the in-game version string.  This step is not required if you download the source tarball.
-* Run the game with `launch-game.sh`. You can also use the [MonoDevelop IDE](https://www.monodevelop.com/) to edit, build and debug much like Visual Studio.
+* Build the source with `make all`. If you want to use system dependencies for the _optional_ libraries, run `make TARGETPLATFORM=unix-generic`.
+* If you want to play online, you must run `make version` to set the in-game version string.  This step is not required if you download the source tarball.
+* Run the game with `launch-game.sh`. You can also use [Visual Studio Code](https://code.visualstudio.com/) to edit, build and debug. It also features extensions for Lua, Fluent and the OpenRA markup language MiniYAML.
