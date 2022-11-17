@@ -3,6 +3,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Development Branch**
 -------------------------
 
+**General improvements**
+
+* Fixed Aircraft with IdleBehavior: ReturnToBase hanging midair when there's no base to return to [[#20406](https://github.com/OpenRA/OpenRA/pull/20406 "Issue20373 aicraft hangs midair")]
+
 **Engine and Modding**
 
 * Installer refactor (WIP) [[#20440](https://github.com/OpenRA/OpenRA/pull/20440 "Modular installer part1")]
