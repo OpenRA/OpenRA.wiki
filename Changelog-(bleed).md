@@ -7,6 +7,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Fixed Aircraft with IdleBehavior: ReturnToBase hanging midair when there's no base to return to [[#20406](https://github.com/OpenRA/OpenRA/pull/20406 "Issue20373 aicraft hangs midair")]
 
+**Dune 2000**
+
+* Added a minimum travel distance for the sonic tank beam. [[#20244](https://github.com/OpenRA/OpenRA/pull/20244 "Introduce MinDistance to AreaBeam projectile")]
+
 **Engine and Modding**
 
 * Added `AbortOnResupply` to `AttackFollow` (was `AttackAircraft`) [[#20135](https://github.com/OpenRA/OpenRA/pull/20135 "Move AbortOnResupply from AttackAircraft to AttackFollow")]
