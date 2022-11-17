@@ -210,6 +210,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Added directional targeting support to Ornithopter strikes. [[#20148](https://github.com/OpenRA/OpenRA/pull/20148 "Add directional support to D2K ornithopters")]
 * Added an in-game encyclopedia [[#19506](https://github.com/OpenRA/OpenRA/pull/19506 "Added an in-game encyclopedia to Dune 2000")]
 * Aligned weapons to better match the original. [[#20137](https://github.com/OpenRA/OpenRA/pull/20137 "Align weapons to better match original d2k")]
+* Added a minimum travel distance for the sonic tank beam. [[#20244](https://github.com/OpenRA/OpenRA/pull/20244 "Introduce MinDistance to AreaBeam projectile")]
 * Changed "Battlefield Control" label for system messages to "Mentat". [[#18044](https://github.com/OpenRA/OpenRA/pull/18044 "Allow custom system chat labels")]
 * Vehicles under 50% health now move at 75% speed. [[#19468](https://github.com/OpenRA/OpenRA/pull/19468 "Slower damaged units for Dune 2k mod")], [[#19720](https://github.com/OpenRA/OpenRA/pull/19720 "Exempt D2k Harvesters from slowness modifiers applied when damaged")]
 * Production overlay for multiple Heavy and Light Factories will only display on the primary building. [[#19507](https://github.com/OpenRA/OpenRA/pull/19507 "Fixed production overlay being enabled for all selfsame factories")]
