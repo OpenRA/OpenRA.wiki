@@ -9,6 +9,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Engine and Modding**
 
+* Added `AbortOnResupply` to `AttackFollow` (was `AttackAircraft`) [[#20135](https://github.com/OpenRA/OpenRA/pull/20135 "Move AbortOnResupply from AttackAircraft to AttackFollow")]
 * Installer refactor (WIP) [[#20440](https://github.com/OpenRA/OpenRA/pull/20440 "Modular installer part1")]
 
 **Packaging**
