@@ -10,3 +10,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Engine and Modding**
 
 * Installer refactor (WIP) [[#20440](https://github.com/OpenRA/OpenRA/pull/20440 "Modular installer part1")]
+
+**Packaging**
+
+* Dispose DependencyContextJsonReader after using [[#20423](https://github.com/OpenRA/OpenRA/pull/20423 "Dispose DependencyContextJsonReader after using")]
