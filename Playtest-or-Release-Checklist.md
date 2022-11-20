@@ -1,3 +1,6 @@
+You can create branches and tag releases via the GitHub interface. If you want to do it manually expand the following section. 
+<details>
+
 We'll assume the upstream OpenRA repository is aliased to `upstream`.
 
 **Branching off a new stabilization branch while tagging a new playtest**
@@ -20,12 +23,16 @@ We'll assume the upstream OpenRA repository is aliased to `upstream`.
 * `git checkout -B prep-YYMM upstream/prep-YYMM`
 * `git tag release-yyyymmdd`
 * `git push upstream release-yyyymmdd`
-* `git push upstream +HEAD:master`
+</details>
 
 **Warning:** The current `make version` does not use the latest, but the first tag, so we need an extra commit to separate last playtest and new release. Don't forget to update the branches. [GitHub Actions](https://github.com/OpenRA/OpenRA/actions/workflows/packaging.yml) will automatically start building and deploying the packages at [GitHub releases](https://github.com/OpenRA/OpenRA/releases).
 
 * [Deploy documentation](https://github.com/OpenRA/OpenRA/actions/workflows/documentation.yml)
 * [Deploy itch.io Packages](https://github.com/OpenRA/OpenRA/actions/workflows/itch.yml)
+
+### Update the Resource Center
+
+See the file `/home/resource/resource-site-update-instructions.md` on the server or contact [@abcdefg30](https://github.com/abcdefg30).
 
 ### Announce
 * [Update the website](https://github.com/OpenRA/OpenRAWebsiteV3#updating-the-site) with the news, including the current playtest/release tags and the in-game notifier.
