@@ -1,6 +1,6 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Playtest 20221119**
+**Next Release**
 -------------------------
 
 **General improvements**
@@ -54,6 +54,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed turret tracking units that go invisible after attacking. [[#20214](https://github.com/OpenRA/OpenRA/issues/20214 "Fix for turret tracking invisible pillbox")]
 * Fixed a crash when flood filling tiles outside of the map. [[#20430](https://github.com/OpenRA/OpenRA/issues/20430 "Fixed a crash when flood filling tiles outside of the map")]
 * Fixed gaps in the UI allowing misclicks through it. [[#20455](https://github.com/OpenRA/OpenRA/pull/20455 "fix misclicks through sidebar")]
+* Fixed a crash when generating detailed exception reports. [[#20471](https://github.com/OpenRA/OpenRA/pull/20471 "ExceptionHandler, fix npe.")]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980 "Add player random faction info in the objectives panel")]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043 "Added a 'structure sold' notification")]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831 "Added configurable tooltips to the Discord integration")]
