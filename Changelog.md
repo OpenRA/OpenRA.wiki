@@ -414,6 +414,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed several issues with the macOS compatibility build. [[#19539](https://github.com/OpenRA/OpenRA/pull/19539 "Fix several issues with the macOS compatibility build"), [#19886](https://github.com/OpenRA/OpenRA/pull/19886 "Rename macOS compat packages to mono.")]
 * Fixed the deduplication mechanism used when building MacOS packages. [[#20070](https://github.com/OpenRA/OpenRA/pull/20070 "MacOS buildpackage: Fix deduplication")]
 * Improved Makefile robustness. [[#20069](#https://github.com/OpenRA/OpenRA/pull/20069 "Makefile: More robust check-scripts")]
-* Improved error handling in shell scripts. [[#20059](https://github.com/OpenRA/OpenRA/pull/20059 "Error handling in shell scripts")]
+* Improved error handling in shell scripts. [[#20059](https://github.com/OpenRA/OpenRA/pull/20059 "Error handling in shell scripts"), [#20470](https://github.com/OpenRA/OpenRA/pull/20470 "Fixed notarisation stalling the build process")]
 * Disabled markup in the error dialogue error messages. [[#20072](https://github.com/OpenRA/OpenRA/pull/20072 "Scripts: Disable markup in error messages")]
 * Updated several dependencies to newer versions. [[#19679](https://github.com/OpenRA/OpenRA/pull/19679 "Bump SharpZipLib from 1.3.1 to 1.3.3"), [#19846](https://github.com/OpenRA/OpenRA/pull/19846 "Bumped dependency versions"), [#19897](https://github.com/OpenRA/OpenRA/pull/19897 "Update SDL to 2.0.20"), [#19983](https://github.com/OpenRA/OpenRA/pull/19983 "Update Mono.NAT to version 3.0.3")]
