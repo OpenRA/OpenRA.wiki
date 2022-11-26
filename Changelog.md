@@ -56,6 +56,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed gaps in the UI allowing misclicks through it. [[#20455](https://github.com/OpenRA/OpenRA/pull/20455 "fix misclicks through sidebar")]
 * Fixed a crash when generating detailed exception reports. [[#20471](https://github.com/OpenRA/OpenRA/pull/20471 "ExceptionHandler, fix npe.")]
 * Fixed install content error messages not mentioning the host from which the download failed. [[#20477](https://github.com/OpenRA/OpenRA/pull/20477 "Fixed error message not mentioning the host from which the download failed")]
+* Fixed display bounds when running on macbooks with a notch. [[#20484](https://github.com/OpenRA/OpenRA/pull/20484 "Fix display bounds when running on macbooks with a notch.")]
 * Added a random faction indicator in the in-game player list. [[#18980](https://github.com/OpenRA/OpenRA/pull/18980 "Add player random faction info in the objectives panel")]
 * Added a "structure sold" notification when selling buildings. [[#19043](https://github.com/OpenRA/OpenRA/pull/19043 "Added a 'structure sold' notification")]
 * Added configurable tooltips to the Discord integration. [[#19831](https://github.com/OpenRA/OpenRA/pull/19831 "Added configurable tooltips to the Discord integration")]
