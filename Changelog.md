@@ -1,6 +1,6 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Playtest 20221126**
+**Playtest 20221127**
 -------------------------
 
 **General improvements**
@@ -417,6 +417,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Modding documentation now requires Python 3. [[#19948](https://github.com/OpenRA/OpenRA/pull/19948 "Rework trait and weapon docs page generation")]
 * Fixed several issues with the macOS compatibility build. [[#19539](https://github.com/OpenRA/OpenRA/pull/19539 "Fix several issues with the macOS compatibility build"), [#19886](https://github.com/OpenRA/OpenRA/pull/19886 "Rename macOS compat packages to mono.")]
 * Fixed the deduplication mechanism used when building MacOS packages. [[#20070](https://github.com/OpenRA/OpenRA/pull/20070 "MacOS buildpackage: Fix deduplication")]
+* Updated the Apple notarisation to XCode 13. [[#20487](https://github.com/OpenRA/OpenRA/pull/20487 "Updated Apple notarisation to XCode 13")]
 * Improved Makefile robustness. [[#20069](#https://github.com/OpenRA/OpenRA/pull/20069 "Makefile: More robust check-scripts")]
 * Improved error handling in shell scripts. [[#20059](https://github.com/OpenRA/OpenRA/pull/20059 "Error handling in shell scripts"), [#20470](https://github.com/OpenRA/OpenRA/pull/20470 "Fixed notarisation stalling the build process")]
 * Disabled markup in the error dialogue error messages. [[#20072](https://github.com/OpenRA/OpenRA/pull/20072 "Scripts: Disable markup in error messages")]
