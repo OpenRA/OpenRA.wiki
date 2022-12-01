@@ -1,6 +1,6 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Playtest 20221127**
+**Upcoming Playtest**
 -------------------------
 
 **General improvements**
@@ -46,7 +46,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed the game sometimes crashing when a player was kicked [[#20057](https://github.com/OpenRA/OpenRA/pull/20057 "Fix a crash with BlockingCollection in Connection")]
 * Fixed the game UI allowing empty input fields. [[#20272](https://github.com/OpenRA/OpenRA/pull/20272 "Disallow Join button without IP address input"), [#20273](https://github.com/OpenRA/OpenRA/pull/20273 "Disallow saving game with an empty name field") [#20274](https://github.com/OpenRA/OpenRA/pull/20274 "Disallowed Save Map without Title and Author Input")]
 * Fixed a crash when trying to pathfind from unusable custom movement layers. [[#20213](https://github.com/OpenRA/OpenRA/pull/20213)]
-* Fixed carryalls not removing influence on take off [[#20212](https://github.com/OpenRA/OpenRA/pull/20212 "Fix landed aircraft above ground level not removing influence on take off")]
+* Fixed carryalls not removing influence on take off [[#20212](https://github.com/OpenRA/OpenRA/pull/20212 "Fix landed aircraft above ground level not removing influence on take off"), [#20489](https://github.com/OpenRA/OpenRA/pull/20489 "Remove exception throwing from AddInfluence and have PickupUnit always run a TakeOff activity")]
 * Fixed game kicking the player from the multiplayer lobby when starting via checkboxes with unavailable map. [[#20101](https://github.com/OpenRA/OpenRA/pull/20101 "Prevent game from starting via checkboxes with unavailable map")]
 * Fixed repairing harvesters triggering `Harvester under attack!` notifications. [[#20302](https://github.com/OpenRA/OpenRA/pull/20302 "don't notify players a Harvester is under attack when it's healing")]
 * Fixed FAQ and Logs not opening on windows [[#20301](https://github.com/OpenRA/OpenRA/pull/20301 "Use SDL.SDL_OpenURL instead of Process.Start to open FAQ and Logs")]
