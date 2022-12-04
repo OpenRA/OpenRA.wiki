@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20210131 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version playtest-20221203 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -19,7 +19,7 @@ Display average FPS and tick/render times
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Debug: 
 	PerfText: False
 ```
@@ -28,16 +28,16 @@ Display a graph with various profiling traces
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Debug: 
 	PerfGraph: False
 ```
 ### Samples
-Numer of samples to average over when calculating tick and render times.
+Number of samples to average over when calculating tick and render times.
 
 **Default Value:** 25
 
-```yaml
+```miniyaml
 Debug: 
 	Samples: 25
 ```
@@ -46,7 +46,7 @@ Check whether a newer version is available online.
 
 **Default Value:** True
 
-```yaml
+```miniyaml
 Debug: 
 	CheckVersion: True
 ```
@@ -55,7 +55,7 @@ Allow the collection of anonymous data such as Operating System, .NET runtime, O
 
 **Default Value:** True
 
-```yaml
+```miniyaml
 Debug: 
 	SendSystemInformation: True
 ```
@@ -64,25 +64,25 @@ Version of sysinfo that the player last opted in or out of.
 
 **Default Value:** 0
 
-```yaml
+```miniyaml
 Debug: 
 	SystemInformationVersionPrompt: 0
 ```
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 8172220a-1ef3-468c-b022-052369a32b40
+**Default Value:** 89b8032d-1b8b-4453-a9f6-3523635fbabf
 
-```yaml
+```miniyaml
 Debug: 
-	UUID: 8172220a-1ef3-468c-b022-052369a32b40
+	UUID: 89b8032d-1b8b-4453-a9f6-3523635fbabf
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Debug: 
 	DisplayDeveloperSettings: False
 ```
@@ -91,7 +91,7 @@ Display bot debug messages in the game chat.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Debug: 
 	BotDebug: False
 ```
@@ -100,7 +100,7 @@ Display Lua debug messages in the game chat.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Debug: 
 	LuaDebug: False
 ```
@@ -109,16 +109,25 @@ Enable the chat field during replays to allow use of console commands.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Debug: 
 	EnableDebugCommandsInReplays: False
+```
+### EnableSimulationPerfLogging
+Enable perf.log output for traits, activities and effects.
+
+**Default Value:** False
+
+```miniyaml
+Debug: 
+	EnableSimulationPerfLogging: False
 ```
 ### LongTickThresholdMs
 Amount of time required for triggering perf.log output.
 
 **Default Value:** 1
 
-```yaml
+```miniyaml
 Debug: 
 	LongTickThresholdMs: 1
 ```
@@ -127,7 +136,7 @@ Throw an exception if the world sync hash changes while evaluating user input.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Debug: 
 	SyncCheckUnsyncedCode: False
 ```
@@ -136,7 +145,7 @@ Throw an exception if the world sync hash changes while evaluating BotModules.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Debug: 
 	SyncCheckBotModuleCode: False
 ```
@@ -146,7 +155,7 @@ Filename of the authentication profile to use.
 
 **Default Value:** player.oraid
 
-```yaml
+```miniyaml
 Game: 
 	AuthProfile: player.oraid
 ```
@@ -155,9 +164,18 @@ Version of introduction prompt that the player last viewed.
 
 **Default Value:** 0
 
-```yaml
+```miniyaml
 Game: 
 	IntroductionPromptVersion: 0
+```
+### EnableDiscordService
+Allow mods to enable the Discord service that can interact with a local Discord client.
+
+**Default Value:** True
+
+```miniyaml
+Game: 
+	EnableDiscordService: True
 ```
 ## Graphics
 ### Mode
@@ -165,7 +183,7 @@ This can be set to Windowed, Fullscreen or PseudoFullscreen.
 
 **Default Value:** PseudoFullscreen
 
-```yaml
+```miniyaml
 Graphics: 
 	Mode: PseudoFullscreen
 ```
@@ -174,7 +192,7 @@ Enable VSync.
 
 **Default Value:** True
 
-```yaml
+```miniyaml
 Graphics: 
 	VSync: True
 ```
@@ -183,7 +201,7 @@ Screen resolution in fullscreen mode.
 
 **Default Value:** 0,0
 
-```yaml
+```miniyaml
 Graphics: 
 	FullscreenSize: 0,0
 ```
@@ -192,7 +210,7 @@ Screen resolution in windowed mode.
 
 **Default Value:** 1024,768
 
-```yaml
+```miniyaml
 Graphics: 
 	WindowedSize: 1024,768
 ```
@@ -201,7 +219,7 @@ Add a frame rate limiter.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Graphics: 
 	CapFramerate: False
 ```
@@ -210,25 +228,25 @@ At which frames per second to cap the framerate.
 
 **Default Value:** 60
 
-```yaml
+```miniyaml
 Graphics: 
 	MaxFramerate: 60
 ```
-### DisableWindowsRenderThread
-Disable separate OpenGL render thread on Windows operating systems.
+### CapFramerateToGameFps
+Set a frame rate limit of 1 render frame per game simulation frame (overrides CapFramerate/MaxFramerate).
 
-**Default Value:** True
+**Default Value:** False
 
-```yaml
+```miniyaml
 Graphics: 
-	DisableWindowsRenderThread: True
+	CapFramerateToGameFps: False
 ```
 ### DisableGLDebugMessageCallback
 Disable the OpenGL debug message callback feature.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Graphics: 
 	DisableGLDebugMessageCallback: False
 ```
@@ -237,7 +255,7 @@ Disable operating-system provided cursor rendering.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Graphics: 
 	DisableHardwareCursors: False
 ```
@@ -246,7 +264,7 @@ Disable legacy OpenGL 2.1 support.
 
 **Default Value:** True
 
-```yaml
+```miniyaml
 Graphics: 
 	DisableLegacyGL: True
 ```
@@ -255,7 +273,7 @@ Display index to use in a multi-monitor fullscreen setup.
 
 **Default Value:** 0
 
-```yaml
+```miniyaml
 Graphics: 
 	VideoDisplay: 0
 ```
@@ -272,7 +290,7 @@ Automatic: Use the first supported profile.
 
 **Default Value:** Automatic
 
-```yaml
+```miniyaml
 Graphics: 
 	GLProfile: Automatic
 ```
@@ -282,7 +300,7 @@ Sets the player nickname.
 
 **Default Value:** Commander
 
-```yaml
+```miniyaml
 Player: 
 	Name: Commander
 ```
@@ -290,18 +308,18 @@ Player:
 ### Name
 Sets the server name.
 
-**Default Value:** OpenRA Game
+**Default Value:** 
 
-```yaml
+```miniyaml
 Server: 
-	Name: OpenRA Game
+	Name: 
 ```
 ### ListenPort
 Sets the internal port.
 
 **Default Value:** 1234
 
-```yaml
+```miniyaml
 Server: 
 	ListenPort: 1234
 ```
@@ -310,7 +328,7 @@ Reports the game to the master server list.
 
 **Default Value:** True
 
-```yaml
+```miniyaml
 Server: 
 	AdvertiseOnline: True
 ```
@@ -319,27 +337,27 @@ Locks the game with a password.
 
 **Default Value:** 
 
-```yaml
+```miniyaml
 Server: 
 	Password: 
 ```
 ### DiscoverNatDevices
-Allow users to enable NAT discovery for external IP detection and automatic port forwarding.
+Allow users to search UPnP/NAT-PMP enabled devices for automatic port forwarding.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Server: 
 	DiscoverNatDevices: False
 ```
-### NatDiscoveryTimeout
-Time in milliseconds to search for UPnP enabled NAT devices.
+### NatPortMappingLifetime
+Time in seconds for UPnP/NAT-PMP mappings to last.
 
-**Default Value:** 5000
+**Default Value:** 36000
 
-```yaml
+```miniyaml
 Server: 
-	NatDiscoveryTimeout: 5000
+	NatPortMappingLifetime: 36000
 ```
 ### Map
 Starts the game with a default map. Input as hash that can be obtained by the utility.
@@ -354,7 +372,7 @@ For dedicated servers only, allow anonymous clients to join.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Server: 
 	RequireAuthentication: False
 ```
@@ -371,7 +389,7 @@ For dedicated servers only, controls whether a game can be started with just one
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Server: 
 	EnableSingleplayer: False
 ```
@@ -380,7 +398,7 @@ Query map information from the Resource Center if they are not available locally
 
 **Default Value:** True
 
-```yaml
+```miniyaml
 Server: 
 	QueryMapRepository: True
 ```
@@ -389,7 +407,7 @@ Enable client-side report generation to help debug desync errors.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Server: 
 	EnableSyncReports: False
 ```
@@ -398,7 +416,7 @@ Sets the timestamp format. Defaults to the ISO 8601 standard.
 
 **Default Value:** yyyy-MM-ddTHH:mm:ss
 
-```yaml
+```miniyaml
 Server: 
 	TimestampFormat: yyyy-MM-ddTHH:mm:ss
 ```
@@ -407,7 +425,7 @@ Allow clients to see anonymised IPs for other clients.
 
 **Default Value:** True
 
-```yaml
+```miniyaml
 Server: 
 	ShareAnonymizedIPs: True
 ```
@@ -416,7 +434,7 @@ Allow clients to see the country of other clients.
 
 **Default Value:** True
 
-```yaml
+```miniyaml
 Server: 
 	EnableGeoIP: True
 ```
@@ -425,8 +443,53 @@ For dedicated servers only, save replays for all games played.
 
 **Default Value:** False
 
-```yaml
+```miniyaml
 Server: 
 	RecordReplays: False
+```
+### EnableLintChecks
+For dedicated servers only, treat maps that fail the lint checks as invalid.
+
+**Default Value:** True
+
+```miniyaml
+Server: 
+	EnableLintChecks: True
+```
+### FloodLimitJoinCooldown
+Delay in milliseconds before newly joined players can send chat messages.
+
+**Default Value:** 5000
+
+```miniyaml
+Server: 
+	FloodLimitJoinCooldown: 5000
+```
+### FloodLimitInterval
+Amount of miliseconds player chat messages are tracked for.
+
+**Default Value:** 5000
+
+```miniyaml
+Server: 
+	FloodLimitInterval: 5000
+```
+### FloodLimitMessageCount
+Amount of chat messages per FloodLimitInterval a players can send before flood is detected.
+
+**Default Value:** 5
+
+```miniyaml
+Server: 
+	FloodLimitMessageCount: 5
+```
+### FloodLimitCooldown
+Delay in milliseconds before players can send chat messages after flood was detected.
+
+**Default Value:** 15000
+
+```miniyaml
+Server: 
+	FloodLimitCooldown: 15000
 ```
 
