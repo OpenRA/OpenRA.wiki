@@ -11,7 +11,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added `AbortOnResupply` to `AttackFollow` (was `AttackAircraft`) [[#20135](https://github.com/OpenRA/OpenRA/pull/20135 "Move AbortOnResupply from AttackAircraft to AttackFollow")]
 * Added a new modular installer that can be extended in mod code. [[#20440](https://github.com/OpenRA/OpenRA/pull/20440 "Modular installer part1"), [#20445](https://github.com/OpenRA/OpenRA/pull/20445 "Modular installer part2"), [#20439](https://github.com/OpenRA/OpenRA/pull/20439 "Modular installer part3")]
-* Fluent based translation system. (WIP) [[#20265](https://github.com/OpenRA/OpenRA/pull/20265 "Extracted the Tiberian Dawn mission objective strings")]
+* Fluent based translation system. (WIP) [[#20265](https://github.com/OpenRA/OpenRA/pull/20265 "Extracted the Tiberian Dawn mission objective strings"), [#20400](https://github.com/OpenRA/OpenRA/pull/20400 "Exposed lobby options to localisation")]
 * Added an option for units to target themselves. [[#20369](https://github.com/OpenRA/OpenRA/pull/20369)]
 * Added additional information to sync reports. [[#20474](https://github.com/OpenRA/OpenRA/pull/20474 "Syncreport outputs some more infomation")]
 
