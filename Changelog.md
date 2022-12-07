@@ -390,7 +390,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
    * Added palette `PaletteFromGreyscale` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044 "Palette enhancements")]
    * Added support for multiple `AttackBase` traits to `With(Turret)AimAnimation` [[#20064](https://github.com/OpenRA/OpenRA/pull/20064 "Make With(Turret)AimAnimation support multiple AttackBase traits")]
    * Added `WithAircraftLandingEffect` [[#18608](https://github.com/OpenRA/OpenRA/pull/18608 "Added Orca Carryall and Transport exhaust effects")]
-   * Added start/stop colors parameters to `Contrail` and bullet contrails. [[#20420](https://github.com/OpenRA/OpenRA/pull/20220 "Add contrail color customisation"), [#20220](https://github.com/OpenRA/OpenRA/pull/20220 "Fix RenameContrailProperties UpdateRule")]
+   * Added start/end color parameters to `Contrail` and bullet/missile trails. [[#20420](https://github.com/OpenRA/OpenRA/pull/20220 "Add contrail color customisation"), [#20220](https://github.com/OpenRA/OpenRA/pull/20220 "Fix RenameContrailProperties UpdateRule")]
+   * Added `TrailDelay` to `Contrail`
    * Fixed field `RemapIndex` requiring a value in `paletteColorPickerPalette`, `FixedColorPalette`, `IndexedPlayerPalette`, `PlayerColorPalette` [[#20044](https://github.com/OpenRA/OpenRA/pull/20044 "Palette enhancements")]
    * Fixed `GrantConditionOnPowerState` not being usable on player actors. [[#20027](https://github.com/OpenRA/OpenRA/pull/20027 "Fix GrantConditionOnPowerState not being usable on player actors")] 
 
