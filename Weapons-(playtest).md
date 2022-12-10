@@ -1,1 +1,1 @@
-See https://docs.openra.net/en/latest/playtest/weapons/
+See https://docs.openra.net/en/playtest/weapons/
