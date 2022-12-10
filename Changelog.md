@@ -8,6 +8,11 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed carryalls not removing influence on take off [[#20505](https://github.com/OpenRA/OpenRA/pull/20505 "Fix carryables vanishing when another unit is picked up")]
 * Fixed the version string not being properly written to error logs. [[#20500](https://github.com/OpenRA/OpenRA/pull/20500 "Remove a stray $ from infront of the version string when writing logs")]
 
+**Red Alert**
+
+* Fixed mission Siberian Conflict 3 not requiring all soviet forces be destroyed [[#20529](https://github.com/OpenRA/OpenRA/pull/20529 "Misc mission fixes")]
+* Fixed mission Soviet 11b requiring all longbows be destroyed [[#20529](https://github.com/OpenRA/OpenRA/pull/20529 "Misc mission fixes")]
+
 **Dune 2000**
 
 * Added the community maps `Side Step 03`, `Sunstroke`, `Spice mesa`, `Source` and `Stone Plateaus`. [[#20524](https://github.com/OpenRA/OpenRA/pull/20524 "Update D2k map pool")]
