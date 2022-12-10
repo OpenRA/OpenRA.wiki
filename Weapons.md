@@ -1,1 +1,1 @@
-See https://docs.openra.net/en/latest/release/weapons/
+See https://docs.openra.net/en/release/weapons/
