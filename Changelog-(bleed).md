@@ -15,6 +15,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fluent based translation system. (WIP) [[#20265](https://github.com/OpenRA/OpenRA/pull/20265 "Extracted the Tiberian Dawn mission objective strings"), [#20400](https://github.com/OpenRA/OpenRA/pull/20400 "Exposed lobby options to localisation")]
 * Added an option for units to target themselves. [[#20369](https://github.com/OpenRA/OpenRA/pull/20369)]
 * Added additional information to sync reports. [[#20474](https://github.com/OpenRA/OpenRA/pull/20474 "Syncreport outputs some more infomation")]
+* Fixed desyncing causing crashes in replays [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
 
 **Packaging**
 
