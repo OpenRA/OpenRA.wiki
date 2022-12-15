@@ -8,10 +8,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed Aircraft with IdleBehavior: ReturnToBase hanging midair when there's no base to return to [[#20406](https://github.com/OpenRA/OpenRA/pull/20406 "Issue20373 aicraft hangs midair")]
 * Fixed the attack move cursor not being kept when queuing orders. [[#20522](https://github.com/OpenRA/OpenRA/pull/20522 "Don't cancel attack move cursor when holding shift")]
 
-**Map Editor**
-
-* Fixed map editor sliders keeping focus after the actor edit dialogue is closed. [[#20513](https://github.com/OpenRA/OpenRA/pull/20513 "Fix map editor sliders stealing focus")]
-
 **Engine and Modding**
 
 * Fixed attack move lines not showing up for units using `GrantConditionOnDeploy`. [[#20523](https://github.com/OpenRA/OpenRA/pull/20523 "Fix attack move lines not showing up for undeploy on force move units")]
