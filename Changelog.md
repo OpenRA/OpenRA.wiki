@@ -17,6 +17,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Added the community maps `Side Step 03`, `Sunstroke`, `Spice mesa`, `Source` and `Stone Plateaus`. [[#20524](https://github.com/OpenRA/OpenRA/pull/20524 "Update D2k map pool")]
 
+**Map Editor**
+
+* Fixed map editor sliders keeping focus after the actor edit dialogue is closed. [[#20513](https://github.com/OpenRA/OpenRA/pull/20513 "Fix map editor sliders stealing focus")]
+
 **Playtest 20221203**
 -------------------------
 
