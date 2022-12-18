@@ -6,7 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General improvements**
 
 * Fixed Aircraft with IdleBehavior: ReturnToBase hanging midair when there's no base to return to [[#20406](https://github.com/OpenRA/OpenRA/pull/20406 "Issue20373 aicraft hangs midair")]
-* Fixed the attack move cursor not being kept when queuing orders. [[#20522](https://github.com/OpenRA/OpenRA/pull/20522 "Don't cancel attack move cursor when holding shift")]
+* Fixed the attack move and guard cursors not being kept when queuing orders. [[#20522](https://github.com/OpenRA/OpenRA/pull/20522 "Don't cancel attack move cursor when holding shift"), [#20560](https://github.com/OpenRA/OpenRA/pull/20560 "Don't cancel guard cursor when holding shift")]
 * Fixed text notifications using ingame time to calculate their display duration. [[#20502](https://github.com/OpenRA/OpenRA/pull/20502 "Define and measure duration for text notifications in milliseconds")]
 
 **Engine and Modding**
