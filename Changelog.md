@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed carryalls not removing influence on take off [[#20505](https://github.com/OpenRA/OpenRA/pull/20505 "Fix carryables vanishing when another unit is picked up")]
 * Fixed the version string not being properly written to error logs. [[#20500](https://github.com/OpenRA/OpenRA/pull/20500 "Remove a stray $ from infront of the version string when writing logs")]
+* Refactored pathfinder API. [[#20498](https://github.com/OpenRA/OpenRA/pull/20498 "HPF handles searches from unreachable source cells into cut off areas.")]
 
 **Red Alert**
 
