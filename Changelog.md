@@ -19,6 +19,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Dune 2000**
 
 * Added the community maps `Side Step 03`, `Sunstroke`, `Spice mesa`, `Source` and `Stone Plateaus`. [[#20524](https://github.com/OpenRA/OpenRA/pull/20524 "Update D2k map pool")]
+* Changed TerrainType of tile 9 from Clear to Rough [[#20572](https://github.com/OpenRA/OpenRA/pull/20572 "Change tile 9 to Rough TerrainType")]
 
 **Map Editor**
 
