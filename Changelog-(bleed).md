@@ -10,6 +10,9 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed text notifications using ingame time to calculate their display duration. [[#20502](https://github.com/OpenRA/OpenRA/pull/20502 "Define and measure duration for text notifications in milliseconds")]
 * Fixed `CycleBasesHotkeyLogic` not prioritising primary buildings. [[#20561](https://github.com/OpenRA/OpenRA/pull/20561 "Prioritise primary buildings in CycleBasesHotkeyLogic.")]
 
+**Red Alert**
+* Removed sniper. Files and definitions moved to Fort Lonestar minigame. [#20509](https://github.com/OpenRA/OpenRA/pull/20509)
+
 **Dune 2000**
 * Added Carryalls to spectator Economy statistics. [#20566](https://github.com/OpenRA/OpenRA/pull/20566)
 
