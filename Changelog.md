@@ -9,6 +9,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed the version string not being properly written to error logs. [[#20500](https://github.com/OpenRA/OpenRA/pull/20500 "Remove a stray $ from infront of the version string when writing logs")]
 * Fixed double clicks not always being handled properly. [[#20570](https://github.com/OpenRA/OpenRA/pull/20570 "Bubble unhandled double-click events to OnClick.")]
 * Fixed contrail end color not always being set properly [[#20563](https://github.com/OpenRA/OpenRA/pull/20563 "Fix contrail using the wrong colors")]
+* Implement state prediction for server controlled checkboxes. [[#20569](https://github.com/OpenRA/OpenRA/pull/20569 "Implement state prediction for lobby checkboxes.")]
 * Refactored pathfinder API. [[#20498](https://github.com/OpenRA/OpenRA/pull/20498 "HPF handles searches from unreachable source cells into cut off areas."), [#20499](https://github.com/OpenRA/OpenRA/pull/20499 "Fix PathFinderOverlay crash when deselecting actor moving along waypoints")]
 
 **Red Alert**
