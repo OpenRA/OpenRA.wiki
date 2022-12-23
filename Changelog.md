@@ -26,6 +26,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed map editor sliders keeping focus after the actor edit dialogue is closed. [[#20513](https://github.com/OpenRA/OpenRA/pull/20513 "Fix map editor sliders stealing focus"), [#20558](https://github.com/OpenRA/OpenRA/pull/20558 "Fix the actor edit panel not always getting closed properly")]
 
+**Engine and Modding**
+
+* Fixed MiniYaml source locations being lost when merging. [[#20576](https://github.com/OpenRA/OpenRA/pull/20576 "Fix MiniYaml source locations being lost when merging.")]
+
 **Playtest 20221203**
 -------------------------
 
