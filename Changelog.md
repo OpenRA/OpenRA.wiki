@@ -28,7 +28,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **Engine and Modding**
 
-* Package macOS releases as a universal binary. Update native dependencies to include macOS and Linux arm64 binaries. [[#20559](https://github.com/OpenRA/OpenRA/pull/20559 "Package macOS releases as a universal binary.")]
+* Package macOS releases as a universal binary and added support for arm64 non-packaged development builds on both macOS and Linux. [[#20559](https://github.com/OpenRA/OpenRA/pull/20559 "Package macOS releases as a universal binary.")]
 * Fixed MiniYaml source locations being lost when merging. [[#20576](https://github.com/OpenRA/OpenRA/pull/20576 "Fix MiniYaml source locations being lost when merging.")]
 
 **Playtest 20221203**
