@@ -1,10 +1,12 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Release**
+**Hotfix 20221224**
 -------------------------
 
 **General improvements**
+
 * Fixed map actors not being spawned with the correct owner [[#20579](https://github.com/OpenRA/OpenRA/pull/20579 "Fix map actors not being spawned with the correct owner")]
+* Fixed the pseudo-fullscreen window size on macs with a notch. [[#20568](https://github.com/OpenRA/OpenRA/pull/20568 "Fix pseudo-fullscreen window size on macs with a notch.")]
 
 **Playtest 20221223**
 -------------------------
