@@ -11,9 +11,11 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `CycleBasesHotkeyLogic` not prioritising primary buildings. [[#20561](https://github.com/OpenRA/OpenRA/pull/20561 "Prioritise primary buildings in CycleBasesHotkeyLogic.")]
 
 **Red Alert**
+
 * Removed sniper. Files and definitions moved to Fort Lonestar minigame. [#20509](https://github.com/OpenRA/OpenRA/pull/20509)
 
 **Dune 2000**
+
 * Added Carryalls to spectator Economy statistics. [#20566](https://github.com/OpenRA/OpenRA/pull/20566)
 
 **Engine and Modding**
@@ -27,6 +29,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Enabled HPF overlay controls for observers. [[#20436](https://github.com/OpenRA/OpenRA/pull/20436 "Add HPF overlay controls to observer chrome")]
 * Fixed desyncing causing crashes in replays [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
 * Added `RequiresCondition` support to `RenderJammerCircle` and `RenderShroudCircle` [[#20497](https://github.com/OpenRA/OpenRA/pull/20497 "Added conditional support to RenderShroud/JammerCircle")]
+* Removed hardcoded Aircraft-ignoring in the AI squad manager. [[#20575](https://github.com/OpenRA/OpenRA/pull/20575 "Removed hardcoded Aircraft ignoring in AI squad manager")]
 
 **Packaging**
 
