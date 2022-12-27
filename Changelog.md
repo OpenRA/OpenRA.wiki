@@ -1,5 +1,12 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Next Release**
+-------------------------
+
+**General improvements**
+
+* Fix audio not working on Linux. [[#20587](https://github.com/OpenRA/OpenRA/pull/20587 "Downgrade OpenAL-soft to 1.10.1 and fix Linux audio backends")]
+
 **Hotfix 20221224**
 -------------------------
 
