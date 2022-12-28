@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Dune 2000**
 
 * Added Carryalls to spectator Economy statistics. [#20566](https://github.com/OpenRA/OpenRA/pull/20566)
+* Fixed engineer being unable to capture repair pads [[#20588](https://github.com/OpenRA/OpenRA/pull/20588 Specify targetable offsets for the repair pad in Dune 2000)]
 
 **Engine and Modding**
 
