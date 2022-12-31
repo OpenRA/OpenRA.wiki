@@ -35,3 +35,4 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Packaging**
 
 * Dispose DependencyContextJsonReader after using [[#20423](https://github.com/OpenRA/OpenRA/pull/20423 "Dispose DependencyContextJsonReader after using")]
+* Fixed `bash package-all.sh` failing when submitting the script via parameter. [#20385](https://github.com/OpenRA/OpenRA/pull/20385 "package-all.sh: Don't use parameter expansion for paths")
