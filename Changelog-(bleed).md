@@ -28,6 +28,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fluent based translation system. (WIP) [[#20265](https://github.com/OpenRA/OpenRA/pull/20265 "Extracted the Tiberian Dawn mission objective strings"), [#20400](https://github.com/OpenRA/OpenRA/pull/20400 "Exposed lobby options to localisation"), [#20207](https://github.com/OpenRA/OpenRA/pull/20207 "Reorganize translation references names")]
 * Added an option for units to target themselves. [[#20369](https://github.com/OpenRA/OpenRA/pull/20369)]
 * Added additional information to sync reports. [[#20474](https://github.com/OpenRA/OpenRA/pull/20474 "Syncreport outputs some more infomation")]
+* Added a `WorldViewportSizes: DefaultScale` setting to mod.yaml [[#20573](https://github.com/OpenRA/OpenRA/pull/20573 "Allow mods to customise the default rendering scale.")]
 * Enabled HPF overlay controls for observers. [[#20436](https://github.com/OpenRA/OpenRA/pull/20436 "Add HPF overlay controls to observer chrome")]
 * Fixed desyncing causing crashes in replays [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
 * Added `RequiresCondition` support to `RenderJammerCircle` and `RenderShroudCircle` [[#20497](https://github.com/OpenRA/OpenRA/pull/20497 "Added conditional support to RenderShroud/JammerCircle")]
