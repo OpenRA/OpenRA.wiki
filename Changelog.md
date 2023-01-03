@@ -7,6 +7,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fix audio not working on Linux. [[#20587](https://github.com/OpenRA/OpenRA/pull/20587 "Downgrade OpenAL-soft to 1.10.1 and fix Linux audio backends")]
 
+**Dune 2000**
+
+* Fixed engineer being unable to capture repair pads [[#20588](https://github.com/OpenRA/OpenRA/pull/20588 "Specify targetable offsets for the repair pad in Dune 2000")]
+
 **Hotfix 20221224**
 -------------------------
 
