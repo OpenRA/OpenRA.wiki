@@ -1,7 +1,11 @@
 **[RA - October-December 2022, 1v1 Red Alert Global League (RAGL) Season 13](https://forum.openra.net/viewtopic.php?f=85&t=21648)**
 * Support: TTTPPP, .1, anjew, milkman
 * Versions: release-20210321
+* Maps: [Abendland [RAGL-13]](https://resource.openra.net/maps/48607/), [Anar [RAGL-13]](https://resource.openra.net/maps/48608/), [Assault [RAGL-13]](https://resource.openra.net/maps/48609/), [Elevation [RAGL-13]](https://resource.openra.net/maps/48610/), [Forgotten Plains [RAGL-13]](https://resource.openra.net/maps/48611/), [Greener Pastures [RAGL-13]](https://resource.openra.net/maps/48612/), [Infection [RAGL-13]](https://resource.openra.net/maps/48613/), [Isle of Wight [RAGL-13]](https://resource.openra.net/maps/48614/), [OverKill [RAGL-13]](https://resource.openra.net/maps/48615/), [Pity Light [RAGL-13]](https://resource.openra.net/maps/48616/), [Sompio [RAGL-13]](https://resource.openra.net/maps/48617/), [Territorial [RAGL-13]](https://resource.openra.net/maps/48618/)
+* Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution)), FiveAces ([YouTube](https://www.youtube.com/user/CovertFlobert/videos)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001)), milkman ([Twitch](https://www.twitch.tv/mm_openra)), bete ([YouTube](https://www.youtube.com/@bete8/streams)), Kav ([Twitch](https://www.twitch.tv/omituinen))
+* Players: 27
 * Prizes: $1100 (mix of crypto and cash)
+* ![master](http://i.imgur.com/P1sxEnN.png) ![fi](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/16px-Flag_of_Finland.svg.png) Kav
 
 **[RA - April-June 2022, 1v1 Red Alert Global League (RAGL) Season 12](http://ragl.org/)**
 * Support: TTTPPP, .1, anjew, milkman
