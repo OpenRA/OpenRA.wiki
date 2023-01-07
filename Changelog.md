@@ -8,6 +8,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fix audio not working on Linux. [[#20587](https://github.com/OpenRA/OpenRA/pull/20587 "Downgrade OpenAL-soft to 1.10.1 and fix Linux audio backends")]
 * Refactored internal game loop, OrderManager and netcode. [[#20596](https://github.com/OpenRA/OpenRA/pull/20596 "Remove custom network frame counting from ReplayConnection")]
 
+**Red Alert**
+
+* Removed bogus bridge tiles from the temperate tileset. [[#20604](https://github.com/OpenRA/OpenRA/pull/20604 "Remove bogus bridge tiles from temperate tileset")]
+
 **Dune 2000**
 
 * Fixed engineer being unable to capture repair pads [[#20588](https://github.com/OpenRA/OpenRA/pull/20588 "Specify targetable offsets for the repair pad in Dune 2000")]
