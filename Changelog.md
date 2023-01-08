@@ -5,7 +5,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **General improvements**
 
-* Fix audio not working on Linux. [[#20587](https://github.com/OpenRA/OpenRA/pull/20587 "Downgrade OpenAL-soft to 1.10.1 and fix Linux audio backends")]
+* Fixed audio not working on Linux. [[#20587](https://github.com/OpenRA/OpenRA/pull/20587 "Downgrade OpenAL-soft to 1.10.1 and fix Linux audio backends")]
+* Fixed Discord party invites not working. [[#20606](https://github.com/OpenRA/OpenRA/pull/20606 "Fixed Discord party invites being blocked")]
 * Refactored internal game loop, OrderManager and netcode. [[#20596](https://github.com/OpenRA/OpenRA/pull/20596 "Remove custom network frame counting from ReplayConnection")]
 
 **Red Alert**
