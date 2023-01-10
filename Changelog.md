@@ -22,6 +22,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Added missing update rules for the DomainIndex removal and the ControlGroups addition. [[#20591](https://github.com/OpenRA/OpenRA/pull/20591 "Added missing update rules for DomainIndex removal and ControlGroups addition")]
 * Fixed update rules for `BaseBuilderBotModule` and `SquadManagerBotModule`. [[#20593](https://github.com/OpenRA/OpenRA/pull/20593 "Fix update rules UnhardcodeSquadManager and UnhardcodeBaseBuilderBotModule")]
+* Improved palette linting support. [[#20608](https://github.com/OpenRA/OpenRA/pull/20608 "Added ITilesetSpecificPaletteInfo for linting")]
 
 **Hotfix 20221224**
 -------------------------
