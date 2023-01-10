@@ -21,6 +21,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Engine and Modding**
 
 * Added missing update rules for the DomainIndex removal and the ControlGroups addition. [[#20591](https://github.com/OpenRA/OpenRA/pull/20591 "Added missing update rules for DomainIndex removal and ControlGroups addition")]
+* Fixed update rules for `BaseBuilderBotModule` and `SquadManagerBotModule`. [[#20593](https://github.com/OpenRA/OpenRA/pull/20593 "Fix update rules UnhardcodeSquadManager and UnhardcodeBaseBuilderBotModule")]
 
 **Hotfix 20221224**
 -------------------------
