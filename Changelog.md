@@ -1,5 +1,13 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Next Release**
+-------------------------
+
+**Packaging**
+
+* Fixed uninstalling on Windows leaving leftover entries in registry. [#20610](https://github.com/OpenRA/OpenRA/pull/20610 "Fix for Windows uninstaller to remove reg entries from the 64 bit registry")
+
+
 **Playtest 20230110**
 -------------------------
 
