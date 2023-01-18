@@ -7,6 +7,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed a crash related to pathfinding. [[#20615](https://github.com/OpenRA/OpenRA/pull/20615 "Fix Locomotor cache coherency for disabled or paused mobile actors.")]
 
+**Dune 2000**
+
+* Fixed Deviators being able to take over friendly vehicles. [[#20617](https://github.com/OpenRA/OpenRA/pull/20617 "Apply Deviator ChangeOwner warhead only for Enemy and Neutral targets.")]
+
 **Packaging**
 
 * Fixed uninstalling on Windows leaving leftover entries in registry. [#20610](https://github.com/OpenRA/OpenRA/pull/20610 "Fix for Windows uninstaller to remove reg entries from the 64 bit registry")
