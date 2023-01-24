@@ -36,6 +36,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Enabled HPF overlay controls for observers. [[#20436](https://github.com/OpenRA/OpenRA/pull/20436 "Add HPF overlay controls to observer chrome")]
 * Fixed desyncing causing crashes in replays [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
 * Added `RequiresCondition` support to `RenderJammerCircle` and `RenderShroudCircle` [[#20497](https://github.com/OpenRA/OpenRA/pull/20497 "Added conditional support to RenderShroud/JammerCircle")]
+* Renamed `EngineerRepair(able)` to `InstantlyRepair(able)`. [[#20202](https://github.com/OpenRA/OpenRA/pull/20202 "Rename EngineerRepair(able) to InstantlyRepair(able) and fix Dune 2000 engineers")]
 * Removed hardcoded Aircraft-ignoring in the AI squad manager. [[#20575](https://github.com/OpenRA/OpenRA/pull/20575 "Removed hardcoded Aircraft ignoring in AI squad manager")]
 * Reworked sprite sequence definitions and handling (as part of the C&C: Remastered effort). [[#20580](https://github.com/OpenRA/OpenRA/pull/20580 "Overhaul sequence filename definitions")]
 
