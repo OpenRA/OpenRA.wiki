@@ -15,6 +15,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed Deviators being able to take over friendly vehicles. [[#20617](https://github.com/OpenRA/OpenRA/pull/20617 "Apply Deviator ChangeOwner warhead only for Enemy and Neutral targets.")]
 
+**Engine and Modding**
+
+* Fixed the map editor not being able to resave .oramap files with subfolders. [[#20620](https://github.com/OpenRA/OpenRA/pull/20620 "Prevent folders from getting replaced with files when renaming zipped maps")]
+
 **Packaging**
 
 * Fixed uninstalling on Windows leaving leftover entries in registry. [#20610](https://github.com/OpenRA/OpenRA/pull/20610 "Fix for Windows uninstaller to remove reg entries from the 64 bit registry")
