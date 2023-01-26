@@ -7,6 +7,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed a crash related to pathfinding. [[#20615](https://github.com/OpenRA/OpenRA/pull/20615 "Fix Locomotor cache coherency for disabled or paused mobile actors.")]
 
+**Red Alert**
+
+* Fixed the descriptions of the parabomb and paradrop support powers. [[#20633](https://github.com/OpenRA/OpenRA/pull/20633 "Fixed RA parabomb/paradrop support power tooltips")]
+
 **Dune 2000**
 
 * Fixed Deviators being able to take over friendly vehicles. [[#20617](https://github.com/OpenRA/OpenRA/pull/20617 "Apply Deviator ChangeOwner warhead only for Enemy and Neutral targets.")]
