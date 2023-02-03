@@ -23,7 +23,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **Packaging**
 
-* Fixed uninstalling on Windows leaving leftover entries in registry. [#20610](https://github.com/OpenRA/OpenRA/pull/20610 "Fix for Windows uninstaller to remove reg entries from the 64 bit registry")
+* Fixed uninstalling on Windows leaving leftover entries in registry. [[#20610](https://github.com/OpenRA/OpenRA/pull/20610 "Fix for Windows uninstaller to remove reg entries from the 64 bit registry")]
 
 
 **Playtest 20230110**
