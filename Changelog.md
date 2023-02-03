@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **General improvements**
 
 * Fixed a crash related to pathfinding. [[#20615](https://github.com/OpenRA/OpenRA/pull/20615 "Fix Locomotor cache coherency for disabled or paused mobile actors.")]
+* Fixed a crash related to translations. [[#20638](https://github.com/OpenRA/OpenRA/pull/20638 "Fix an NRE in ConnectionLogic and throw an ArgumentException when trying to translate null keys")]
 
 **Red Alert**
 
