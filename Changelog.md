@@ -20,6 +20,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed the map editor not being able to resave .oramap files with subfolders. [[#20620](https://github.com/OpenRA/OpenRA/pull/20620 "Prevent folders from getting replaced with files when renaming zipped maps")]
 * Fixed `Capture` Lua command crashing when provided with an invalid target [[#20618](https://github.com/OpenRA/OpenRA/pull/20618 "Add an option to check if an actor can be captured via Lua")]
+* Fixed the Makefile check for MacOS architectures. [[#20651](https://github.com/OpenRA/OpenRA/pull/20651 "Fixed Makefile check of MacOS architecture")]
 
 **Packaging**
 
