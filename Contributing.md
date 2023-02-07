@@ -17,8 +17,8 @@ This project adheres to the Contributor Covenant [Code of Conduct](https://githu
     - Windows only: [Git Extensions](http://gitextensions.github.io/) or [msysgit](http://msysgit.github.io/) work well.
     - Alternatively, the Git command line is always an option. 
 - C# IDE (if you intend on modifying code)
-    - [MonoDevelop](http://monodevelop.com/) is a nice IDE for Mono/C# development. It is the most common Mono/C# IDE.
     - [Visual Studio Code](https://code.visualstudio.com/) is a new multi-platform IDE by Microsoft designed to be a lighter version of Visual Studio. 
+    - [MonoDevelop](http://monodevelop.com/) is a nice IDE for Mono/C# development.
     - Windows only: [Microsoft Visual Studio](https://www.visualstudio.com/) 2013 or above or [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Default.aspx)
 
 ## **GitHub account setup**
