@@ -15,6 +15,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Dune 2000**
 
 * Fixed Deviators being able to take over friendly vehicles. [[#20617](https://github.com/OpenRA/OpenRA/pull/20617 "Apply Deviator ChangeOwner warhead only for Enemy and Neutral targets.")]
+* Improved some descriptions in the Encyclopedia. [[#20650](https://github.com/OpenRA/OpenRA/pull/20650 "Adjust D2k encyclopedia descriptions for light and heavily armored units")]
 
 **Engine and Modding**
 
