@@ -15,7 +15,7 @@ Linux users are normally familiar with the command line ("terminal" application)
 
 ```
 Run `OpenRA.Utility.exe [MOD]` to see a list of available commands.
-The available mods are: ra, modcontent
+The available mods are: all, cnc, d2k, modcontent, ra, ts
 
   --argb2hex 
   Convert a,r,g,b legacy colors into hex colors
