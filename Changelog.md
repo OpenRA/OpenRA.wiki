@@ -8,6 +8,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash related to pathfinding. [[#20615](https://github.com/OpenRA/OpenRA/pull/20615 "Fix Locomotor cache coherency for disabled or paused mobile actors.")]
 * Fixed a crash related to translations. [[#20638](https://github.com/OpenRA/OpenRA/pull/20638 "Fix an NRE in ConnectionLogic and throw an ArgumentException when trying to translate null keys")]
 * Fixed a crash related to excessively large order packets. [[#20637](https://github.com/OpenRA/OpenRA/pull/20637 "Reduce impact of max order length checks")]
+* Fixed issues with playing videos in the radar widget. [[#20640](https://github.com/OpenRA/OpenRA/pull/20640 "Fix playing videos in the radar widget")]
 
 **Red Alert**
 
