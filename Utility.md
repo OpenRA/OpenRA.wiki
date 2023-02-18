@@ -4,7 +4,7 @@
 Windows users should run **cmd.exe**. Simply double-clicking OpenRA.Utility.exe **will not work** as it is not a GUI-capable application. Navigate to your OpenRA directory with e. g. `cd "Program Files"` and `cd OpenRA` and then execute `OpenRA.Utility.exe ra` to see the help output showing all available arguments.
 
 ### MacOS
-MacOS users need to launch the utility via `Terminal` application. Navigate to your OpenRA mod of choice with `cd /Applications/OpenRA\ -\ [mod].app/Contents/MacOS`. To avoid manually writing the file path, in `Terminal` write `cd ` and drag and drop from ingame files the MacOS folder onto the terminal. Then to launch the `Utility` write `./Utility`, you'll see the help output showing all available arguments.
+MacOS users need to launch the utility via `Terminal` application. The `Utility` launcher is located in `/Applications/[MOD].app/Contents/MacOS/Utility`. To avoid manually writing the file path, in `Terminal` type `cd `, in `Finder` navigate to ingame files and drag and drop from MacOS folder onto the `Terminal`. Then to launch the `Utility` type `./Utility`, you'll see the help output showing all available arguments.
 
 ### Linux
 Linux users are normally familiar with the command line ("terminal" application). When OpenRA is installed in the classic way (in contrast to AppImage), simply add `mono` or `mono --debug` (additional information if something goes wrong) in front of all the following commands. The files are normally found in `/usr/share/openra`. `cd` to there instead. However, if the AppImage build is used, use the `--utility` argument to call the utility instead of the game. The `[MOD]` specifier mentioned below is not required for AppImage builds. Example:
