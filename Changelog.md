@@ -1,5 +1,12 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Next Release**
+-------------------------
+
+**Engine and Modding**
+
+* Fluent based translation system. [[#20684](https://github.com/OpenRA/OpenRA/pull/20684 "Fixed displayed audio length in the AssetBrowser")]
+
 **Playtest 20230218**
 -------------------------
 
@@ -496,6 +503,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
    * Fixed `GrantConditionOnPowerState` not being usable on player actors. [[#20027](https://github.com/OpenRA/OpenRA/pull/20027 "Fix GrantConditionOnPowerState not being usable on player actors")] 
 
 **Utility**
+
 * Fixed memory leaks during map lint checks. [[#19649](https://github.com/OpenRA/OpenRA/pull/19649 "Make yaml check utility load each map separately to reduce memory usage.")]
 * Fixed sequences on the world actor not being checked. [[#20112](https://github.com/OpenRA/OpenRA/pull/20112 "Fix sequences only being checked on actors with RenderSprites")]
 * Fixed utility exiting with 0 on error. [[#20330](https://github.com/OpenRA/OpenRA/pull/20330 "Fixed utility exiting with 0 on error")]
