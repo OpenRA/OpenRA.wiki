@@ -3,6 +3,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Next Release**
 -------------------------
 
+**General improvements**
+
+* Fix asset browser not picking up assets with non-lowercase extensions. [[#20685](https://github.com/OpenRA/OpenRA/pull/20685) "Make minor AssetBrowser fixes"]
+
 **Engine and Modding**
 
 * Fluent based translation system. [[#20684](https://github.com/OpenRA/OpenRA/pull/20684 "Fixed displayed audio length in the AssetBrowser")]
