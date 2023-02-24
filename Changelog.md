@@ -7,6 +7,10 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fix asset browser not picking up assets with non-lowercase extensions. [[#20685](https://github.com/OpenRA/OpenRA/pull/20685 "Make minor AssetBrowser fixes")]
 
+**Tiberian Dawn**
+
+* Updated the maps `Matchpoint` and `Tiberium Rift`. [[#20687](https://github.com/OpenRA/OpenRA/pull/20687 "TD Map Pool Update")]
+
 **Engine and Modding**
 
 * Fluent based translation system. [[#20684](https://github.com/OpenRA/OpenRA/pull/20684 "Fixed displayed audio length in the AssetBrowser")]
