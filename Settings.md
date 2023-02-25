@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20210321 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20230225 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -33,7 +33,7 @@ Debug:
 	PerfGraph: False
 ```
 ### Samples
-Numer of samples to average over when calculating tick and render times.
+Number of samples to average over when calculating tick and render times.
 
 **Default Value:** 25
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** 4cd57e29-923c-44bc-8c24-28c272544e75
+**Default Value:** ce9ec4bf-0c79-4f71-8540-70c5ff8ace6c
 
 ```miniyaml
 Debug: 
-	UUID: 4cd57e29-923c-44bc-8c24-28c272544e75
+	UUID: ce9ec4bf-0c79-4f71-8540-70c5ff8ace6c
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -112,6 +112,15 @@ Enable the chat field during replays to allow use of console commands.
 ```miniyaml
 Debug: 
 	EnableDebugCommandsInReplays: False
+```
+### EnableSimulationPerfLogging
+Enable perf.log output for traits, activities and effects.
+
+**Default Value:** False
+
+```miniyaml
+Debug: 
+	EnableSimulationPerfLogging: False
 ```
 ### LongTickThresholdMs
 Amount of time required for triggering perf.log output.
@@ -158,6 +167,15 @@ Version of introduction prompt that the player last viewed.
 ```miniyaml
 Game: 
 	IntroductionPromptVersion: 0
+```
+### EnableDiscordService
+Allow mods to enable the Discord service that can interact with a local Discord client.
+
+**Default Value:** True
+
+```miniyaml
+Game: 
+	EnableDiscordService: True
 ```
 ## Graphics
 ### Mode
@@ -214,14 +232,14 @@ At which frames per second to cap the framerate.
 Graphics: 
 	MaxFramerate: 60
 ```
-### DisableWindowsRenderThread
-Disable separate OpenGL render thread on Windows operating systems.
+### CapFramerateToGameFps
+Set a frame rate limit of 1 render frame per game simulation frame (overrides CapFramerate/MaxFramerate).
 
-**Default Value:** True
+**Default Value:** False
 
 ```miniyaml
 Graphics: 
-	DisableWindowsRenderThread: True
+	CapFramerateToGameFps: False
 ```
 ### DisableGLDebugMessageCallback
 Disable the OpenGL debug message callback feature.
@@ -290,11 +308,11 @@ Player:
 ### Name
 Sets the server name.
 
-**Default Value:** OpenRA Game
+**Default Value:** 
 
 ```miniyaml
 Server: 
-	Name: OpenRA Game
+	Name: 
 ```
 ### ListenPort
 Sets the internal port.
@@ -324,7 +342,7 @@ Server:
 	Password: 
 ```
 ### DiscoverNatDevices
-Allow users to enable NAT discovery for external IP detection and automatic port forwarding.
+Allow users to search UPnP/NAT-PMP enabled devices for automatic port forwarding.
 
 **Default Value:** False
 
@@ -332,14 +350,14 @@ Allow users to enable NAT discovery for external IP detection and automatic port
 Server: 
 	DiscoverNatDevices: False
 ```
-### NatDiscoveryTimeout
-Time in milliseconds to search for UPnP enabled NAT devices.
+### NatPortMappingLifetime
+Time in seconds for UPnP/NAT-PMP mappings to last.
 
-**Default Value:** 5000
+**Default Value:** 36000
 
 ```miniyaml
 Server: 
-	NatDiscoveryTimeout: 5000
+	NatPortMappingLifetime: 36000
 ```
 ### Map
 Starts the game with a default map. Input as hash that can be obtained by the utility.
@@ -428,5 +446,50 @@ For dedicated servers only, save replays for all games played.
 ```miniyaml
 Server: 
 	RecordReplays: False
+```
+### EnableLintChecks
+For dedicated servers only, treat maps that fail the lint checks as invalid.
+
+**Default Value:** True
+
+```miniyaml
+Server: 
+	EnableLintChecks: True
+```
+### FloodLimitJoinCooldown
+Delay in milliseconds before newly joined players can send chat messages.
+
+**Default Value:** 5000
+
+```miniyaml
+Server: 
+	FloodLimitJoinCooldown: 5000
+```
+### FloodLimitInterval
+Amount of miliseconds player chat messages are tracked for.
+
+**Default Value:** 5000
+
+```miniyaml
+Server: 
+	FloodLimitInterval: 5000
+```
+### FloodLimitMessageCount
+Amount of chat messages per FloodLimitInterval a players can send before flood is detected.
+
+**Default Value:** 5
+
+```miniyaml
+Server: 
+	FloodLimitMessageCount: 5
+```
+### FloodLimitCooldown
+Delay in milliseconds before players can send chat messages after flood was detected.
+
+**Default Value:** 15000
+
+```miniyaml
+Server: 
+	FloodLimitCooldown: 15000
 ```
 
