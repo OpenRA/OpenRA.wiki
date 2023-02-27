@@ -5,11 +5,11 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General improvements**
 
-* Fixed Aircraft with IdleBehavior: ReturnToBase hanging midair when there's no base to return to. [[#20406](https://github.com/OpenRA/OpenRA/pull/20406 "Issue20373 aicraft hangs midair")]
-* Fixed the attack move and guard cursors not being kept when queuing orders. [[#20522](https://github.com/OpenRA/OpenRA/pull/20522 "Don't cancel attack move cursor when holding shift"), [#20560](https://github.com/OpenRA/OpenRA/pull/20560 "Don't cancel guard cursor when holding shift")]
+* Added a guaranteed amount of actors on sell. [[#20491](https://github.com/OpenRA/OpenRA/pull/20491 "Add an option to guarantee actors on sell")]
+* Fixed `Aircraft` with `IdleBehavior: ReturnToBase` hanging midair when there's no base to return to. [[#20406](https://github.com/OpenRA/OpenRA/pull/20406 "Issue20373 aicraft hangs midair")]
+* Fixed the attack, move and guard cursors not being kept when queuing orders. [[#20522](https://github.com/OpenRA/OpenRA/pull/20522 "Don't cancel attack move cursor when holding shift"), [#20560](https://github.com/OpenRA/OpenRA/pull/20560 "Don't cancel guard cursor when holding shift")]
 * Fixed text notifications using ingame time to calculate their display duration. [[#20502](https://github.com/OpenRA/OpenRA/pull/20502 "Define and measure duration for text notifications in milliseconds")]
 * Fixed `CycleBasesHotkeyLogic` not prioritising primary buildings. [[#20561](https://github.com/OpenRA/OpenRA/pull/20561 "Prioritise primary buildings in CycleBasesHotkeyLogic.")]
-* Added a guaranteed amount of actors on sell. [[#20491](https://github.com/OpenRA/OpenRA/pull/20491 "Add an option to guarantee actors on sell")]
 
 **Red Alert**
 
@@ -17,36 +17,41 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Dune 2000**
 
-* Let bot-owned Deviators auto target vehicles with priority. [[#20345](https://github.com/OpenRA/OpenRA/pull/20345 "Fixed Deviator auto targetting not prioritizing vehicles")]
+* Added Carryalls to spectator Economy statistics. [[#20566](https://github.com/OpenRA/OpenRA/pull/20566)]
+* Changed bot-owned Deviators to prioritise auto targeting vehicles. [[#20345](https://github.com/OpenRA/OpenRA/pull/20345 "Fixed Deviator auto targetting not prioritizing vehicles")]
 
 **Engine and Modding**
 
-* Fixed attack move lines not showing up for units using `GrantConditionOnDeploy`. [[#20523](https://github.com/OpenRA/OpenRA/pull/20523 "Fix attack move lines not showing up for undeploy on force move units")]
-* Fixed exceptions about invalid cursors not mentioning the cursor name [[#20537](https://github.com/OpenRA/OpenRA/pull/20537 "Fixed exception about invalid cursors not mentioning the cursor name")]
-* Fixed utility touching maps when there are no changes in content. [[#20630](https://github.com/OpenRA/OpenRA/pull/20630 "Only update changed files when saving maps.")]
-* Added `AbortOnResupply` to `AttackFollow` (was `AttackAircraft`) [[#20135](https://github.com/OpenRA/OpenRA/pull/20135 "Move AbortOnResupply from AttackAircraft to AttackFollow")]
 * Added a new modular installer that can be extended in mod code. [[#20440](https://github.com/OpenRA/OpenRA/pull/20440 "Modular installer part1"), [#20445](https://github.com/OpenRA/OpenRA/pull/20445 "Modular installer part2"), [#20439](https://github.com/OpenRA/OpenRA/pull/20439 "Modular installer part3"), [#20602](https://github.com/OpenRA/OpenRA/pull/20602 "Implemented WestwoodCompression for AUD files."), [#20629](https://github.com/OpenRA/OpenRA/pull/20629 "Add support for Flatpak Steam installs.")]
 * Added support for assets installation from GoG and Steam. [[#20439](https://github.com/OpenRA/OpenRA/pull/20439 "Modular installer part3"), [#20602](https://github.com/OpenRA/OpenRA/pull/20602 "Implemented WestwoodCompression for AUD files."), [#20629](https://github.com/OpenRA/OpenRA/pull/20629 "Add support for Flatpak Steam installs.")]
 * Added API to stop looping sounds. [[#20611](https://github.com/OpenRA/OpenRA/pull/20611 "Looped sounds can now be unlooped to avoid cut-offs."), [#20674](https://github.com/OpenRA/OpenRA/pull/20674)]
 * Added quick save keyboard shortcut to map editor. [[#20204](https://github.com/OpenRA/OpenRA/pull/20204 "Added a quick save button to the map editor")]
-* Fluent based translation system. (WIP) [[#20265](https://github.com/OpenRA/OpenRA/pull/20265 "Extracted the Tiberian Dawn mission objective strings"), [#20400](https://github.com/OpenRA/OpenRA/pull/20400 "Exposed lobby options to localisation"), [#20207](https://github.com/OpenRA/OpenRA/pull/20207 "Reorganize translation references names"), [#20387](https://github.com/OpenRA/OpenRA/pull/20387 "Extracted the Red Alert mission strings"), [#20390](https://github.com/OpenRA/OpenRA/pull/20390 "Extracted the Dune 2000 mission strings")]
+* Added a Fluent-based translation system (Part 2). [[#20265](https://github.com/OpenRA/OpenRA/pull/20265 "Extracted the Tiberian Dawn mission objective strings"), [#20400](https://github.com/OpenRA/OpenRA/pull/20400 "Exposed lobby options to localisation"), [#20207](https://github.com/OpenRA/OpenRA/pull/20207 "Reorganize translation references names"), [#20387](https://github.com/OpenRA/OpenRA/pull/20387 "Extracted the Red Alert mission strings"), [#20390](https://github.com/OpenRA/OpenRA/pull/20390 "Extracted the Dune 2000 mission strings")]
 * Added an option for units to target themselves. [[#20369](https://github.com/OpenRA/OpenRA/pull/20369)]
 * Added additional information to sync reports. [[#20474](https://github.com/OpenRA/OpenRA/pull/20474 "Syncreport outputs some more infomation")]
 * Added a `WorldViewportSizes: DefaultScale` setting to mod.yaml. [[#20573](https://github.com/OpenRA/OpenRA/pull/20573 "Allow mods to customise the default rendering scale.")]
-* Added proper generic docking support. [[#20171](https://github.com/OpenRA/OpenRA/pull/20171 "Unify docking interfaces"), [#20172](https://github.com/OpenRA/OpenRA/pull/20172 "Move RearmTick to Rearmable"), [#20174](https://github.com/OpenRA/OpenRA/pull/20174 "Clean up DockSequence"), [#20627](https://github.com/OpenRA/OpenRA/pull/20627 "Fix not all ammo pools getting rearmed during RearmTick")]
+* Added a proper generic actor docking system. [[#20171](https://github.com/OpenRA/OpenRA/pull/20171 "Unify docking interfaces"), [#20172](https://github.com/OpenRA/OpenRA/pull/20172 "Move RearmTick to Rearmable"), [#20174](https://github.com/OpenRA/OpenRA/pull/20174 "Clean up DockSequence"), [#20627](https://github.com/OpenRA/OpenRA/pull/20627 "Fix not all ammo pools getting rearmed during RearmTick")]
 * Added additional logging for issues with downloaded asset installation. [[#20652](https://github.com/OpenRA/OpenRA/pull/20652 "Improve logging in DownloadPackageLogic")]
 * Added more code style rules. [[#20680](https://github.com/OpenRA/OpenRA/pull/20680 "Turn some code style rule severity from suggestion to warning"), [#20697](https://github.com/OpenRA/OpenRA/pull/20697 "Enforce code rule IDE0039")]
-* Enabled HPF overlay controls for observers. [[#20436](https://github.com/OpenRA/OpenRA/pull/20436 "Add HPF overlay controls to observer chrome")]
-* Fixed desyncing causing crashes in replays [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
-* Fixed `ProductionTabsWidget` scroll decorations being uncustomizeable [[#20635](https://github.com/OpenRA/OpenRA/pull/20635 "ProductionTabsWidget: customize scroll decorations")]
-* Added `RequiresCondition` support to `RenderJammerCircle` and `RenderShroudCircle` [[#20497](https://github.com/OpenRA/OpenRA/pull/20497 "Added conditional support to RenderShroud/JammerCircle")]
-* Renamed `EngineerRepair(able)` to `InstantlyRepair(able)`. [[#20202](https://github.com/OpenRA/OpenRA/pull/20202 "Rename EngineerRepair(able) to InstantlyRepair(able) and fix Dune 2000 engineers")]
+* Added disposing of `DependencyContextJsonReader` after using. [[#20423](https://github.com/OpenRA/OpenRA/pull/20423 "Dispose DependencyContextJsonReader after using")]
+* Added HPF overlay controls for observers. [[#20436](https://github.com/OpenRA/OpenRA/pull/20436 "Add HPF overlay controls to observer chrome")]
+* Fixed attack move lines not showing up for units using `GrantConditionOnDeploy`. [[#20523](https://github.com/OpenRA/OpenRA/pull/20523 "Fix attack move lines not showing up for undeploy on force move units")]
+* Fixed exceptions about invalid cursors not mentioning the cursor name. [[#20537](https://github.com/OpenRA/OpenRA/pull/20537 "Fixed exception about invalid cursors not mentioning the cursor name")]
+* Fixed desyncing causing crashes in replays. [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
+* Fixed `ProductionTabsWidget` scroll decorations being uncustomizeable. [[#20635](https://github.com/OpenRA/OpenRA/pull/20635 "ProductionTabsWidget: customize scroll decorations")]
 * Removed hardcoded Aircraft-ignoring in the AI squad manager. [[#20575](https://github.com/OpenRA/OpenRA/pull/20575 "Removed hardcoded Aircraft ignoring in AI squad manager")]
-* Removed `TiberianSunRefinery`. [[#20628](https://github.com/OpenRA/OpenRA/pull/20628 "Remove TiberianSunRefinery")]
 * Reworked sprite sequence definitions and handling (as part of the C&C: Remastered effort). [[#20580](https://github.com/OpenRA/OpenRA/pull/20580 "Overhaul sequence filename definitions")]
+* Trait changes:
+   * Added `AbortOnResupply` to `AttackFollow` (was on `AttackAircraft`). [[#20135](https://github.com/OpenRA/OpenRA/pull/20135 "Move AbortOnResupply from AttackAircraft to AttackFollow")]
+   * Added `RequiresCondition` support to `RenderJammerCircle` and `RenderShroudCircle` [[#20497](https://github.com/OpenRA/OpenRA/pull/20497 "Added conditional support to RenderShroud/JammerCircle")]
+   * Renamed `EngineerRepair(able)` to `InstantlyRepair(able)`. [[#20202](https://github.com/OpenRA/OpenRA/pull/20202 "Rename EngineerRepair(able) to InstantlyRepair(able) and fix Dune 2000 engineers")]
+   * Removed `TiberianSunRefinery`. [[#20628](https://github.com/OpenRA/OpenRA/pull/20628 "Remove TiberianSunRefinery")]
+
+**Utility**
+
+* Fixed utility touching maps when there are no changes in content. [[#20630](https://github.com/OpenRA/OpenRA/pull/20630 "Only update changed files when saving maps.")]
 
 **Packaging**
 
-* Dispose DependencyContextJsonReader after using. [[#20423](https://github.com/OpenRA/OpenRA/pull/20423 "Dispose DependencyContextJsonReader after using")]
+* Added an option to prefer the dedicated GPUs on Linux laptops when starting via the `.desktop` menu entry. [[#20706](https://github.com/OpenRA/OpenRA/pull/20706 "Add PrefersNonDefaultGPU flag to Desktop Entry")]
 * Fixed `bash package-all.sh` failing when submitting the script via parameter. [[#20385](https://github.com/OpenRA/OpenRA/pull/20385 "package-all.sh: Don't use parameter expansion for paths")]
-* Added an option to prefer the dedicated GPU on Linux laptops when starting via the `.desktop` menu entry. [[#20706](https://github.com/OpenRA/OpenRA/pull/20706 "Add PrefersNonDefaultGPU flag to Desktop Entry")]
