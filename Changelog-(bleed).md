@@ -17,7 +17,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Dune 2000**
 
-* Added Carryalls to spectator Economy statistics. [[#20566](https://github.com/OpenRA/OpenRA/pull/20566)]
 * Changed bot-owned Deviators to prioritise auto targeting vehicles. [[#20345](https://github.com/OpenRA/OpenRA/pull/20345 "Fixed Deviator auto targetting not prioritizing vehicles")]
 
 **Engine and Modding**
