@@ -36,7 +36,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a `WorldViewportSizes: DefaultScale` setting to mod.yaml [[#20573](https://github.com/OpenRA/OpenRA/pull/20573 "Allow mods to customise the default rendering scale.")]
 * Added proper generic docking support. [[#20171](https://github.com/OpenRA/OpenRA/pull/20171 "Unify docking interfaces"), [#20172](https://github.com/OpenRA/OpenRA/pull/20172 "Move RearmTick to Rearmable"), [#20174](https://github.com/OpenRA/OpenRA/pull/20174 "Clean up DockSequence"), [#20627](https://github.com/OpenRA/OpenRA/pull/20627 "Fix not all ammo pools getting rearmed during RearmTick")]
 * Added additional logging for issues with downloaded asset installation. [[#20652](https://github.com/OpenRA/OpenRA/pull/20652 "Improve logging in DownloadPackageLogic")]
-* Added more code style rules. [[#20680](https://github.com/OpenRA/OpenRA/pull/20680 "Turn some code style rule severity from suggestion to warning")]
+* Added more code style rules. [[#20680](https://github.com/OpenRA/OpenRA/pull/20680 "Turn some code style rule severity from suggestion to warning"), [#20697](https://github.com/OpenRA/OpenRA/pull/20697 "Enforce code rule IDE0039")]
 * Enabled HPF overlay controls for observers. [[#20436](https://github.com/OpenRA/OpenRA/pull/20436 "Add HPF overlay controls to observer chrome")]
 * Fixed desyncing causing crashes in replays [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
 * Fixed `ProductionTabsWidget` scroll decorations being uncustomizeable [[#20635](https://github.com/OpenRA/OpenRA/pull/20635 "ProductionTabsWidget: customize scroll decorations")]
