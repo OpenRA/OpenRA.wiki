@@ -48,4 +48,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Packaging**
 
 * Dispose DependencyContextJsonReader after using [[#20423](https://github.com/OpenRA/OpenRA/pull/20423 "Dispose DependencyContextJsonReader after using")]
-* Fixed `bash package-all.sh` failing when submitting the script via parameter. [#20385](https://github.com/OpenRA/OpenRA/pull/20385 "package-all.sh: Don't use parameter expansion for paths")
+* Fixed `bash package-all.sh` failing when submitting the script via parameter. [[#20385](https://github.com/OpenRA/OpenRA/pull/20385 "package-all.sh: Don't use parameter expansion for paths")]
+* Added an option to prefer the dedicated GPU on Linux laptops when starting via the `.desktop` menu entry. [[#20706](https://github.com/OpenRA/OpenRA/pull/20706 "Add PrefersNonDefaultGPU flag to Desktop Entry")]
