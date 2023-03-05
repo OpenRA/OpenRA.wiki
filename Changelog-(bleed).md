@@ -50,6 +50,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Utility**
 
+* Added Launch parameters to settings documentation [[#19985](https://github.com/OpenRA/OpenRA/pull/19985 "Added Launch parameters to Settings documentation")]
 * Fixed utility touching maps when there are no changes in content. [[#20630](https://github.com/OpenRA/OpenRA/pull/20630 "Only update changed files when saving maps.")]
 
 **Packaging**
