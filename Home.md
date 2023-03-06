@@ -30,10 +30,6 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [OpenRA Editing Forums](https://ppmforums.com/index.php?f=929) at Project Perfect Mod
 * [OpenRA 1v1 Ladder](http://oraladder.net/)
 
-### Status
-* [OpenHub Code Metrics](https://www.openhub.net/p/openra)
-* [GitHub Actions](https://github.com/OpenRA/OpenRA/actions) ![Continuous Integration](https://img.shields.io/github/workflow/status/OpenRA/OpenRA/Continuous%20Integration)
-
 ## Guides
 * [[Playing the game]] - Learn the basics of gameplay
 * [[Making maps guide|Mapping]]  - Learn how to make maps with easy and advanced settings
@@ -44,18 +40,19 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 
 ## Development Topics
 
-* **[[Development Goals]]** - A description of our philosophy and long term goals
-* **[[Contributing]]** - Detailed guide on how to contribute to the project
+* **[[Development Goals]]** - A description of our philosophy and long-term goals
+* **[[Contributing]]** - Detailed guide on how to contribute to the project ![Contributors](https://img.shields.io/github/contributors/OpenRA/OpenRA)
   * [[Reviewing]]
-* **[[Compiling]]** - How to setup your development environment
-* [[Branches and Releases]] - Source code organisation and schedules
-* [License](https://github.com/OpenRA/OpenRA/blob/bleed/COPYING) - Legal blurb about Free/Libre Open Source Software ![GPL](https://img.shields.io/github/license/OpenRA/OpenRA)
+* **[[Compiling]]** - How to set up your development environment [![Continuous Integration](https://img.shields.io/github/actions/workflow/status/OpenRA/OpenRA/ci.yml)](https://github.com/OpenRA/OpenRA/actions/workflows/ci.yml) 
+* [[Branches and Releases]] - Source code organization and schedules ![commits since release](https://img.shields.io/github/commits-since/OpenRA/OpenRA/latest/bleed)
+* [License](https://github.com/OpenRA/OpenRA/blob/bleed/COPYING) - Legal blurb about Free/Libre Open-Source Software ![GPL](https://img.shields.io/github/license/OpenRA/OpenRA)
 * [[Coding Standard]] - please follow those when contributing patches
 * [[Playtest or Release Checklist]] - how to fire up the build server and quality assurance
+* [OpenHub Code Metrics](https://www.openhub.net/p/openra) ![Badge](https://www.openhub.net/p/openra/widgets/project_thin_badge.gif)
 
 ### Architecture and Notes
 
-* [[Hacking]] - Understand the organisation of the source code and some architecture notes
+* [[Hacking]] - Understand the organization of the source code and some architecture notes
 * [[Mod manifest]] - Structure and meaning of `mod.yaml` entries
 * [[Sequences]] Introduction and Initialization - How to define sprite animation sequences
 * [[Palettes and Remaps]] - How player colors are applied to sprites
@@ -69,5 +66,5 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 ### Other Topics
 
 * [[Reverse Engineering]] - Documentation on Westwood game files
-* [[Translation]] - Localisation
+* [[Translation]] - Localization
 * [[Glossary]] - Abbreviations and developer slang explained
