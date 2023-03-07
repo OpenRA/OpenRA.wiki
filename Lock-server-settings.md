@@ -41,4 +41,4 @@ World:
 		TimeLimitLocked: true
 ```
 
-You can view more details on the traits and values at: https://docs.openra.net/en/latest/release/traits/
+You can view more details on the traits and values at: https://docs.openra.net/en/release/traits/
