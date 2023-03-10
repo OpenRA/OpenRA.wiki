@@ -42,6 +42,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Changed dedicated servers to not load map preview images, reducing memory usage. [[#20704](https://github.com/OpenRA/OpenRA/pull/20704 "When running a server, don't load minimap previews into memory.")]
 * Removed hardcoded Aircraft-ignoring in the AI squad manager. [[#20575](https://github.com/OpenRA/OpenRA/pull/20575 "Removed hardcoded Aircraft ignoring in AI squad manager")]
 * Reworked sprite sequence definitions and handling (as part of the C&C: Remastered effort). [[#20580](https://github.com/OpenRA/OpenRA/pull/20580 "Overhaul sequence filename definitions")]
+* Overhaul sequence parsing and sprite loading [[#20597](https://github.com/OpenRA/OpenRA/pull/20597 "Overhaul sequence parsing and sprite loading")]
 * Trait changes:
    * Added `AbortOnResupply` to `AttackFollow` (was on `AttackAircraft`). [[#20135](https://github.com/OpenRA/OpenRA/pull/20135 "Move AbortOnResupply from AttackAircraft to AttackFollow")]
    * Added `RequiresCondition` support to `RenderJammerCircle` and `RenderShroudCircle` [[#20497](https://github.com/OpenRA/OpenRA/pull/20497 "Added conditional support to RenderShroud/JammerCircle")]
