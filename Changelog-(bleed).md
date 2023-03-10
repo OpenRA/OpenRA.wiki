@@ -38,6 +38,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed exceptions about invalid cursors not mentioning the cursor name. [[#20537](https://github.com/OpenRA/OpenRA/pull/20537 "Fixed exception about invalid cursors not mentioning the cursor name")]
 * Fixed desyncing causing crashes in replays. [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
 * Fixed `ProductionTabsWidget` scroll decorations being uncustomizeable. [[#20635](https://github.com/OpenRA/OpenRA/pull/20635 "ProductionTabsWidget: customize scroll decorations")]
+* Fix return fire logic ignoring AutoAttack priotities. [[#20736](https://github.com/OpenRA/OpenRA/pull/20736 "Fix return fire logic ignoring AutoAttack priotities")]
 * Changed how player color remapping works. [[#20708](https://github.com/OpenRA/OpenRA/pull/20708 "Fix colors in gamma space being treated as if they were in linear space"), [#20721](https://github.com/OpenRA/OpenRA/pull/20721 "Add support for dark player colors")]
 * Changed dedicated servers to not load map preview images, reducing memory usage. [[#20704](https://github.com/OpenRA/OpenRA/pull/20704 "When running a server, don't load minimap previews into memory.")]
 * Removed hardcoded Aircraft-ignoring in the AI squad manager. [[#20575](https://github.com/OpenRA/OpenRA/pull/20575 "Removed hardcoded Aircraft ignoring in AI squad manager")]
