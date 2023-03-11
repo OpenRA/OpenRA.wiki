@@ -35,12 +35,11 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added disposing of `DependencyContextJsonReader` after using. [[#20423](https://github.com/OpenRA/OpenRA/pull/20423 "Dispose DependencyContextJsonReader after using")]
 * Added HPF overlay controls for observers. [[#20436](https://github.com/OpenRA/OpenRA/pull/20436 "Add HPF overlay controls to observer chrome")]
 * Added configurable `TextColor` to `ProductionPaletteWidget` and `TabColor` `TabColorDone` to `ProductionTabsWidget`. [[#20735](https://github.com/OpenRA/OpenRA/pull/20735 "Allow mods to override production widgets text colors.")]
-
 * Fixed attack move lines not showing up for units using `GrantConditionOnDeploy`. [[#20523](https://github.com/OpenRA/OpenRA/pull/20523 "Fix attack move lines not showing up for undeploy on force move units")]
 * Fixed exceptions about invalid cursors not mentioning the cursor name. [[#20537](https://github.com/OpenRA/OpenRA/pull/20537 "Fixed exception about invalid cursors not mentioning the cursor name")]
 * Fixed desyncing causing crashes in replays. [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
 * Fixed `ProductionTabsWidget` scroll decorations being uncustomizeable. [[#20635](https://github.com/OpenRA/OpenRA/pull/20635 "ProductionTabsWidget: customize scroll decorations")]
-* Fix return fire logic ignoring AutoAttack priotities. [[#20736](https://github.com/OpenRA/OpenRA/pull/20736 "Fix return fire logic ignoring AutoAttack priotities")]
+* Fixed return fire logic ignoring `AutoAttack` priotities. [[#20736](https://github.com/OpenRA/OpenRA/pull/20736 "Fix return fire logic ignoring AutoAttack priotities")]
 * Changed how player color remapping works. [[#20708](https://github.com/OpenRA/OpenRA/pull/20708 "Fix colors in gamma space being treated as if they were in linear space"), [#20721](https://github.com/OpenRA/OpenRA/pull/20721 "Add support for dark player colors")]
 * Changed dedicated servers to not load map preview images, reducing memory usage. [[#20704](https://github.com/OpenRA/OpenRA/pull/20704 "When running a server, don't load minimap previews into memory.")]
 * Removed hardcoded Aircraft-ignoring in the AI squad manager. [[#20575](https://github.com/OpenRA/OpenRA/pull/20575 "Removed hardcoded Aircraft ignoring in AI squad manager")]
@@ -55,7 +54,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Utility**
 
-* Added Launch parameters to settings documentation [[#19985](https://github.com/OpenRA/OpenRA/pull/19985 "Added Launch parameters to Settings documentation")]
+* Added Launch parameters to settings documentation export. [[#19985](https://github.com/OpenRA/OpenRA/pull/19985 "Added Launch parameters to Settings documentation")]
 * Fixed utility touching maps when there are no changes in content. [[#20630](https://github.com/OpenRA/OpenRA/pull/20630 "Only update changed files when saving maps.")]
 
 **Packaging**
