@@ -44,6 +44,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed return fire logic ignoring `AutoAttack` priotities. [[#20736](https://github.com/OpenRA/OpenRA/pull/20736 "Fix return fire logic ignoring AutoAttack priotities")]
 * Changed how player color remapping works. [[#20708](https://github.com/OpenRA/OpenRA/pull/20708 "Fix colors in gamma space being treated as if they were in linear space"), [#20721](https://github.com/OpenRA/OpenRA/pull/20721 "Add support for dark player colors")]
 * Changed dedicated servers to not load map preview images, reducing memory usage. [[#20704](https://github.com/OpenRA/OpenRA/pull/20704 "When running a server, don't load minimap previews into memory.")]
+* Performance improvements. [[#20655](https://github.com/OpenRA/OpenRA/pull/20655 "Make Wanders and AttackWander queue activities instead of resolving orders")]
 * Removed hardcoded Aircraft-ignoring in the AI squad manager. [[#20575](https://github.com/OpenRA/OpenRA/pull/20575 "Removed hardcoded Aircraft ignoring in AI squad manager")]
 * Reworked sprite sequences as part of the `C&C: Remastered` effort. [[#20580](https://github.com/OpenRA/OpenRA/pull/20580 "Overhaul sequence filename definitions"), [#20597](https://github.com/OpenRA/OpenRA/pull/20597 "Overhaul sequence parsing and sprite loading"), [#20668](https://github.com/OpenRA/OpenRA/pull/20668 "Fix sequence inheritance defined in yaml")]
 * Trait changes:
