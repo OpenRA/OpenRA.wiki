@@ -22,6 +22,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Dune 2000**
 
 * Changed bot-owned Deviators to prioritise auto targeting vehicles. [[#20345](https://github.com/OpenRA/OpenRA/pull/20345 "Fixed Deviator auto targetting not prioritizing vehicles")]
+* Add smoke effects to damaged vehicles. [[19491](https://github.com/OpenRA/OpenRA/pull/19491 "Added particle smoke effects")]
 
 **Engine and Modding**
 
@@ -54,6 +55,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Trait changes:
    * Added `AbortOnResupply` to `AttackFollow` (was on `AttackAircraft`). [[#20135](https://github.com/OpenRA/OpenRA/pull/20135 "Move AbortOnResupply from AttackAircraft to AttackFollow")]
    * Added `RequiresCondition` support to `RenderJammerCircle` and `RenderShroudCircle` [[#20497](https://github.com/OpenRA/OpenRA/pull/20497 "Added conditional support to RenderShroud/JammerCircle")]
+   * Added `FloatingSpriteEmitter`. [[19491](https://github.com/OpenRA/OpenRA/pull/19491 "Added particle smoke effects")]
    * Moved `JumpjetLocomotor`, `JumpjetActorLayer` and `GrantConditionOnJumpjetLayer` to the `OpenRA.Mods.Cnc` project/binary. [[#20729](https://github.com/OpenRA/OpenRA/pull/20729 "Moved JumpJet traits to the C&C library")]
    * Renamed `EngineerRepair(able)` to `InstantlyRepair(able)`. [[#20202](https://github.com/OpenRA/OpenRA/pull/20202 "Rename EngineerRepair(able) to InstantlyRepair(able) and fix Dune 2000 engineers")]
    * Renamed `GiveMcvCrateAction` to `GiveBaseBuilderCrateAction`. [[#20728](https://github.com/OpenRA/OpenRA/pull/20728 "Renamed GiveMcvCrateAction to GiveBaseBuilderCrateAction")]
