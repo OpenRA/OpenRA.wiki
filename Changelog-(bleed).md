@@ -7,11 +7,13 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added a guaranteed amount of actors on sell. [[#20491](https://github.com/OpenRA/OpenRA/pull/20491 "Add an option to guarantee actors on sell")]
 * Added support for optional asset installation. [[#20688](https://github.com/OpenRA/OpenRA/pull/20688 "Optional install packages"), [#20740](https://github.com/OpenRA/OpenRA/pull/20740 "Fix modcontent's chrome-3x.png")]
+* Added quick save keyboard shortcut to map editor. [[#20204](https://github.com/OpenRA/OpenRA/pull/20204 "Added a quick save button to the map editor")]
 * Fixed `Aircraft` with `IdleBehavior: ReturnToBase` hanging midair when there's no base to return to. [[#20406](https://github.com/OpenRA/OpenRA/pull/20406 "Issue20373 aicraft hangs midair")]
-* Fixed the attack, move and guard cursors not being kept when queuing orders. [[#20522](https://github.com/OpenRA/OpenRA/pull/20522 "Don't cancel attack move cursor when holding shift"), [#20560](https://github.com/OpenRA/OpenRA/pull/20560 "Don't cancel guard cursor when holding shift")]
+* Fixed the attack move and guard cursors not being kept when queuing orders. [[#20522](https://github.com/OpenRA/OpenRA/pull/20522 "Don't cancel attack move cursor when holding shift"), [#20560](https://github.com/OpenRA/OpenRA/pull/20560 "Don't cancel guard cursor when holding shift")]
 * Fixed text notifications using ingame time to calculate their display duration. [[#20502](https://github.com/OpenRA/OpenRA/pull/20502 "Define and measure duration for text notifications in milliseconds")]
 * Fixed `CycleBasesHotkeyLogic` not prioritising primary buildings. [[#20561](https://github.com/OpenRA/OpenRA/pull/20561 "Prioritise primary buildings in CycleBasesHotkeyLogic.")]
 * Fixed MCV deployment overlapping with adjacent MCVs. [[#20527](https://github.com/OpenRA/OpenRA/pull/20527 "Add a CanDeploy check to Transform at FrameEndTask")]
+* Fixed return fire logic ignoring `AutoAttack` priotities. [[#20736](https://github.com/OpenRA/OpenRA/pull/20736 "Fix return fire logic ignoring AutoAttack priotities")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
 
 **Red Alert**
@@ -29,7 +31,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a new modular installer that can be extended in mod code. [[#20440](https://github.com/OpenRA/OpenRA/pull/20440 "Modular installer part1"), [#20445](https://github.com/OpenRA/OpenRA/pull/20445 "Modular installer part2"), [#20439](https://github.com/OpenRA/OpenRA/pull/20439 "Modular installer part3"), [#20602](https://github.com/OpenRA/OpenRA/pull/20602 "Implemented WestwoodCompression for AUD files."), [#20629](https://github.com/OpenRA/OpenRA/pull/20629 "Add support for Flatpak Steam installs.")]
 * Added support for assets installation from GoG and Steam. [[#20439](https://github.com/OpenRA/OpenRA/pull/20439 "Modular installer part3"), [#20602](https://github.com/OpenRA/OpenRA/pull/20602 "Implemented WestwoodCompression for AUD files."), [#20629](https://github.com/OpenRA/OpenRA/pull/20629 "Add support for Flatpak Steam installs.")]
 * Added API to stop looping sounds. [[#20611](https://github.com/OpenRA/OpenRA/pull/20611 "Looped sounds can now be unlooped to avoid cut-offs."), [#20674](https://github.com/OpenRA/OpenRA/pull/20674)]
-* Added quick save keyboard shortcut to map editor. [[#20204](https://github.com/OpenRA/OpenRA/pull/20204 "Added a quick save button to the map editor")]
 * Added a Fluent-based translation system (Part 2). [[#20265](https://github.com/OpenRA/OpenRA/pull/20265 "Extracted the Tiberian Dawn mission objective strings"), [#20400](https://github.com/OpenRA/OpenRA/pull/20400 "Exposed lobby options to localisation"), [#20207](https://github.com/OpenRA/OpenRA/pull/20207 "Reorganize translation references names"), [#20387](https://github.com/OpenRA/OpenRA/pull/20387 "Extracted the Red Alert mission strings"), [#20390](https://github.com/OpenRA/OpenRA/pull/20390 "Extracted the Dune 2000 mission strings"), [#20677](https://github.com/OpenRA/OpenRA/pull/20677 "Fix empty mission objectives getting translated")]
 * Added an option for units to target themselves. [[#20369](https://github.com/OpenRA/OpenRA/pull/20369)]
 * Added additional information to sync reports. [[#20474](https://github.com/OpenRA/OpenRA/pull/20474 "Syncreport outputs some more infomation")]
@@ -46,7 +47,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed exceptions about invalid cursors not mentioning the cursor name. [[#20537](https://github.com/OpenRA/OpenRA/pull/20537 "Fixed exception about invalid cursors not mentioning the cursor name")]
 * Fixed desyncing causing crashes in replays. [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
 * Fixed `ProductionTabsWidget` scroll decorations being uncustomizeable. [[#20635](https://github.com/OpenRA/OpenRA/pull/20635 "ProductionTabsWidget: customize scroll decorations")]
-* Fixed return fire logic ignoring `AutoAttack` priotities. [[#20736](https://github.com/OpenRA/OpenRA/pull/20736 "Fix return fire logic ignoring AutoAttack priotities")]
 * Changed how player color remapping works. [[#20708](https://github.com/OpenRA/OpenRA/pull/20708 "Fix colors in gamma space being treated as if they were in linear space"), [#20721](https://github.com/OpenRA/OpenRA/pull/20721 "Add support for dark player colors")]
 * Changed dedicated servers to not load map preview images, reducing memory usage. [[#20704](https://github.com/OpenRA/OpenRA/pull/20704 "When running a server, don't load minimap previews into memory.")]
 * Performance improvements. [[#20655](https://github.com/OpenRA/OpenRA/pull/20655 "Make Wanders and AttackWander queue activities instead of resolving orders")]
