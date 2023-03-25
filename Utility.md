@@ -1,7 +1,7 @@
 # How to use OpenRA Utility
 
 ### Windows
-Windows users should run **cmd.exe**. Simply double-clicking OpenRA.Utility.exe **will not work** as it is not a GUI-capable application. Navigate to your OpenRA directory with e. g. `cd "Program Files"` and `cd OpenRA` and then execute `OpenRA.Utility.exe ra` to see the help output showing all available arguments.
+Navigate to your OpenRA directory, press <kbd>⇧</kbd> and right-click: choose _Open PowerShell window_ here. Type in `.\OpenRA.Utility.exe` to see a help screen.
 
 ### MacOS
 The `Utility` launcher is located in `/Applications/[MOD].app/Contents/MacOS/Utility`. To launch it you will need to use the `Terminal` command line application. Once open, you will need to set the working directory to the Utility's location. It is achieved via the `cd [FOLDER]` command. To avoid manually writing the folder path, in `Terminal` type `cd `, in `Finder` navigate to in-game files and drag and drop the folder named `MacOS` onto the `Terminal` window. Then to launch the `Utility` just type `./Utility`, you'll see the help output showing all available arguments.
