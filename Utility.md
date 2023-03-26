@@ -9,7 +9,7 @@ The `Utility` launcher is located in `/Applications/[MOD].app/Contents/MacOS/Uti
 ## Linux
 On a distribution installation, navigate to `/usr/lib/openra` and run `./OpenRA.Utility` in a terminal window to see a set of instructions.
 
-When downloading an AppImage use `./OpenRA-Red-Alert-x86_64.AppImage --utility` but note that you don't have to specify the mod as a first parameter then.
+When downloading an AppImage run `./OpenRA-Red-Alert-x86_64.AppImage --utility` in a terminal, but note that you don't have to specify the mod as a first parameter then.
 
 # List of commands
 
