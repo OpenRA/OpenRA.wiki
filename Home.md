@@ -34,7 +34,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [[Playing the game]] - Learn the basics of gameplay
 * [[Making maps guide|Mapping]]  - Learn how to make maps with easy and advanced settings
 * [[Modding Guide]] - Learn how to make additional mods for the game, beyond RA and C&C
-* [[Dedicated]] - Instructions on how to run a Dedicated OpenRA server
+* [[Dedicated Server]] - Instructions on how to run an OpenRA game server
 * [[Audio guide]] - How to edit, convert to aud and implement it on maps, units, and mods
 * [[Pixelart]] - 3D models to sprite tutorials and other fileformat conversions
 
