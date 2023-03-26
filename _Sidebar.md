@@ -7,7 +7,7 @@
  - [[Global Competition]] :trophy:
  - [[Local Competition]]
 * [[Settings]] :wrench: 
-* [[Dedicated]] :black_medium_small_square: 
+* [[Dedicated Server]] :black_medium_small_square: 
  - [RaspberryPi](https://github.com/OpenRA/OpenRA/wiki/OpenRA-on-RaspberryPi) :strawberry:
 * [Badges & Icons](https://github.com/OpenRA/OpenRA/wiki/Badges-&-Icons) :1st_place_medal:  
 * [[Changelog]] :notebook:
