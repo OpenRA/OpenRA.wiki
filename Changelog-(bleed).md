@@ -21,6 +21,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed sniper. Files and definitions moved to Fort Lonestar minigame. [[#20509](https://github.com/OpenRA/OpenRA/pull/20509 "Remove sniper")]
 * Added player names next to the super weapon timers. [[#20722](https://github.com/OpenRA/OpenRA/pull/20722 "Add player names to support weapon timers")]
 * Fixed paratrooper colors in campaign missions. [[#20732](https://github.com/OpenRA/OpenRA/pull/20732)]
+* Polished submarine facings. [[#20762](https://github.com/OpenRA/OpenRA/pull/20762)]
 
 **Dune 2000**
 
