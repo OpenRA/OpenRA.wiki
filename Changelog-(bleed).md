@@ -16,6 +16,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `CycleBasesHotkeyLogic` not prioritising primary buildings. [[#20561](https://github.com/OpenRA/OpenRA/pull/20561 "Prioritise primary buildings in CycleBasesHotkeyLogic.")]
 * Fixed MCV deployment overlapping with adjacent MCVs. [[#20527](https://github.com/OpenRA/OpenRA/pull/20527 "Add a CanDeploy check to Transform at FrameEndTask")]
 * Fixed return fire logic ignoring `AutoAttack` priorities. [[#20736](https://github.com/OpenRA/OpenRA/pull/20736 "Fix return fire logic ignoring AutoAttack priorities")]
+* Fix stance icon not updating after loading a save [[#20759](https://github.com/OpenRA/OpenRA/pull/20759 "fix stance icon not updating when selecting units")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
 
 **Red Alert**
