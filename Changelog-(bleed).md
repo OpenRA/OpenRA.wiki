@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed MCV deployment overlapping with adjacent MCVs. [[#20527](https://github.com/OpenRA/OpenRA/pull/20527 "Add a CanDeploy check to Transform at FrameEndTask")]
 * Fixed return fire logic ignoring `AutoAttack` priorities. [[#20736](https://github.com/OpenRA/OpenRA/pull/20736 "Fix return fire logic ignoring AutoAttack priorities")]
 * Fix stance icon not updating after loading a save [[#20759](https://github.com/OpenRA/OpenRA/pull/20759 "fix stance icon not updating when selecting units")]
+* Fixed a few rare crashes when overriding keyboard shortcuts. [[#20775](https://github.com/OpenRA/OpenRA/pull/20775) "fix two crashes in hotkey menu, trying to select not visible widgets"]
 * Polished the game save dialogue. [[#20664](https://github.com/OpenRA/OpenRA/pull/20664 "Polish the save dialogue")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
 
