@@ -72,6 +72,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added Launch parameters to settings documentation export. [[#19985](https://github.com/OpenRA/OpenRA/pull/19985 "Added Launch parameters to Settings documentation")]
 * Fixed utility touching maps when there are no changes in content. [[#20630](https://github.com/OpenRA/OpenRA/pull/20630 "Only update changed files when saving maps.")]
+* Fixed diagnostic errors in EmmyLua generation. [[#19763](https://github.com/OpenRA/OpenRA/pull/19763 "Updated ExtractEmmyLuaAPI command to fix issues")]
 
 **Packaging**
 
