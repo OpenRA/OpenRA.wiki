@@ -51,6 +51,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added configurable `QueuedOffset` and `QueuedTextAlign` to `ProductionPaletteWidget`. [[#20657](https://github.com/OpenRA/OpenRA/pull/20657)]
 * Added support for playing and displaying notifications when a repair process is aborted. [[#20757](https://github.com/OpenRA/OpenRA/pull/20757 "RepairableBuilding: play/display notification when repair process is aborted")]
 * Added a lint test for missing invalid `Interactable` traits. [[#20734](https://github.com/OpenRA/OpenRA/pull/20734)]
+* Added uncloaking upon using a support power [[#20786](https://github.com/OpenRA/OpenRA/pull/20786 "TS: using support power can uncloak actor")]
 * Fixed attack move lines not showing up for units using `GrantConditionOnDeploy`. [[#20523](https://github.com/OpenRA/OpenRA/pull/20523 "Fix attack move lines not showing up for undeploy on force move units")]
 * Fixed exceptions about invalid cursors not mentioning the cursor name. [[#20537](https://github.com/OpenRA/OpenRA/pull/20537 "Fixed exception about invalid cursors not mentioning the cursor name")]
 * Fixed desyncing causing crashes in replays. [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
