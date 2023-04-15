@@ -20,6 +20,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a few rare crashes when overriding keyboard shortcuts. [[#20775](https://github.com/OpenRA/OpenRA/pull/20775 "fix two crashes in hotkey menu, trying to select not visible widgets")]
 * Fixed issues with pathfinding. [[#20767](https://github.com/OpenRA/OpenRA/pull/20767 "Fix reversed path searches from inaccessible locations.")]
 * Fixed cursor changing when mousing over label widgets. [[#20801](https://github.com/OpenRA/OpenRA/pull/20801 "Don't change cursor when mousing over label widgets")]
+* Fixed input issues on macOS. [[#20798](https://github.com/OpenRA/OpenRA/pull/20798 "Downgrade SDL to 2.0.22.")]
 * Updated the server launch scripts. [[#20783](https://github.com/OpenRA/OpenRA/pull/20783 "Server launch scripts")]
 * Polished the game save dialogue. [[#20664](https://github.com/OpenRA/OpenRA/pull/20664 "Polish the save dialogue")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
