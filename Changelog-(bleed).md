@@ -33,6 +33,10 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed paratrooper colors in campaign missions. [[#20732](https://github.com/OpenRA/OpenRA/pull/20732)]
 * Polished submarine facings. [[#20762](https://github.com/OpenRA/OpenRA/pull/20762)]
 
+**Tiberian Dawn**
+
+* Added Covert Operations mission Eviction Notice. [[#20660](https://github.com/OpenRA/OpenRA/pull/20660)]
+
 **Dune 2000**
 
 * Changed bot-owned Deviators to prioritise auto targeting vehicles. [[#20345](https://github.com/OpenRA/OpenRA/pull/20345 "Fixed Deviator auto targetting not prioritizing vehicles")]
