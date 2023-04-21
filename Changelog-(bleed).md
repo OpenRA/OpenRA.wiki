@@ -36,6 +36,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Tiberian Dawn**
 
 * Added Covert Operations mission Eviction Notice. [[#20660](https://github.com/OpenRA/OpenRA/pull/20660)]
+* Fixed harvester can't be moved while waiting to deliver at the refinery. [[#19163](https://github.com/OpenRA/OpenRA/issues/19163 "Add IMove.MoveOntoTarget interface")]
 
 **Dune 2000**
 
