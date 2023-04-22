@@ -64,6 +64,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added uncloaking upon using a support power [[#20786](https://github.com/OpenRA/OpenRA/pull/20786 "TS: using support power can uncloak actor")]
 * Added map sequence checks to dedicated server linting. [[#20751](https://github.com/OpenRA/OpenRA/pull/20751 "Add sequences linting to ingame lobby")]
 * Added `EndWidth` for triangular shaped contrails. [[#20350](https://github.com/OpenRA/OpenRA/pull/20350 "Add contrail EndWidth")]
+* Documented `AppearsOnRadar`. [[#20819](https://github.com/OpenRA/OpenRA/pull/20819 "Documented AppearsOnRadar")]
 * Fixed attack move lines not showing up for units using `GrantConditionOnDeploy`. [[#20523](https://github.com/OpenRA/OpenRA/pull/20523 "Fix attack move lines not showing up for undeploy on force move units")]
 * Fixed exceptions about invalid cursors not mentioning the cursor name. [[#20537](https://github.com/OpenRA/OpenRA/pull/20537 "Fixed exception about invalid cursors not mentioning the cursor name")]
 * Fixed desyncing causing crashes in replays. [[#20532](https://github.com/OpenRA/OpenRA/pull/20532 "Fix syncreport crash caused by getting LocalClient index from ReplayConnection")]
