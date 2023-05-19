@@ -65,6 +65,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added configurable `QueuedOffset` and `QueuedTextAlign` to `ProductionPaletteWidget`. [[#20657](https://github.com/OpenRA/OpenRA/pull/20657)]
 * Added support for playing and displaying notifications when a repair process is aborted. [[#20757](https://github.com/OpenRA/OpenRA/pull/20757 "RepairableBuilding: play/display notification when repair process is aborted")]
 * Added a lint test for missing invalid `Interactable` traits. [[#20734](https://github.com/OpenRA/OpenRA/pull/20734)]
+* Added linting to map level translations. [[#20830](https://github.com/OpenRA/OpenRA/pull/20830)]
+* Added an environmental variable to treat lint warnings as errors. [[#20830](https://github.com/OpenRA/OpenRA/pull/20830)]
 * Added uncloaking upon using a support power [[#20786](https://github.com/OpenRA/OpenRA/pull/20786 "TS: using support power can uncloak actor")]
 * Added map sequence checks to dedicated server linting. [[#20751](https://github.com/OpenRA/OpenRA/pull/20751 "Add sequences linting to ingame lobby")]
 * Added `EndWidth` for triangular shaped contrails. [[#20350](https://github.com/OpenRA/OpenRA/pull/20350 "Add contrail EndWidth")]
