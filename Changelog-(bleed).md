@@ -42,6 +42,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Removed non-existing notification sounds. [[#20866](https://github.com/OpenRA/OpenRA/pull/20866)]
 * Added Covert Operations mission Eviction Notice. [[#20660](https://github.com/OpenRA/OpenRA/pull/20660)]
+* Added Covert Operations mission Twist of Fate. [[#20818](https://github.com/OpenRA/OpenRA/pull/20818 "Add GDI Covert Operations - Twist of Fate - scg41ea")]
 
 **Dune 2000**
 
