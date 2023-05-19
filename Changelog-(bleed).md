@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Tiberian Dawn**
 
+* Removed non-existing notification sounds. [[#20866](https://github.com/OpenRA/OpenRA/pull/20866)]
 * Added Covert Operations mission Eviction Notice. [[#20660](https://github.com/OpenRA/OpenRA/pull/20660)]
 
 **Dune 2000**
