@@ -47,7 +47,8 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Dune 2000**
 
 * Changed bot-owned Deviators to prioritise auto targeting vehicles. [[#20345](https://github.com/OpenRA/OpenRA/pull/20345 "Fixed Deviator auto targetting not prioritizing vehicles")]
-* Add smoke effects to damaged vehicles. [[19491](https://github.com/OpenRA/OpenRA/pull/19491 "Added particle smoke effects")]
+* Added smoke effects to damaged vehicles. [[19491](https://github.com/OpenRA/OpenRA/pull/19491 "Added particle smoke effects")]
+* Fixed Harkonnen 04-09 enemy reinforcements not attacking. [[#20646](https://github.com/OpenRA/OpenRA/pull/20646)]
 
 **Engine and Modding**
 
@@ -93,6 +94,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed hardcoded Aircraft-ignoring in the AI squad manager. [[#20575](https://github.com/OpenRA/OpenRA/pull/20575 "Removed hardcoded Aircraft ignoring in AI squad manager")]
 * Reworked sprite sequences as part of the `C&C: Remastered` effort. [[#20580](https://github.com/OpenRA/OpenRA/pull/20580 "Overhaul sequence filename definitions"), [#20597](https://github.com/OpenRA/OpenRA/pull/20597 "Overhaul sequence parsing and sprite loading"), [#20668](https://github.com/OpenRA/OpenRA/pull/20668 "Fix sequence inheritance defined in yaml")]
 * Reworked Lua script sandboxing. [[#18802](https://github.com/OpenRA/OpenRA/pull/18802 "Removed the need to wrap and sandbox scripts using Lua")]
+* Added `Utils.Concat(table, table)` to the Lua API. [[#20646](https://github.com/OpenRA/OpenRA/pull/20646)]
 * Improved second generation CnC map importer. [#20784](https://github.com/OpenRA/OpenRA/pull/20784, "Improve gen2 map importer")
 * Trait changes:
    * Added `AbortOnResupply` to `AttackFollow` (was on `AttackAircraft`). [[#20135](https://github.com/OpenRA/OpenRA/pull/20135 "Move AbortOnResupply from AttackAircraft to AttackFollow")]
