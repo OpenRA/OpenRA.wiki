@@ -72,6 +72,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added map sequence checks to dedicated server linting. [[#20751](https://github.com/OpenRA/OpenRA/pull/20751 "Add sequences linting to ingame lobby")]
 * Added `EndWidth` for triangular shaped contrails. [[#20350](https://github.com/OpenRA/OpenRA/pull/20350 "Add contrail EndWidth")]
 * Added `TurnsWhileMoving` to `Mobile`. [[#20794](https://github.com/OpenRA/OpenRA/pull/20794 "Add TurnsWhileMoving to Mobile")]
+* Added `AutoCrusher` which will automatically move to a target to crush. [[#20386](https://github.com/OpenRA/OpenRA/pull/20386)]
 * Documented `AppearsOnRadar`. [[#20819](https://github.com/OpenRA/OpenRA/pull/20819 "Documented AppearsOnRadar")]
 * Fixed attack move lines not showing up for units using `GrantConditionOnDeploy`. [[#20523](https://github.com/OpenRA/OpenRA/pull/20523 "Fix attack move lines not showing up for undeploy on force move units")]
 * Fixed exceptions about invalid cursors not mentioning the cursor name. [[#20537](https://github.com/OpenRA/OpenRA/pull/20537 "Fixed exception about invalid cursors not mentioning the cursor name")]
