@@ -24,6 +24,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed input issues on macOS. [[#20798](https://github.com/OpenRA/OpenRA/pull/20798 "Downgrade SDL to 2.0.22.")]
 * Fixed a crash in Lua scripted reinforcements. [[#20803](https://github.com/OpenRA/OpenRA/pull/20803 "Fix actors being added to world while world actors are being iterated")]
 * Fixed a rare crash when actor in `IBotRespondToAttack` is dead. [[#20872](https://github.com/OpenRA/OpenRA/pull/20872 "Fix a rare crash when actor in IBotRespondToAttack is dead")]
+* Fixed a path finding related crash when actors spawn on cliffs. [[#20843](https://github.com/OpenRA/OpenRA/pull/20843 "Fix HierarchicalPathFinder pathing from inaccessible source locations.")]
 * Updated the server launch scripts. [[#20783](https://github.com/OpenRA/OpenRA/pull/20783 "Server launch scripts")]
 * Polished the game save dialogue. [[#20664](https://github.com/OpenRA/OpenRA/pull/20664 "Polish the save dialogue")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
