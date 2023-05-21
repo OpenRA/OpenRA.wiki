@@ -35,6 +35,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed sniper. Files and definitions moved to Fort Lonestar minigame. [[#20509](https://github.com/OpenRA/OpenRA/pull/20509 "Remove sniper")]
 * Fixed paratrooper colors in campaign missions. [[#20732](https://github.com/OpenRA/OpenRA/pull/20732)]
 * Fixed a crash in allies05b and in allies05c. [[#20815](https://github.com/OpenRA/OpenRA/pull/20815 "Fix OnAllKilled crash for allies05b and allies05c")]
+* Fixed duplicate unit crate not spawning anything. [[#20848](https://github.com/OpenRA/OpenRA/pull/20848 "Adjust the ValidTargets of DuplicateUnitCrateAction in RA")]
 * Polished submarine facings. [[#20762](https://github.com/OpenRA/OpenRA/pull/20762)]
 * Balance changes: [[#20833](https://github.com/OpenRA/OpenRA/pull/20833)]
   * MiG health decreased to 8000 from 10000.
