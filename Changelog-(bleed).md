@@ -38,9 +38,13 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash in allies05b and in allies05c. [[#20815](https://github.com/OpenRA/OpenRA/pull/20815 "Fix OnAllKilled crash for allies05b and allies05c")]
 * Fixed duplicate unit crate not spawning anything. [[#20848](https://github.com/OpenRA/OpenRA/pull/20848 "Adjust the ValidTargets of DuplicateUnitCrateAction in RA")]
 * Polished submarine facings. [[#20762](https://github.com/OpenRA/OpenRA/pull/20762)]
-* Balance changes: [[#20833](https://github.com/OpenRA/OpenRA/pull/20833)]
+* Balance changes: [[#20833](https://github.com/OpenRA/OpenRA/pull/20833). [#20884](https://github.com/OpenRA/OpenRA/pull/20884 "RA naval balance May 2023")]
   * MiG health decreased to 8000 from 10000.
   * Ranger speed increased to 164 from 160.
+  * Gun Boat weapon spread increased 256 from 128 and projectile speed increased 682 from 426.
+  * Missile Submarine Anti-ground projectile speed increased to 215 from 162, damage versus none increased to 80% from 40% and damage versus light increased to 48% from 30%.
+  * Destroyer damage versus light decreased to 66% from 88%.
+  * Submarine cloak detection range increased to 5 cells from 4.
 
 **Tiberian Dawn**
 
