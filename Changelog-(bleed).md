@@ -94,7 +94,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed `RallyPoint` sprites not being truely optional. [[#20845](https://github.com/OpenRA/OpenRA/pull/20845 "Fixed RallyPoint sprites not being truely optional")]
 * Fixed `DischargeableSupportPowerInstance` crashing when last instance is removed. [[#20823](https://github.com/OpenRA/OpenRA/pull/20823 "Fix DischargeableSupportPowerInstance crashing without instances")]
 * Fixed duplicate asset selection in asset browser. [[#20859](https://github.com/OpenRA/OpenRA/pull/20859 "Fixed duplicate asset selection in asset browser.")]
-* Fixed restart button being disabled after script errors. [[#18602](https://github.com/OpenRA/OpenRA/pull/18602)]
+* Fixed restart button being disabled after script errors. [[#18602](https://github.com/OpenRA/OpenRA/pull/18602 "Enable the restart button for missions with script errors")]
 * Fixed benchmark CSV export using inconsistent formatting. [[#20889](https://github.com/OpenRA/OpenRA/pull/20857 "Fixed benchmark CSV export using inconsistent formatting")]
 * Changed how player color remapping works. [[#20708](https://github.com/OpenRA/OpenRA/pull/20708 "Fix colors in gamma space being treated as if they were in linear space"), [#20721](https://github.com/OpenRA/OpenRA/pull/20721 "Add support for dark player colors"), [#20742](https://github.com/OpenRA/OpenRA/pull/20742 "Resurrect old color picker"), [#20799](https://github.com/OpenRA/OpenRA/pull/20799 "Fix bleed")]
 * Changed dedicated servers to not load map preview images, reducing memory usage. [[#20704](https://github.com/OpenRA/OpenRA/pull/20704 "When running a server, don't load minimap previews into memory.")]
