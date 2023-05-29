@@ -9,10 +9,10 @@
 **[RA - April-June 2023, 2v2 Red Alert Team League (RATL) Season 2](https://forum.openra.net/viewtopic.php?f=85&t=21732)**
 * Support: i like men, Blackened
 * Version: release-20230225
-* Maps: 
+* Maps: https://resource.openra.net/maps/?category=RATLS2
 * Cast: Kaution ([Twitch](https://www.twitch.tv/thekaution)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001)), milkman ([Twitch](https://www.twitch.tv/mm_openra)), Blackened ([YouTube](https://www.youtube.com/@Blackeneds_Barracks/videos))
 * Players: 20
-* Prizes: Honour
+* Prizes: $200
 
 **[RA - October-December 2022, 1v1 Red Alert Global League (RAGL) Season 13](https://forum.openra.net/viewtopic.php?f=85&t=21648)**
 * Support: TTTPPP, .1, anjew, milkman
