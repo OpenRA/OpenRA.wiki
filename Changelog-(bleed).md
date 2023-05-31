@@ -15,16 +15,15 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed the attack move and guard cursors not being kept when queuing orders. [[#20522](https://github.com/OpenRA/OpenRA/pull/20522 "Don't cancel attack move cursor when holding shift"), [#20560](https://github.com/OpenRA/OpenRA/pull/20560 "Don't cancel guard cursor when holding shift")]
 * Fixed text notifications using ingame time to calculate their display duration. [[#20502](https://github.com/OpenRA/OpenRA/pull/20502 "Define and measure duration for text notifications in milliseconds")]
 * Fixed `CycleBasesHotkeyLogic` not prioritising primary buildings. [[#20561](https://github.com/OpenRA/OpenRA/pull/20561 "Prioritise primary buildings in CycleBasesHotkeyLogic.")]
-* Fixed MCV deployment overlapping with adjacent MCVs. [[#20527](https://github.com/OpenRA/OpenRA/pull/20527 "Add a CanDeploy check to Transform at FrameEndTask")]
+* Fixed a bug where MCV could overlap with adjacent MCVs. [[#20527](https://github.com/OpenRA/OpenRA/pull/20527 "Add a CanDeploy check to Transform at FrameEndTask")]
 * Fixed return fire logic ignoring `AutoAttack` priorities. [[#20736](https://github.com/OpenRA/OpenRA/pull/20736 "Fix return fire logic ignoring AutoAttack priorities")]
 * Fixed stance icon not updating after loading a save. [[#20759](https://github.com/OpenRA/OpenRA/pull/20759 "fix stance icon not updating when selecting units")]
 * Fixed a few rare crashes when overriding keyboard shortcuts. [[#20775](https://github.com/OpenRA/OpenRA/pull/20775 "fix two crashes in hotkey menu, trying to select not visible widgets")]
-* Fixed issues with pathfinding. [[#20767](https://github.com/OpenRA/OpenRA/pull/20767 "Fix reversed path searches from inaccessible locations.")]
-* Fixed cursor changing when mousing over label widgets. [[#20801](https://github.com/OpenRA/OpenRA/pull/20801 "Don't change cursor when mousing over label widgets")]
-* Fixed input issues on macOS. [[#20798](https://github.com/OpenRA/OpenRA/pull/20798 "Downgrade SDL to 2.0.22.")]
+* Fixed reversed path searches from inaccessible locations. [[#20767](https://github.com/OpenRA/OpenRA/pull/20767 "Fix reversed path searches from inaccessible locations.")]
+* Fixed cursor changing when mouse is over in-game chat and notifications. [[#20801](https://github.com/OpenRA/OpenRA/pull/20801 "Don't change cursor when mousing over label widgets")]
+* Fixed several input issues on macOS. [[#20798](https://github.com/OpenRA/OpenRA/pull/20798 "Downgrade SDL to 2.0.22.")]
 * Fixed a crash in Lua scripted reinforcements. [[#20803](https://github.com/OpenRA/OpenRA/pull/20803 "Fix actors being added to world while world actors are being iterated")]
 * Fixed a rare crash when actor in `IBotRespondToAttack` is dead. [[#20872](https://github.com/OpenRA/OpenRA/pull/20872 "Fix a rare crash when actor in IBotRespondToAttack is dead")]
-* Fixed a path finding related crash when actors spawn on cliffs. [[#20843](https://github.com/OpenRA/OpenRA/pull/20843 "Fix HierarchicalPathFinder pathing from inaccessible source locations.")]
 * Updated the server launch scripts. [[#20783](https://github.com/OpenRA/OpenRA/pull/20783 "Server launch scripts")]
 * Polished the game save dialogue. [[#20664](https://github.com/OpenRA/OpenRA/pull/20664 "Polish the save dialogue")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
@@ -34,27 +33,26 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added allies campaign mission Allies10b. [[#19487](https://github.com/OpenRA/OpenRA/pull/19487 "Add Allies10b")]
 * Added player names next to the super weapon timers. [[#20722](https://github.com/OpenRA/OpenRA/pull/20722 "Add player names to support weapon timers")]
 * Removed sniper. Files and definitions moved to Fort Lonestar minigame. [[#20509](https://github.com/OpenRA/OpenRA/pull/20509 "Remove sniper")]
-* Fixed paratrooper colors in campaign missions. [[#20732](https://github.com/OpenRA/OpenRA/pull/20732)]
 * Fixed a crash in allies05b and in allies05c. [[#20815](https://github.com/OpenRA/OpenRA/pull/20815 "Fix OnAllKilled crash for allies05b and allies05c")]
-* Fixed duplicate unit crate not spawning anything. [[#20848](https://github.com/OpenRA/OpenRA/pull/20848 "Adjust the ValidTargets of DuplicateUnitCrateAction in RA")]
+* Fixed crate unit duplicate action never triggering. [[#20848](https://github.com/OpenRA/OpenRA/pull/20848 "Adjust the ValidTargets of DuplicateUnitCrateAction in RA")]
 * Polished submarine facings. [[#20762](https://github.com/OpenRA/OpenRA/pull/20762)]
-* Balance changes: [[#20833](https://github.com/OpenRA/OpenRA/pull/20833). [#20884](https://github.com/OpenRA/OpenRA/pull/20884 "RA naval balance May 2023")]
+* Balance changes: [[#20833](https://github.com/OpenRA/OpenRA/pull/20833), [#20884](https://github.com/OpenRA/OpenRA/pull/20884 "RA naval balance May 2023")]
   * MiG health decreased to 8000 from 10000.
   * Ranger speed increased to 164 from 160.
-  * Gun Boat weapon spread increased 256 from 128 and projectile speed increased 682 from 426.
+  * Gun Boat weapon spread increased to 256 from 128 and projectile speed increased to 682 from 426.
   * Missile Submarine Anti-ground projectile speed increased to 215 from 162, damage versus none increased to 80% from 40% and damage versus light increased to 48% from 30%.
-  * Destroyer damage versus light decreased to 66% from 88%.
+  * Destroyer damage versus light armour decreased to 66% from 88%.
   * Submarine cloak detection range increased to 5 cells from 4.
 
 **Tiberian Dawn**
 
-* Removed non-existing notification sounds. [[#20866](https://github.com/OpenRA/OpenRA/pull/20866)]
-* Added Covert Operations mission Eviction Notice. [[#20660](https://github.com/OpenRA/OpenRA/pull/20660)]
+* Added Covert Operations mission Eviction Notice. [[#20660](https://github.com/OpenRA/OpenRA/pull/20660 "Added Nod Covert Operations mission: scb30ea - Eviction Notice")]
 * Added Covert Operations mission Twist of Fate. [[#20818](https://github.com/OpenRA/OpenRA/pull/20818 "Add GDI Covert Operations - Twist of Fate - scg41ea")]
+* Removed non-existing sound notification definitions. [[#20866](https://github.com/OpenRA/OpenRA/pull/20866 "Remove wrong definitions from TD's notifications.yaml")]
 
 **Dune 2000**
 
-* Changed bot-owned Deviators to prioritise auto targeting vehicles. [[#20345](https://github.com/OpenRA/OpenRA/pull/20345 "Fixed Deviator auto targetting not prioritizing vehicles")]
+* Changed bot-owned Deviators to prioritise targeting vehicles. [[#20345](https://github.com/OpenRA/OpenRA/pull/20345 "Fixed Deviator auto targetting not prioritizing vehicles")]
 * Added smoke effects to damaged vehicles. [[19491](https://github.com/OpenRA/OpenRA/pull/19491 "Added particle smoke effects")]
 * Fixed Harkonnen 04-09 enemy reinforcements not attacking. [[#20646](https://github.com/OpenRA/OpenRA/pull/20646)]
 
@@ -63,25 +61,20 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added a new modular installer that can be extended in mod code. [[#20440](https://github.com/OpenRA/OpenRA/pull/20440 "Modular installer part1"), [#20445](https://github.com/OpenRA/OpenRA/pull/20445 "Modular installer part2"), [#20439](https://github.com/OpenRA/OpenRA/pull/20439 "Modular installer part3"), [#20602](https://github.com/OpenRA/OpenRA/pull/20602 "Implemented WestwoodCompression for AUD files."), [#20629](https://github.com/OpenRA/OpenRA/pull/20629 "Add support for Flatpak Steam installs."), [#20776](https://github.com/OpenRA/OpenRA/pull/20776), [#20785](https://github.com/OpenRA/OpenRA/pull/20785 "Support dos paths in registry."), [#20791](https://github.com/OpenRA/OpenRA/pull/20791 "IDFiles should be optional.")]
 * Added support for assets installation from GoG and Steam. [[#20439](https://github.com/OpenRA/OpenRA/pull/20439 "Modular installer part3"), [#20602](https://github.com/OpenRA/OpenRA/pull/20602 "Implemented WestwoodCompression for AUD files."), [#20629](https://github.com/OpenRA/OpenRA/pull/20629 "Add support for Flatpak Steam installs.")]
 * Added API to stop looping sounds. [[#20611](https://github.com/OpenRA/OpenRA/pull/20611 "Looped sounds can now be unlooped to avoid cut-offs."), [#20674](https://github.com/OpenRA/OpenRA/pull/20674)]
-* Added a Fluent-based translation system (Part 2). [[#20265](https://github.com/OpenRA/OpenRA/pull/20265 "Extracted the Tiberian Dawn mission objective strings"), [#20400](https://github.com/OpenRA/OpenRA/pull/20400 "Exposed lobby options to localisation"), [#20207](https://github.com/OpenRA/OpenRA/pull/20207 "Reorganize translation references names"), [#20387](https://github.com/OpenRA/OpenRA/pull/20387 "Extracted the Red Alert mission strings"), [#20390](https://github.com/OpenRA/OpenRA/pull/20390 "Extracted the Dune 2000 mission strings"), [#20677](https://github.com/OpenRA/OpenRA/pull/20677 "Fix empty mission objectives getting translated"), [#20804](https://github.com/OpenRA/OpenRA/pull/20804 "New localisation architecture"), [#20585](https://github.com/OpenRA/OpenRA/pull/20585 "Added localisation support to difficulty dropdown"), [#20840](https://github.com/OpenRA/OpenRA/pull/20840 "Fixed a null reference exception upon empty Fluent strings"), [#20820](https://github.com/OpenRA/OpenRA/pull/20820 "Chrome string translation preparations"), [#20281](https://github.com/OpenRA/OpenRA/pull/20281 "Added back checks for difficulty on a per map basis"), [#20876](https://github.com/OpenRA/OpenRA/pull/20876 "Exposed editor brush texts to localisation")]
+* Added a Fluent-based translation system (Part 2). [[#20265](https://github.com/OpenRA/OpenRA/pull/20265 "Extracted the Tiberian Dawn mission objective strings"), [#20400](https://github.com/OpenRA/OpenRA/pull/20400 "Exposed lobby options to localisation"), [#20207](https://github.com/OpenRA/OpenRA/pull/20207 "Reorganize translation references names"), [#20387](https://github.com/OpenRA/OpenRA/pull/20387 "Extracted the Red Alert mission strings"), [#20390](https://github.com/OpenRA/OpenRA/pull/20390 "Extracted the Dune 2000 mission strings"), [#20677](https://github.com/OpenRA/OpenRA/pull/20677 "Fix empty mission objectives getting translated"), [#20804](https://github.com/OpenRA/OpenRA/pull/20804 "New localisation architecture"), [#20585](https://github.com/OpenRA/OpenRA/pull/20585 "Added localisation support to difficulty dropdown"), [#20840](https://github.com/OpenRA/OpenRA/pull/20840 "Fixed a null reference exception upon empty Fluent strings"), [#20820](https://github.com/OpenRA/OpenRA/pull/20820 "Chrome string translation preparations"), [#20281](https://github.com/OpenRA/OpenRA/pull/20281 "Added back checks for difficulty on a per map basis"), [#20876](https://github.com/OpenRA/OpenRA/pull/20876 "Exposed editor brush texts to localisation"), [#20830](https://github.com/OpenRA/OpenRA/pull/20830 "Linting revamp")]
 * Added an option for units to target themselves. [[#20369](https://github.com/OpenRA/OpenRA/pull/20369)]
 * Added additional information to sync reports. [[#20474](https://github.com/OpenRA/OpenRA/pull/20474 "Syncreport outputs some more infomation")]
 * Added a `WorldViewportSizes: DefaultScale` setting to mod.yaml. [[#20573](https://github.com/OpenRA/OpenRA/pull/20573 "Allow mods to customise the default rendering scale.")]
 * Added additional logging for issues with downloaded asset installation. [[#20652](https://github.com/OpenRA/OpenRA/pull/20652 "Improve logging in DownloadPackageLogic")]
 * Added more code style rules. [[#20680](https://github.com/OpenRA/OpenRA/pull/20680 "Turn some code style rule severity from suggestion to warning"), [#20694](https://github.com/OpenRA/OpenRA/pull/20694 "Enable more code style rules"), [#20695](https://github.com/OpenRA/OpenRA/pull/20695 "Enable more code style rules"), [#20697](https://github.com/OpenRA/OpenRA/pull/20697 "Enforce code rule IDE0039"), [#20711](https://github.com/OpenRA/OpenRA/pull/20711 "Enforce code rule IDE0048"), [#20727](https://github.com/OpenRA/OpenRA/pull/20727 "Enforce code style rule IDE0053"), [#20696](https://github.com/OpenRA/OpenRA/pull/20696 "Enforce code rule IDE0032"), [#20746](https://github.com/OpenRA/OpenRA/pull/20746 "Fix bleed"), [#20726](https://github.com/OpenRA/OpenRA/pull/20726 "Enforce additional style rules."), [#20752](https://github.com/OpenRA/OpenRA/pull/20752 "Enforce StyleCop rules"), [#20753](https://github.com/OpenRA/OpenRA/pull/20753 "Enable Code Quality Rules"), [#20792](https://github.com/OpenRA/OpenRA/pull/20792 "Enforce style rules for C# 8/9"), [#20802](https://github.com/OpenRA/OpenRA/pull/20802 "Enable more Code Quality Rules")]
-* Added disposing of `DependencyContextJsonReader` after using. [[#20423](https://github.com/OpenRA/OpenRA/pull/20423 "Dispose DependencyContextJsonReader after using")]
 * Added HPF overlay controls for observers. [[#20436](https://github.com/OpenRA/OpenRA/pull/20436 "Add HPF overlay controls to observer chrome")]
 * Added configurable `TextColor` to `ProductionPaletteWidget` and `TabColor` `TabColorDone` to `ProductionTabsWidget`. [[#20735](https://github.com/OpenRA/OpenRA/pull/20735 "Allow mods to override production widgets text colors.")]
 * Added configurable `QueuedOffset` and `QueuedTextAlign` to `ProductionPaletteWidget`. [[#20657](https://github.com/OpenRA/OpenRA/pull/20657)]
 * Added support for playing and displaying notifications when a repair process is aborted. [[#20757](https://github.com/OpenRA/OpenRA/pull/20757 "RepairableBuilding: play/display notification when repair process is aborted")]
 * Added a lint test for missing invalid `Interactable` traits. [[#20734](https://github.com/OpenRA/OpenRA/pull/20734)]
-* Added linting to map level translations. [[#20830](https://github.com/OpenRA/OpenRA/pull/20830)]
 * Added an environmental variable to treat lint warnings as errors. [[#20830](https://github.com/OpenRA/OpenRA/pull/20830)]
-* Added uncloaking upon using a support power [[#20786](https://github.com/OpenRA/OpenRA/pull/20786 "TS: using support power can uncloak actor")]
+* Added uncloaking upon using a support power. [[#20786](https://github.com/OpenRA/OpenRA/pull/20786 "TS: using support power can uncloak actor")]
 * Added map sequence checks to dedicated server linting. [[#20751](https://github.com/OpenRA/OpenRA/pull/20751 "Add sequences linting to ingame lobby")]
-* Added `EndWidth` for triangular shaped contrails. [[#20350](https://github.com/OpenRA/OpenRA/pull/20350 "Add contrail EndWidth")]
-* Added `TurnsWhileMoving` to `Mobile`. [[#20794](https://github.com/OpenRA/OpenRA/pull/20794 "Add TurnsWhileMoving to Mobile")]
-* Added `AutoCrusher` which will automatically move to a target to crush. [[#20386](https://github.com/OpenRA/OpenRA/pull/20386)]
 * Documented `AppearsOnRadar`. [[#20819](https://github.com/OpenRA/OpenRA/pull/20819 "Documented AppearsOnRadar")]
 * Fixed attack move lines not showing up for units using `GrantConditionOnDeploy`. [[#20523](https://github.com/OpenRA/OpenRA/pull/20523 "Fix attack move lines not showing up for undeploy on force move units")]
 * Fixed exceptions about invalid cursors not mentioning the cursor name. [[#20537](https://github.com/OpenRA/OpenRA/pull/20537 "Fixed exception about invalid cursors not mentioning the cursor name")]
@@ -96,10 +89,11 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed duplicate asset selection in asset browser. [[#20859](https://github.com/OpenRA/OpenRA/pull/20859 "Fixed duplicate asset selection in asset browser.")]
 * Fixed restart button being disabled after script errors. [[#18602](https://github.com/OpenRA/OpenRA/pull/18602 "Enable the restart button for missions with script errors")]
 * Fixed benchmark CSV export using inconsistent formatting. [[#20889](https://github.com/OpenRA/OpenRA/pull/20857 "Fixed benchmark CSV export using inconsistent formatting")]
+* Fixed a pathfinding crash when actors are spawned in cliffs. [[#20843](https://github.com/OpenRA/OpenRA/pull/20843 "Fix HierarchicalPathFinder pathing from inaccessible source locations.")]
 * Changed how player color remapping works. [[#20708](https://github.com/OpenRA/OpenRA/pull/20708 "Fix colors in gamma space being treated as if they were in linear space"), [#20721](https://github.com/OpenRA/OpenRA/pull/20721 "Add support for dark player colors"), [#20742](https://github.com/OpenRA/OpenRA/pull/20742 "Resurrect old color picker"), [#20799](https://github.com/OpenRA/OpenRA/pull/20799 "Fix bleed")]
 * Changed dedicated servers to not load map preview images, reducing memory usage. [[#20704](https://github.com/OpenRA/OpenRA/pull/20704 "When running a server, don't load minimap previews into memory.")]
 * Preparations towards a generic actor docking system. [[#20171](https://github.com/OpenRA/OpenRA/pull/20171 "Unify docking interfaces"), [#20172](https://github.com/OpenRA/OpenRA/pull/20172 "Move RearmTick to Rearmable"), [#20174](https://github.com/OpenRA/OpenRA/pull/20174 "Clean up DockSequence"), [#20627](https://github.com/OpenRA/OpenRA/pull/20627 "Fix not all ammo pools getting rearmed during RearmTick"), [#19163](https://github.com/OpenRA/OpenRA/pull/20621 "Add IMove.MoveOntoTarget interface")]
-* Performance improvements. [[#20655](https://github.com/OpenRA/OpenRA/pull/20655 "Make Wanders and AttackWander queue activities instead of resolving orders"), [#20760](https://github.com/OpenRA/OpenRA/pull/20760 "Rework PriorityQueue for performance."), [#20774](https://github.com/OpenRA/OpenRA/pull/20774 "Improve performance of ActorInfo.TraitsInConstructOrder."), [#20773](https://github.com/OpenRA/OpenRA/pull/20773 "Cache reflection calls when running utility lints and commands."), [#20846](https://github.com/OpenRA/OpenRA/pull/20846 "TechTree.GatherOwnedPrerequisites performance improvements."), [#20852](https://github.com/OpenRA/OpenRA/pull/20852 "Cache the notifyAttacks in AttackGarrisoned"), [#20855](https://github.com/OpenRA/OpenRA/pull/20855 "Track keys during MiniYaml Merge."), [#20865](https://github.com/OpenRA/OpenRA/pull/20865 "Small cleanup inside DefaultSpriteSequence.cs")]
+* Performance improvements. [[#20655](https://github.com/OpenRA/OpenRA/pull/20655 "Make Wanders and AttackWander queue activities instead of resolving orders"), [#20760](https://github.com/OpenRA/OpenRA/pull/20760 "Rework PriorityQueue for performance."), [#20774](https://github.com/OpenRA/OpenRA/pull/20774 "Improve performance of ActorInfo.TraitsInConstructOrder."), [#20773](https://github.com/OpenRA/OpenRA/pull/20773 "Cache reflection calls when running utility lints and commands."), [#20846](https://github.com/OpenRA/OpenRA/pull/20846 "TechTree.GatherOwnedPrerequisites performance improvements."), [#20852](https://github.com/OpenRA/OpenRA/pull/20852 "Cache the notifyAttacks in AttackGarrisoned"), [#20855](https://github.com/OpenRA/OpenRA/pull/20855 "Track keys during MiniYaml Merge."), [#20865](https://github.com/OpenRA/OpenRA/pull/20865 "Small cleanup inside DefaultSpriteSequence.cs"), [#20423](https://github.com/OpenRA/OpenRA/pull/20423 "Dispose DependencyContextJsonReader after using")]
 * Removed hardcoded Aircraft-ignoring in the AI squad manager. [[#20575](https://github.com/OpenRA/OpenRA/pull/20575 "Removed hardcoded Aircraft ignoring in AI squad manager")]
 * Reworked sprite sequences as part of the `C&C: Remastered` effort. [[#20580](https://github.com/OpenRA/OpenRA/pull/20580 "Overhaul sequence filename definitions"), [#20597](https://github.com/OpenRA/OpenRA/pull/20597 "Overhaul sequence parsing and sprite loading"), [#20668](https://github.com/OpenRA/OpenRA/pull/20668 "Fix sequence inheritance defined in yaml"), [#20857](https://github.com/OpenRA/OpenRA/pull/20857 "Fix the ExplicitSequenceFilenames rule breaking when updating single maps")]
 * Reworked Lua script sandboxing. [[#18802](https://github.com/OpenRA/OpenRA/pull/18802 "Removed the need to wrap and sandbox scripts using Lua"), [20881](https://github.com/OpenRA/OpenRA/pull/20881 "Fix ScriptContext crashing without a Tick function"), [#20878](https://github.com/OpenRA/OpenRA/pull/20878 "Remove reference to deleted lua directory"), [#20880](https://github.com/OpenRA/OpenRA/pull/20880 "Remove references to the deleted Lua directory from Windows packaging")]
@@ -111,6 +105,9 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added `RequiresCondition` support to `RenderJammerCircle` and `RenderShroudCircle` [[#20497](https://github.com/OpenRA/OpenRA/pull/20497 "Added conditional support to RenderShroud/JammerCircle")]
    * Added `FloatingSpriteEmitter`. [[19491](https://github.com/OpenRA/OpenRA/pull/19491 "Added particle smoke effects")]
    * Added start/end width parameters to `Contrail` and `Bullet`/`Missile` trails. [[#20350](https://github.com/OpenRA/OpenRA/pull/20350 "Add contrail EndWidth")]
+   * Added `EndWidth` for triangular shaped contrails. [[#20350](https://github.com/OpenRA/OpenRA/pull/20350 "Add contrail EndWidth")]
+   * Added `TurnsWhileMoving` to `Mobile`. [[#20794](https://github.com/OpenRA/OpenRA/pull/20794 "Add TurnsWhileMoving to Mobile")]
+   * Added `AutoCrusher` which will automatically move to a target to crush. [[#20386](https://github.com/OpenRA/OpenRA/pull/20386)]
    * Moved `JumpjetLocomotor`, `JumpjetActorLayer` and `GrantConditionOnJumpjetLayer` to the `OpenRA.Mods.Cnc` project/binary. [[#20729](https://github.com/OpenRA/OpenRA/pull/20729 "Moved JumpJet traits to the C&C library")]
    * Renamed `EngineerRepair(able)` to `InstantlyRepair(able)`. [[#20202](https://github.com/OpenRA/OpenRA/pull/20202 "Rename EngineerRepair(able) to InstantlyRepair(able) and fix Dune 2000 engineers")]
    * Renamed `GiveMcvCrateAction` to `GiveBaseBuilderCrateAction`. [[#20728](https://github.com/OpenRA/OpenRA/pull/20728 "Renamed GiveMcvCrateAction to GiveBaseBuilderCrateAction")]
@@ -119,7 +116,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **Utility**
 
 * Added Launch parameters to settings documentation export. [[#19985](https://github.com/OpenRA/OpenRA/pull/19985 "Added Launch parameters to Settings documentation")]
-* Fixed utility touching maps when there are no changes in content. [[#20630](https://github.com/OpenRA/OpenRA/pull/20630 "Only update changed files when saving maps.")]
+* Fixed utility touching maps with no changes in their contents. [[#20630](https://github.com/OpenRA/OpenRA/pull/20630 "Only update changed files when saving maps.")]
 * Fixed diagnostic errors in EmmyLua generation. [[#19763](https://github.com/OpenRA/OpenRA/pull/19763 "Updated ExtractEmmyLuaAPI command to fix issues")]
 
 **Packaging**
