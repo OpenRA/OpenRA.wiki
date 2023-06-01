@@ -75,6 +75,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added an environmental variable to treat lint warnings as errors. [[#20830](https://github.com/OpenRA/OpenRA/pull/20830)]
 * Added uncloaking upon using a support power. [[#20786](https://github.com/OpenRA/OpenRA/pull/20786 "TS: using support power can uncloak actor")]
 * Added map sequence checks to dedicated server linting. [[#20751](https://github.com/OpenRA/OpenRA/pull/20751 "Add sequences linting to ingame lobby")]
+* Added the option to enable or disable the low power notification via Lua. [[#20869](https://github.com/OpenRA/OpenRA/pull/20869 "Support enabling and disabling the low power notification via Lua")]
 * Documented `AppearsOnRadar`. [[#20819](https://github.com/OpenRA/OpenRA/pull/20819 "Documented AppearsOnRadar")]
 * Fixed attack move lines not showing up for units using `GrantConditionOnDeploy`. [[#20523](https://github.com/OpenRA/OpenRA/pull/20523 "Fix attack move lines not showing up for undeploy on force move units")]
 * Fixed exceptions about invalid cursors not mentioning the cursor name. [[#20537](https://github.com/OpenRA/OpenRA/pull/20537 "Fixed exception about invalid cursors not mentioning the cursor name")]
