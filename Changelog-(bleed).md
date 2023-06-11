@@ -130,4 +130,5 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added an option to prefer the dedicated GPUs on Linux laptops when starting via the `.desktop` menu entry. [[#20706](https://github.com/OpenRA/OpenRA/pull/20706 "Add PrefersNonDefaultGPU flag to Desktop Entry")]
 * Changed target Mono version to 6.12, updating C# to version 9. [[#20765](https://github.com/OpenRA/OpenRA/pull/20765 "Update LangVersion to C# 9.")]
+* Raised minimum glibc version from 2.17 to 2.28 for AppImage bundled dependencies. [[#20904](https://github.com/OpenRA/OpenRA/pull/20904)]
 * Fixed `bash package-all.sh` failing when submitting the script via parameter. [[#20385](https://github.com/OpenRA/OpenRA/pull/20385 "package-all.sh: Don't use parameter expansion for paths")]
