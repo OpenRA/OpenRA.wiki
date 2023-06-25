@@ -4,7 +4,7 @@
 * Maps: [Taiga Vortex [RAGL-14]](https://resource.openra.net/maps/52098/), [Duskwood [RAGL-14]](https://resource.openra.net/maps/52099/), [Tarback [RAGL-14]](https://resource.openra.net/maps/52100/), [River Crossing 2023 [RAGL-14]](https://resource.openra.net/maps/52101/), [Rheinpfalz [RAGL-14]](https://resource.openra.net/maps/52102/), [Military Mind [RAGL-14]](https://resource.openra.net/maps/52103/), [Yukon Territory [RAGL-14]](https://resource.openra.net/maps/52104/), [Three and a half woods [RAGL-14]](https://resource.openra.net/maps/52105/), [War Factory [RAGL-14]](https://resource.openra.net/maps/52106/), [Dragonking [RAGL-14]](https://resource.openra.net/maps/52107/), [Bad Company [RAGL-14]](https://resource.openra.net/maps/52108/), [Intensity [RAGL-14]](https://resource.openra.net/maps/52109/), [Yukon Territory (Temperate Edition) [RAGL-14]](https://resource.openra.net/maps/52110/), [Intensity (Temperate Edition) [RAGL-14]](https://resource.openra.net/maps/52111/)
 * Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution)), FiveAces ([YouTube](https://www.youtube.com/user/CovertFlobert/videos)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001)), milkman ([Twitch](https://www.twitch.tv/mm_openra)), Blackened ([YouTube](https://www.youtube.com/@Blackeneds_Barracks/videos)), Kav ([Twitch](https://www.twitch.tv/omituinen))
 * Players: 24
-* Prizes: TBA (mix of crypto and cash)
+* Prizes: $190
 
 **[RA - April-June 2023, 2v2 Red Alert Team League (RATL) Season 2](https://forum.openra.net/viewtopic.php?f=85&t=21732)**
 * Support: i like men, Blackened
