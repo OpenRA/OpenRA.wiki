@@ -26,6 +26,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash in Lua scripted reinforcements. [[#20803](https://github.com/OpenRA/OpenRA/pull/20803 "Fix actors being added to world while world actors are being iterated")]
 * Fixed a rare crash when actor in `IBotRespondToAttack` is dead. [[#20872](https://github.com/OpenRA/OpenRA/pull/20872 "Fix a rare crash when actor in IBotRespondToAttack is dead")]
 * Fixed paused armaments being incorrectly used for attack range calculations. [[#20902](https://github.com/OpenRA/OpenRA/pull/20902 "Only consider non-paused armaments (if any exist) when determining max range for attack")]
+* Fixed full screen mode on Linux with GNOME 44. [[#20927](https://github.com/OpenRA/OpenRA/pull/20927 "Work around Gnome 44 titlebar bug.")]
 * Updated the server launch scripts. [[#20783](https://github.com/OpenRA/OpenRA/pull/20783 "Server launch scripts")]
 * Polished the game save dialogue. [[#20664](https://github.com/OpenRA/OpenRA/pull/20664 "Polish the save dialogue")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
