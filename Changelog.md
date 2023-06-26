@@ -9,7 +9,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed stance icon not updating after loading a save. [[#20759](https://github.com/OpenRA/OpenRA/pull/20759 "fix stance icon not updating when selecting units")]
 * Fixed issues with pathfinding. [[#20767](https://github.com/OpenRA/OpenRA/pull/20767 "Fix reversed path searches from inaccessible locations.")]
 * Fixed input issues on macOS. [[#20798](https://github.com/OpenRA/OpenRA/pull/20798 "Downgrade SDL to 2.0.22.")]
-* Fixed full screen mode on Linux with GNOME 44. [[#20927](https://github.com/OpenRA/OpenRA/pull/20927 "Work around Gnome 44 titlebar bug.")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
 * Added a quit button to connection lost panel. [[#20748](https://github.com/OpenRA/OpenRA/pull/20748)]
 
