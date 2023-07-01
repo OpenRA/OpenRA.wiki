@@ -106,7 +106,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when a rally point is created via Lua script. [[#20937](https://github.com/OpenRA/OpenRA/pull/20937 "Fix a crash when RallyPoint creates RallyPointIndicator")]
 * Fixed `Mobile` units still being able to turn via attacking while the trait is paused or disabled. [[#20838](https://github.com/OpenRA/OpenRA/pull/20838 "Fix EMP'ed units turning")]
 * Fixed sprite sequences using `Combine:` not reading in nested data. [[#20935](https://github.com/OpenRA/OpenRA/pull/20935)]
-* Fixed a crash when not defining `GuaranteedActorTypes` on the `SpawnActorsOnSell` trait. [[#20912](https://github.com/OpenRA/OpenRA/pull/20912)]
+* Fixed a crash when not defining `GuaranteedActorTypes` on the `SpawnActorsOnSell` trait. [[#20912](https://github.com/OpenRA/OpenRA/pull/20912 "Fix linter crashing when collections with ActorReference attributes are null")]
 * Changed how player color remapping works. [[#20708](https://github.com/OpenRA/OpenRA/pull/20708 "Fix colors in gamma space being treated as if they were in linear space"), [#20721](https://github.com/OpenRA/OpenRA/pull/20721 "Add support for dark player colors")]
 * Reworked the color picker to resemble its older iteration. [[#20742](https://github.com/OpenRA/OpenRA/pull/20742 "Resurrect old color picker"), [#20799](https://github.com/OpenRA/OpenRA/pull/20799 "Fix bleed")]
 * Added more varied pre-selected colors to player colors palette. [[#20893](https://github.com/OpenRA/OpenRA/pull/20893)]
