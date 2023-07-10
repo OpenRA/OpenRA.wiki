@@ -134,6 +134,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Renamed `EngineerRepair(able)` to `InstantlyRepair(able)`. [[#20202](https://github.com/OpenRA/OpenRA/pull/20202 "Rename EngineerRepair(able) to InstantlyRepair(able) and fix Dune 2000 engineers")]
    * Renamed `GiveMcvCrateAction` to `GiveBaseBuilderCrateAction`. [[#20728](https://github.com/OpenRA/OpenRA/pull/20728 "Renamed GiveMcvCrateAction to GiveBaseBuilderCrateAction")]
    * Removed `TiberianSunRefinery`. [[#20628](https://github.com/OpenRA/OpenRA/pull/20628 "Remove TiberianSunRefinery")]
+   * Made `Voiced` conditional. [[#20960](https://github.com/OpenRA/OpenRA/pull/20960 "Make Voiced trait conditional")]
 
 **Utility**
 
