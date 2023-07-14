@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Removed sniper. Files and definitions moved to Fort Lonestar minigame. [[#20509](https://github.com/OpenRA/OpenRA/pull/20509 "Remove sniper")]
 * Fixed a crash in allies05b and in allies05c. [[#20815](https://github.com/OpenRA/OpenRA/pull/20815 "Fix OnAllKilled crash for allies05b and allies05c")]
 * Fixed crate unit duplicate action never triggering. [[#20848](https://github.com/OpenRA/OpenRA/pull/20848 "Adjust the ValidTargets of DuplicateUnitCrateAction in RA")]
+* Fixed phase transport not uncloaking when passengers enter. [[#20961](https://github.com/OpenRA/OpenRA/pull/20961 "Make phase transport uncloak on loading cargo")]
 * Polished submarine facings. [[#20762](https://github.com/OpenRA/OpenRA/pull/20762)]
 * Balance changes: [[#20833](https://github.com/OpenRA/OpenRA/pull/20833), [#20884](https://github.com/OpenRA/OpenRA/pull/20884 "RA naval balance May 2023"), [#20928](https://github.com/OpenRA/OpenRA/pull/20928 "RA Naval balance June 2023")]
   * MiG health decreased to 8000 from 10000.
