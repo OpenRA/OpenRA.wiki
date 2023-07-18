@@ -29,6 +29,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed paused armaments being incorrectly used for attack range calculations. [[#20902](https://github.com/OpenRA/OpenRA/pull/20902 "Only consider non-paused armaments (if any exist) when determining max range for attack")]
 * Fixed full-screen mode on Linux with GNOME 44. [[#20927](https://github.com/OpenRA/OpenRA/pull/20927 "Work around Gnome 44 titlebar bug.")]
 * Fixed video size being square and frame rate tied to the audio track. [[#20858](https://github.com/OpenRA/OpenRA/pull/20858)]
+* Fixed a crash when loading a save game that was just created. [[#20966](https://github.com/OpenRA/OpenRA/pull/20966 "Ensure save file is closed after saving")] 
 * Updated the server launch scripts. [[#20783](https://github.com/OpenRA/OpenRA/pull/20783 "Server launch scripts")]
 * Polished the game save dialogue. [[#20664](https://github.com/OpenRA/OpenRA/pull/20664 "Polish the save dialogue")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
