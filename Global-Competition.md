@@ -5,6 +5,7 @@
 * Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution)), FiveAces ([YouTube](https://www.youtube.com/user/CovertFlobert/videos)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001)), milkman ([Twitch](https://www.twitch.tv/mm_openra)), Blackened ([YouTube](https://www.youtube.com/@Blackeneds_Barracks/videos)), Kav ([Twitch](https://www.twitch.tv/omituinen))
 * Players: 24
 * Prizes: $190
+* ![master](http://i.imgur.com/P1sxEnN.png) ![fi](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/16px-Flag_of_Finland.svg.png) Kav
 
 **[RA - April-June 2023, 2v2 Red Alert Team League (RATL) Season 2](https://forum.openra.net/viewtopic.php?f=85&t=21732)**
 * Support: i like men, Blackened
@@ -13,6 +14,7 @@
 * Cast: Kaution ([Twitch](https://www.twitch.tv/thekaution)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001)), milkman ([Twitch](https://www.twitch.tv/mm_openra)), Blackened ([YouTube](https://www.youtube.com/@Blackeneds_Barracks/videos))
 * Players: 20
 * Prizes: $200
+* ![master](http://i.imgur.com/P1sxEnN.png) ![us](https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/16px-Flag_of_the_United_States.svg.png) Blackened and ![us](https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/16px-Flag_of_the_United_States.svg.png) Orb
 
 **[RA - October-December 2022, 1v1 Red Alert Global League (RAGL) Season 13](https://forum.openra.net/viewtopic.php?f=85&t=21648)**
 * Support: TTTPPP, .1, anjew, milkman
@@ -30,7 +32,7 @@
 * Casts: Kaution ([YouTube](https://www.youtube.com/channel/UCcrKDhMrBMivQY6lLT0nX6g), [Twitch](https://www.twitch.tv/thekaution)), FiveAces ([YouTube](https://www.youtube.com/user/CovertFlobert/videos)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001))
 * Players: 32
 * Prizes: $180
-* ![master](http://i.imgur.com/P1sxEnN.png) ![uk](https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Flag_of_the_United_Kingdom.svg/16px-Flag_of_the_United_Kingdom.svg.png) despro
+* ![master](http://i.imgur.com/P1sxEnN.png) ![uk](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/16px-Flag_of_the_United_Kingdom_%281-2%29.svg.png) despro
 
 **[RA - October-December 2021, 1v1 Red Alert Global League (RAGL) Season 11](http://ragl.org/)**
 * Support: .1, TTTPPP, anjew
