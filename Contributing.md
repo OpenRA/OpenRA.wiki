@@ -215,14 +215,14 @@ You may be asked to update your pull request if:
 6. Your branch is no longer up to date with OpenRA's `bleed` branch
 
 
-**1. Code does not compile** - OpenRA's repository is set up to automatically compile pull requests, using a utility named [Travis CI](https://travis-ci.org/OpenRA/OpenRA). This ensures that your code actually builds, and it passes automated tests that are put in place. 
+**1. Code does not compile** - OpenRA's repository is set up to automatically compile pull requests, using a [Github Actions](https://github.com/OpenRA/OpenRA/actions). This ensures that your code actually builds, and it passes automated tests that are put in place. 
 
 You can tell the build has failed if you see this on your pull request:
-> ![](http://i.imgur.com/qoSqIDf.png)
+> ![](https://i.imgur.com/3Wx4ODC.png)
 
-If this occurs, a reviewer may leave a message on your pull request about what the problem was. If you are interested in finding out for yourself, you can attempt to read the Travis CI build log, ask someone, or try building the code for yourself again.
+If this occurs, a reviewer may leave a message on your pull request about what the problem was. If you are interested in finding out for yourself, you can attempt to read the Github Actions build log, ask someone, or try building the code for yourself again.
 
-**2. Code style violations** - Review the [coding standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard). It may not follow your personal standard, but this is common among any established code base.
+**2. Code style violations** - OpenRA's repository also automatically checks for code style violations. Due to technical details not all are reinforced by Github Actions so we advise to review the [coding standard](https://github.com/OpenRA/OpenRA/wiki/Coding-Standard). It may not follow your personal standard, but this is common among any established code base.
 
 **3. Bugs found** - Feel free to ask questions for help if you're unsure how to fix a bug that is found by a reviewer.
 
@@ -232,7 +232,7 @@ If this occurs, a reviewer may leave a message on your pull request about what t
 
 **6. Rebase required** - You can be asked to rebase your changes. If a rebase is required, on your pull request page you will see: 
 
-> ![](http://i.imgur.com/OHsaGTg.png)
+> ![](https://i.imgur.com/xH9LBLb.png)
 
 If you type these git commands (while on your branch):
 ```
@@ -249,4 +249,4 @@ git push origin +myfeature
 You should see Git pull down the latest changes, but then also add `Applying:` messages to your commits. This is applying your commit messages after pulling down the latest copy of `bleed`.
 
 Visit your pull request page again -- if you have rebased successfully, you will see: 
-> ![](http://i.imgur.com/iCU1LoM.png)
+> ![](https://i.imgur.com/XdOVbTa.png)
