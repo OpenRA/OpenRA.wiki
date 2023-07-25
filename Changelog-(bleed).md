@@ -41,6 +41,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added player names next to the super weapon timers. [[#20722](https://github.com/OpenRA/OpenRA/pull/20722 "Add player names to support weapon timers")]
 * Added Counter-Strike map Mousetrap [[#20809](https://github.com/OpenRA/OpenRA/pull/20809)]
 * Removed sniper. Files and definitions moved to Fort Lonestar minigame. [[#20509](https://github.com/OpenRA/OpenRA/pull/20509 "Remove sniper")]
+* Removed player experience for infiltrating fakes. [[#20106](https://github.com/OpenRA/OpenRA/pull/20106 "Move PlayerExperience from Infiltrates to InfiltrateFor")]
 * Fixed a crash in allies05b and in allies05c. [[#20815](https://github.com/OpenRA/OpenRA/pull/20815 "Fix OnAllKilled crash for allies05b and allies05c")]
 * Fixed crate unit duplicate action never triggering. [[#20848](https://github.com/OpenRA/OpenRA/pull/20848 "Adjust the ValidTargets of DuplicateUnitCrateAction in RA")]
 * Fixed phase transport not uncloaking when passengers enter. [[#20961](https://github.com/OpenRA/OpenRA/pull/20961 "Make phase transport uncloak on loading cargo")]
@@ -142,6 +143,9 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Renamed `GiveMcvCrateAction` to `GiveBaseBuilderCrateAction`. [[#20728](https://github.com/OpenRA/OpenRA/pull/20728 "Renamed GiveMcvCrateAction to GiveBaseBuilderCrateAction")]
    * Removed `TiberianSunRefinery`. [[#20628](https://github.com/OpenRA/OpenRA/pull/20628 "Remove TiberianSunRefinery")]
    * Made `Voiced` conditional. [[#20960](https://github.com/OpenRA/OpenRA/pull/20960 "Make Voiced trait conditional")]
+   * Removed `PlayerExperience` from `Infiltrates`. [[#20106](https://github.com/OpenRA/OpenRA/pull/20106 "Move PlayerExperience from Infiltrates to InfiltrateFor")]
+   * Added `PlayerExperience` to `InfiltrateForCash`, `InfiltrateForDecoration`, `InfiltrateForExploration`, `InfiltrateForPowerOutage`, `InfiltrateForSupportPower`, `InfiltrateForSupportPowerReset` and `InfiltrateForTransform`. [[#20106](https://github.com/OpenRA/OpenRA/pull/20106 "Move PlayerExperience from Infiltrates to InfiltrateFor")]
+   * Added `PlayerExperiencePercentage` to `InfiltrateForCash` [[#20106](https://github.com/OpenRA/OpenRA/pull/20106 "Move PlayerExperience from Infiltrates to InfiltrateFor")]
 
 **Utility**
 
