@@ -94,7 +94,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Added the option to enable or disable the low power notification via Lua. [[#20869](https://github.com/OpenRA/OpenRA/pull/20869 "Support enabling and disabling the low power notification via Lua")]
 * Added missing assembly information to Windows binaries. [[#20805](https://github.com/OpenRA/OpenRA/pull/20805 "Add missing assembly information to Windows binaries")]
 * Added extensibility for mine laying and moved its code to OpenRA.Mods.Common [[#20933](https://github.com/OpenRA/OpenRA/pull/20933 "Minelaying: added extensibility points + move to Common")]
-* Added `PreLayDelay` and `AfterLayingDelay` to the `Minelayer` trait. [[#20959](https://github.com/OpenRA/OpenRA/pull/20959 "Minelaying improvements")]
+* Added `PreLayDelay` and `AfterLayingDelay` to the `Minelayer` trait. [[#20959](https://github.com/OpenRA/OpenRA/pull/20959 "Minelaying improvements"), [#20968](https://github.com/OpenRA/OpenRA/pull/20968 "LayMines: fixed occasional incorrect mine position when using BeginMinefield order")]
 * Added a description to `AttackBomber` [[#20915](https://github.com/OpenRA/OpenRA/pull/20915 "Add a description for AttackBomber")]
 * Documented `AppearsOnRadar`. [[#20819](https://github.com/OpenRA/OpenRA/pull/20819 "Documented AppearsOnRadar")]
 * Fixed attack move lines not showing up for units using `GrantConditionOnDeploy`. [[#20523](https://github.com/OpenRA/OpenRA/pull/20523 "Fix attack move lines not showing up for undeploy on force move units")]
