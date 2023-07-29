@@ -38,10 +38,11 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Red Alert**
 
-* Added allies campaign mission Allies10b. [[#19363](https://github.com/OpenRA/OpenRA/pull/19487 "Add Allies10b")]
-* Added allies campaign mission Soviet13a. [[#19487](https://github.com/OpenRA/OpenRA/pull/19363 "Add Soviet13a")]
+* Added missions:
+  * Allies10b [[#19363](https://github.com/OpenRA/OpenRA/pull/19487 "Add Allies10b")]
+  * Soviet13a [[#19487](https://github.com/OpenRA/OpenRA/pull/19363 "Add Soviet13a")]
+  * Counter-Strike: Mousetrap [[#20809](https://github.com/OpenRA/OpenRA/pull/20809)]
 * Added player names next to the super weapon timers. [[#20722](https://github.com/OpenRA/OpenRA/pull/20722 "Add player names to support weapon timers")]
-* Added Counter-Strike map Mousetrap [[#20809](https://github.com/OpenRA/OpenRA/pull/20809)]
 * Removed sniper. Files and definitions moved to Fort Lonestar minigame. [[#20509](https://github.com/OpenRA/OpenRA/pull/20509 "Remove sniper")]
 * Removed player experience for infiltrating fakes. [[#20106](https://github.com/OpenRA/OpenRA/pull/20106 "Move PlayerExperience from Infiltrates to InfiltrateFor")]
 * Fixed a crash in allies05b and in allies05c. [[#20815](https://github.com/OpenRA/OpenRA/pull/20815 "Fix OnAllKilled crash for allies05b and allies05c")]
