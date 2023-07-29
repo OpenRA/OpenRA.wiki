@@ -35,6 +35,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Updated the server launch scripts. [[#20783](https://github.com/OpenRA/OpenRA/pull/20783 "Server launch scripts")]
 * Polished the game save dialogue. [[#20664](https://github.com/OpenRA/OpenRA/pull/20664 "Polish the save dialogue")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
+* Changed anti-aircraft weapons to use flat damage numbers instead of percentages vs armor type. [[#20887](https://github.com/OpenRA/OpenRA/pull/20887)]
 
 **Red Alert**
 
