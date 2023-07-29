@@ -140,6 +140,7 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Added `TurnsWhileMoving` to `Mobile`. [[#20794](https://github.com/OpenRA/OpenRA/pull/20794 "Add TurnsWhileMoving to Mobile")]
    * Added `AutoCrusher` which will automatically move to a target to crush. [[#20386](https://github.com/OpenRA/OpenRA/pull/20386)]
    * Added `GrantConditionOnMinelaying` trait. [[#20963](https://github.com/OpenRA/OpenRA/pull/20963 "More minelaying improvements")]
+   * Added `MaxBackwardCells` to `Mobile`. [[#20793](https://github.com/OpenRA/OpenRA/pull/20793 "Mobile's Backward setting: Add MaxBackwardCells")]
    * Exposed `Palette` in `DrawLineToTarget` [[#20916](https://github.com/OpenRA/OpenRA/pull/20916 "DrawLineToTarget: make palette for rendering sprites customizable (and thus optional too)")]
    * Moved `JumpjetLocomotor`, `JumpjetActorLayer` and `GrantConditionOnJumpjetLayer` to the `OpenRA.Mods.Cnc` project/binary. [[#20729](https://github.com/OpenRA/OpenRA/pull/20729 "Moved JumpJet traits to the C&C library")]
    * Renamed `EngineerRepair(able)` to `InstantlyRepair(able)`. [[#20202](https://github.com/OpenRA/OpenRA/pull/20202 "Rename EngineerRepair(able) to InstantlyRepair(able) and fix Dune 2000 engineers")]
