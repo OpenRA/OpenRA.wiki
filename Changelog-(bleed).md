@@ -31,7 +31,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed video size being square and frame rate tied to the audio track. [[#20858](https://github.com/OpenRA/OpenRA/pull/20858)]
 * Fixed a crash when loading a save game that was just created. [[#20966](https://github.com/OpenRA/OpenRA/pull/20966 "Ensure save file is closed after saving")]
 * Fixed attack moving with melee units. [[#20257](https://github.com/OpenRA/OpenRA/pull/20257 "Consider AutoTarget ScanRadius when attack moving")]
-* Fixed AI's units in missions sometimes getting stuck on trees. [[#20974](https://github.com/OpenRA/OpenRA/pull/20974 "Fix hunt incorrectly pathing to uncrushable targets")]
+* Fixed AI's units in missions sometimes getting stuck on trees. [[#20974](https://github.com/OpenRA/OpenRA/pull/20974 "Fix hunt incorrectly pathing to uncrushable targets"), [#20979](https://github.com/OpenRA/OpenRA/pull/20979 "Revert Hunt to move within 2 cells of the target")]
 * Updated the server launch scripts. [[#20783](https://github.com/OpenRA/OpenRA/pull/20783 "Server launch scripts")]
 * Polished the game save dialogue. [[#20664](https://github.com/OpenRA/OpenRA/pull/20664 "Polish the save dialogue")]
 * Removed the `:` suffix when <kbd>TAB</kbd> completing a nickname in chat. [[#20747](https://github.com/OpenRA/OpenRA/pull/20747)]
