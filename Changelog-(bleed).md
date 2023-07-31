@@ -137,7 +137,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Improved second generation CnC map importer. [#20784](https://github.com/OpenRA/OpenRA/pull/20784, "Improve gen2 map importer")
 * Trait changes:
    * Added `AbortOnResupply` to `AttackFollow` (was on `AttackAircraft`). [[#20135](https://github.com/OpenRA/OpenRA/pull/20135 "Move AbortOnResupply from AttackAircraft to AttackFollow")]
-   * Added `RequiresCondition` support to `RenderJammerCircle` and `RenderShroudCircle` [[#20497](https://github.com/OpenRA/OpenRA/pull/20497 "Added conditional support to RenderShroud/JammerCircle")]
    * Added `FloatingSpriteEmitter`. [[#19491](https://github.com/OpenRA/OpenRA/pull/19491 "Added particle smoke effects")]
    * Added start/end width parameters to `Contrail` and `Bullet`/`Missile` trails. [[#20350](https://github.com/OpenRA/OpenRA/pull/20350 "Add contrail EndWidth")]
    * Added `EndWidth` for triangular shaped contrails. [[#20350](https://github.com/OpenRA/OpenRA/pull/20350 "Add contrail EndWidth")]
@@ -150,10 +149,11 @@ This is the **changelog for the development branch**, not the [changelog for the
    * Renamed `EngineerRepair(able)` to `InstantlyRepair(able)`. [[#20202](https://github.com/OpenRA/OpenRA/pull/20202 "Rename EngineerRepair(able) to InstantlyRepair(able) and fix Dune 2000 engineers")]
    * Renamed `GiveMcvCrateAction` to `GiveBaseBuilderCrateAction`. [[#20728](https://github.com/OpenRA/OpenRA/pull/20728 "Renamed GiveMcvCrateAction to GiveBaseBuilderCrateAction")]
    * Removed `TiberianSunRefinery`. [[#20628](https://github.com/OpenRA/OpenRA/pull/20628 "Remove TiberianSunRefinery")]
+   * Made `RenderJammerCircle` and `RenderShroudCircle` conditional. [[#20497](https://github.com/OpenRA/OpenRA/pull/20497 "Added conditional support to RenderShroud/JammerCircle")]
    * Made `Voiced` conditional. [[#20960](https://github.com/OpenRA/OpenRA/pull/20960 "Make Voiced trait conditional")]
    * Removed `PlayerExperience` from `Infiltrates`. [[#20106](https://github.com/OpenRA/OpenRA/pull/20106 "Move PlayerExperience from Infiltrates to InfiltrateFor")]
    * Added `PlayerExperience` to `InfiltrateForCash`, `InfiltrateForDecoration`, `InfiltrateForExploration`, `InfiltrateForPowerOutage`, `InfiltrateForSupportPower`, `InfiltrateForSupportPowerReset` and `InfiltrateForTransform`. [[#20106](https://github.com/OpenRA/OpenRA/pull/20106 "Move PlayerExperience from Infiltrates to InfiltrateFor")]
-   * Added `PlayerExperiencePercentage` to `InfiltrateForCash` [[#20106](https://github.com/OpenRA/OpenRA/pull/20106 "Move PlayerExperience from Infiltrates to InfiltrateFor")]
+   * Added `PlayerExperiencePercentage` to `InfiltrateForCash`. [[#20106](https://github.com/OpenRA/OpenRA/pull/20106 "Move PlayerExperience from Infiltrates to InfiltrateFor")]
 
 **Utility**
 
