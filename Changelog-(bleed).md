@@ -2,3 +2,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **Development Branch**
 -------------------------
+
+**Engine and Modding**
+
+* Added support for using `InstantlyRepairs` via Lua. [[#20980](https://github.com/OpenRA/OpenRA/pull/20980 "Add InstantlyRepairsProperties")]
