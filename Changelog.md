@@ -1,5 +1,10 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Upcoming Release**
+-------------------------
+* Fixed maps with Lua scripts not running on dedicated servers. [[#20985](https://github.com/OpenRA/OpenRA/pull/20985 "Dedicated servers can't run any maps with lua")]
+
+
 **Playtest 20230801**
 -------------------------
 
