@@ -3,6 +3,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Upcoming Release**
 -------------------------
 * Fixed maps with Lua scripts not running on dedicated servers. [[#20985](https://github.com/OpenRA/OpenRA/pull/20985 "Dedicated servers can't run any maps with lua")]
+* Fixed Save Game dialog not exiting with  <kbd>ESC</kbd> and <kbd>⏎</kbd> not triggering sound response. [[#20976](https://github.com/OpenRA/OpenRA/pull/20976 "Allow exiting from game save menu with escape")]
 
 
 **Playtest 20230801**
