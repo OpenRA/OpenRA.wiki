@@ -7,6 +7,11 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Performance Improvements. [[#20140](https://github.com/OpenRA/OpenRA/pull/20140 "Fly, use rotating buffer over list to store last 5 positions")]
 
+**Red Alert**
+
+* Added missions:
+  * Soviet13b [[#19364](https://github.com/OpenRA/OpenRA/pull/19364 "Add Soviet13b")]
+
 **Engine and Modding**
 
 * Added support for using `InstantlyRepairs` via Lua. [[#20980](https://github.com/OpenRA/OpenRA/pull/20980 "Add InstantlyRepairsProperties")]
