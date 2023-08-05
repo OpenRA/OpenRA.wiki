@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed observer vision stats alignment for Tiberian Dawn. [[#20986](https://github.com/OpenRA/OpenRA/pull/20986 "Fix misaligned TD combat observer tab")]
 * Fixed aircraft jittering when flying between two animation stages. [[#20841](https://github.com/OpenRA/OpenRA/pull/20841 "Fix aircraft jittering")]
 * Fixed crate bonus not always being applied to the nearest units. [[#20836](https://github.com/OpenRA/OpenRA/pull/20836 "Grant condition to units closest to the crate")]
+* Fixed missing "Low Power" audio notification. [[#20989](https://github.com/OpenRA/OpenRA/pull/20989)]
 
 
 **Playtest 20230801**
