@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed Save Game dialog not exiting with  <kbd>ESC</kbd> and <kbd>⏎</kbd> not triggering sound response. [[#20976](https://github.com/OpenRA/OpenRA/pull/20976 "Allow exiting from game save menu with escape")]
 * Fixed observer vision stats alignment for Tiberian Dawn. [[#20986](https://github.com/OpenRA/OpenRA/pull/20986 "Fix misaligned TD combat observer tab")]
 * Fixed aircraft jittering when flying between two animation stages. [[#20841](https://github.com/OpenRA/OpenRA/pull/20841 "Fix aircraft jittering")]
+* Fixed crate bonus not always being applied to the nearest units. [[#20836](https://github.com/OpenRA/OpenRA/pull/20836 "Grant condition to units closest to the crate")]
 
 
 **Playtest 20230801**
