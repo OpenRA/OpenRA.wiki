@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 **General improvements**
 
 * Performance Improvements. [[#20140](https://github.com/OpenRA/OpenRA/pull/20140 "Fly, use rotating buffer over list to store last 5 positions")]
+* Fixed start map not working when the select map changes. [[#20101](https://github.com/OpenRA/OpenRA/pull/20101 "Refactor MapPreviewLogic")]
 
 **Red Alert**
 
