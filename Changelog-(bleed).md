@@ -9,11 +9,6 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed start map not working when the select map changes. [[#20101](https://github.com/OpenRA/OpenRA/pull/20101 "Refactor MapPreviewLogic")]
 * Added crushing to ground based husks. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
 
-**Red Alert**
-
-* Added missions:
-  * Soviet13b [[#19364](https://github.com/OpenRA/OpenRA/pull/19364 "Add Soviet13b")]
-
 **Engine and Modding**
 
 * Added support for using `InstantlyRepairs` via Lua. [[#20980](https://github.com/OpenRA/OpenRA/pull/20980 "Add InstantlyRepairsProperties")]
