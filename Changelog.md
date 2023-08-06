@@ -9,7 +9,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed aircraft jittering when flying between two animation stages. [[#20841](https://github.com/OpenRA/OpenRA/pull/20841 "Fix aircraft jittering")]
 * Fixed crate bonus not always being applied to the nearest units. [[#20836](https://github.com/OpenRA/OpenRA/pull/20836 "Grant condition to units closest to the crate")]
 * Fixed missing "Low Power" audio notification. [[#20989](https://github.com/OpenRA/OpenRA/pull/20989)]
-* Fixed map import crashing when encountering unknown tile types. [[#20991](https://github.com/OpenRA/OpenRA/pull/20991)]
+* Fixed map import crashing when encountering unknown tile types. [[#20991](https://github.com/OpenRA/OpenRA/pull/20991 "Fix 1st generation map importer crashing on invalid tiles")]
+* Fixed a crash when changing the display scale. [[#20990](https://github.com/OpenRA/OpenRA/pull/20990 "Fixed a crash after changing the display scale")]
 
 **Playtest 20230801**
 -------------------------
