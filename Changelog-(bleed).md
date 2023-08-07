@@ -5,7 +5,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General improvements**
 
-* Performance Improvements. [[#20140](https://github.com/OpenRA/OpenRA/pull/20140 "Fly, use rotating buffer over list to store last 5 positions")]
+* Performance Improvements. [[#20140](https://github.com/OpenRA/OpenRA/pull/20140 "Fly, use rotating buffer over list to store last 5 positions"), [#20965](https://github.com/OpenRA/OpenRA/pull/20965 "Immutable MiniYaml")]
 * Fixed start map not working when the select map changes. [[#20101](https://github.com/OpenRA/OpenRA/pull/20101 "Refactor MapPreviewLogic")]
 * Added crushing to ground based husks. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
 
