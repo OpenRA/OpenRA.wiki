@@ -18,7 +18,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Added a 2-3 minute delay until AI builds radar domes to allow it to focus on production. [[#20981](https://github.com/OpenRA/OpenRA/pull/20981 "Delay AI's radar dome by 2-3 minutes")]
 
 **Dune 2000**
-* Added temporary cloaking to the Saboteur. [[#20824](https://github.com/OpenRA/OpenRA/pull/20824 "Added manual Saboteur cloaking")]
+* Added temporary cloaking to the Saboteur. [[#20824](https://github.com/OpenRA/OpenRA/pull/20824 "Added manual Saboteur cloaking"), [#21001](https://github.com/OpenRA/OpenRA/pull/21001 "Remove a bogus CanDeploy check from order resolving for charge deploys")]
 
 **Engine and Modding**
 * Fixed `ProximityExternalCondition` not updating actors that changed owner after activation. [[#20511](https://github.com/OpenRA/OpenRA/pull/20511 "Fix ProximityExternalCondition ignoring the owner change event")]
