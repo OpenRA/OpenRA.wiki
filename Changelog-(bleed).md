@@ -27,3 +27,4 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Added more code style rules. [[#20957](https://github.com/OpenRA/OpenRA/pull/20957 "Enable Culture Code Quality Rules"), [#21000](https://github.com/OpenRA/OpenRA/pull/21000 "Enforce more code style rules")"]
 * Added new traits `DockClientManager` and `DockHost` taking over functionality from `Harvester` and `Refinery`. [[#20636](https://github.com/OpenRA/OpenRA/pull/20636 "Abstract docking from Refinery & Harvester")]
 * Added a Fluent-based translation system (Part 3). [[#20883](https://github.com/OpenRA/OpenRA/pull/20883 "More chrome string translation preparations")]
+* Made Bullet projectile extendable. [#20931](https://github.com/OpenRA/OpenRA/pull/20931 "Make Bullet projectile extensible")
