@@ -28,3 +28,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Added new traits `DockClientManager` and `DockHost` taking over functionality from `Harvester` and `Refinery`. [[#20636](https://github.com/OpenRA/OpenRA/pull/20636 "Abstract docking from Refinery & Harvester")]
 * Added a Fluent-based translation system (Part 3). [[#20883](https://github.com/OpenRA/OpenRA/pull/20883 "More chrome string translation preparations")]
 * Made Bullet projectile extendable. [#20931](https://github.com/OpenRA/OpenRA/pull/20931 "Make Bullet projectile extensible")
+* Trait changes:
+   * Made Cargo conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
+   * Made Caryall conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
+   * Made AutoCarryall conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
