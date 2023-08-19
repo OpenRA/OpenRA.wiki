@@ -1,5 +1,9 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Upcoming Release**
+-------------------------
+* Fixed a bug where `AutoCarryalls` could kidnap harvesters and never let go. [[#21007](https://github.com/OpenRA/OpenRA/pull/21007 "Autocarryall put down unit when destination is cancelled")]
+
 **Playtest 20230808**
 -------------------------
 * Added Red Alert mission Soviet13b. [[#19364](https://github.com/OpenRA/OpenRA/pull/19364 "Add Soviet13b")]
