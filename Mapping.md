@@ -1,4 +1,4 @@
-OpenRA comes with a easy to understand in-game map editor. You can access it from the main menu: `-> Extras -> Map Editor`. With this tool you can create new maps, or edit maps that already exist.
+OpenRA comes with an easy to understand in-game map editor. You can access it from the main menu: `-> Extras -> Map Editor`. With this tool you can create new maps, or edit maps that already exist.
 
 ![Screenshot](http://i.imgur.com/zkcoXkT.png)
 
