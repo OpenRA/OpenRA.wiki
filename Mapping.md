@@ -1,4 +1,4 @@
-OpenRA comes with a easy to understand ingame map editor. You can access it from the main menu: `-> Extras -> Map Editor`. With this tool you can create new or edit maps that already exist.
+OpenRA comes with a easy to understand in-game map editor. You can access it from the main menu: `-> Extras -> Map Editor`. With this tool you can create new maps, or edit maps that already exist.
 
 ![Screenshot](http://i.imgur.com/zkcoXkT.png)
 
@@ -24,7 +24,7 @@ Note: When you are porting a mission of the original games to OpenRA, make sure 
 ## File Format
 Maps are created with the `.oramap` extension by default. These files basically work as a [ZIP archive](http://en.wikipedia.org/wiki/ZIP_(file_format)) with a custom file ending. You can open these files with an archive program. At minimum each map contains a `map.bin` containing the terrain and resource information in binary format as well as `map.yaml` which describes actor placement, weapon definitions, even override default game rules using all [Traits](Traits). For missions you can use [[Map scripting]] powered by Lua.
 
-As creating extremely customized maps is error prone there are some additional checks in place. You can use `OpenRA.Utility.exe --check-yaml` to run automated tests on it. If these fail, the game will not allow you to play the map to prevent crashes. While the engine progresses your map may become incompatible with the next release. Check the [Upgrading Guide](Updating-to-a-new-SDK-or-Engine-version) as `OpenRA.Utility.exe` provides a helper command to automate the porting as much as possible.
+As creating extremely customized maps is error-prone there are some additional checks in place. You can use `OpenRA.Utility.exe --check-yaml` to run automated tests on them. If these fail, the game will not allow you to play the map to prevent crashes. While the engine progresses your map may become incompatible with the next release. Check the [Upgrading Guide](Updating-to-a-new-SDK-or-Engine-version) as `OpenRA.Utility.exe` provides a helper command to automate the porting as much as possible.
 
 The map boundaries have to stay divisible by 8 and require an outer boundary that is inaccessible by the players (cordons). The size has no limits though extremely large maps degrade game performance and may make no sense gameplay wise.
 
@@ -58,7 +58,7 @@ Categories: Campaign
 ```
 in their map.yaml.
 
-Custom (third party) missions in standard mods are currently included in the unsorted catch-all "Missions" group. Support for custom campaigns will be added in a future release.
+Custom (third-party) missions in standard mods are currently included in the unsorted catch-all "Missions" group. Support for custom campaigns will be added in a future release.
 
 Singleplayer missions should include a custom map preview by including a 360 x 200px map.png file in the map package.  Generic Allied and Soviet mission previews are included in the `mods/ra/maps/allies-*` and `mods/ra/maps/soviet-*` directories, respectively.
 
@@ -67,8 +67,8 @@ Singleplayer missions should include a custom map preview by including a 360 x 2
 1. Use XCC Mixer to find and convert the wsa animation to a set of png files.  They are located inside general.mix.
 2. Find the frames that correspond to the full map with and without the mission arrow, and open them in your image editor of choice.
 3. Select and erase black background from both images, and then copy the two layers into one image. Don't forget the two-px black region between Denmark and Germany!
-4. Correct the image's aspect ratio by rescale the image to 267 x 200px, and then increase the canvas width to 360px.
-* Extract the arrow images from the original (non-resized) imaged, copy to the resized image, and use the stretched-arrow layer as a guide to position the non-stretched arrows.  Delete the stretched-arrow layer.
+4. Correct the image's aspect ratio by rescaling the image to 267 x 200px, and then increase the canvas width to 360px.
+* Extract the arrow images from the original (non-resized) image, copy to the resized image, and use the stretched-arrow layer as a guide to position the non-stretched arrows.  Delete the stretched-arrow layer.
 * Export the preview to png, and save the source file (with layers for the background and arrows) in the artsrc directory.
 
 #### See also
