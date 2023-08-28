@@ -5,7 +5,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General improvements**
 
-* Performance Improvements. [[#20140](https://github.com/OpenRA/OpenRA/pull/20140 "Fly, use rotating buffer over list to store last 5 positions"), [#20965](https://github.com/OpenRA/OpenRA/pull/20965 "Immutable MiniYaml")]
+* Performance Improvements. [[#20140](https://github.com/OpenRA/OpenRA/pull/20140 "Fly, use rotating buffer over list to store last 5 positions"), [#20965](https://github.com/OpenRA/OpenRA/pull/20965 "Immutable MiniYaml"), [#21028](https://github.com/OpenRA/OpenRA/pull/21028 "Cache uniform locations")]
 * Fixed start map not working when the select map changes. [[#20101](https://github.com/OpenRA/OpenRA/pull/20101 "Refactor MapPreviewLogic")]
 * Fixed unit creation/duplication crates glitching into other actors. [[#20849](https://github.com/OpenRA/OpenRA/pull/20849 "Fix crate spawned actors not crushing crushable actors and spawning inside other actors.")]
 * Fixed a crash when creating a new server while the map is being updated. [[#19990](https://github.com/OpenRA/OpenRA/pull/19990)]
