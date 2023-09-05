@@ -2,9 +2,9 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **Upcoming Release**
 -------------------------
-* Fixed a bug where `AutoCarryalls` could kidnap harvesters and never let go. [[#21007](https://github.com/OpenRA/OpenRA/pull/21007 "Autocarryall put down unit when destination is cancelled")]
-* Fixed incomplete translation and speeded up ending of mission Sarin Gas 3. [[#20999](https://github.com/OpenRA/OpenRA/pull/20999 "Add text fix, minor polish to Controlled Burn")]
-* Fixed `ScriptLobbyDropdown` crashing when its description in undefined. [[#21029](https://github.com/OpenRA/OpenRA/pull/21029 "Fixed empty ScriptLobbyDropdown description crashing the game despite being optional")]
+* Fixed a bug where `AutoCarryalls` could kidnap a harvester and never let go. [[#21007](https://github.com/OpenRA/OpenRA/pull/21007 "Autocarryall put down unit when destination is cancelled")]
+* Fixed incomplete translation and sped up the ending of mission Sarin Gas 3. [[#20999](https://github.com/OpenRA/OpenRA/pull/20999 "Add text fix, minor polish to Controlled Burn")]
+* Fixed `ScriptLobbyDropdown` crashing when its description is undefined. [[#21029](https://github.com/OpenRA/OpenRA/pull/21029 "Fixed empty ScriptLobbyDropdown description crashing the game despite being optional")]
 
 **Playtest 20230808**
 -------------------------
