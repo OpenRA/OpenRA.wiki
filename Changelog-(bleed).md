@@ -5,7 +5,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 **General improvements**
 
-* Performance Improvements. [[#20140](https://github.com/OpenRA/OpenRA/pull/20140 "Fly, use rotating buffer over list to store last 5 positions"), [#20965](https://github.com/OpenRA/OpenRA/pull/20965 "Immutable MiniYaml"), [#21028](https://github.com/OpenRA/OpenRA/pull/21028 "Cache uniform locations"), [#21038](https://github.com/OpenRA/OpenRA/pull/21038 "Simplify matrix utils")]
+* Performance Improvements. [[#20140](https://github.com/OpenRA/OpenRA/pull/20140 "Fly, use rotating buffer over list to store last 5 positions"), [#20965](https://github.com/OpenRA/OpenRA/pull/20965 "Immutable MiniYaml"), [#21028](https://github.com/OpenRA/OpenRA/pull/21028 "Cache uniform locations"), [#21038](https://github.com/OpenRA/OpenRA/pull/21038 "Simplify matrix utils"), []()]
 * Fixed start map not working when the select map changes. [[#20101](https://github.com/OpenRA/OpenRA/pull/20101 "Refactor MapPreviewLogic")]
 * Fixed unit creation/duplication crates glitching into other actors. [[#20849](https://github.com/OpenRA/OpenRA/pull/20849 "Fix crate spawned actors not crushing crushable actors and spawning inside other actors.")]
 * Fixed a crash when creating a new server while the map is being updated. [[#19990](https://github.com/OpenRA/OpenRA/pull/19990)]
@@ -13,6 +13,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 Allow queueing up scatter and move Nudge to an activity")]
 * Added crushing to ground based husks. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
 * Automatically order blocking units away when trying to deploy an MCV. [[#21016](https://github.com/OpenRA/OpenRA/pull/21016 "Automatically order units away when trying to deploy transform")]
+* Improved AI's pathfinding and target selection logic. [[#20227](https://github.com/OpenRA/OpenRA/pull/20227 "Add helper methods to locate actors that can be reached via a path.")]
 
 **Red Alert**
 
