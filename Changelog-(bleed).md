@@ -46,3 +46,4 @@ Allow queueing up scatter and move Nudge to an activity")]
    * Made `Cargo` trait conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
    * Made `Caryall` trait conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
    * Made `AutoCarryall` trait conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
+   * Moved `ValidRelations` from `Capturable` to `Captures`. [#20261](https://github.com/OpenRA/OpenRA/pull/20261)
