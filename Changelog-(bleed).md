@@ -18,7 +18,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 
 **Red Alert**
 
-* Added mine layer operations to Turtle AI. [[#20574](https://github.com/OpenRA/OpenRA/pull/20574 "Add MinelayerBotModule"), [#20993](https://github.com/OpenRA/OpenRA/pull/20993 "Moved mine layer bot module to commons and polish")]
+* Added mine layer operations to Turtle AI. [[#20574](https://github.com/OpenRA/OpenRA/pull/20574 "Add MinelayerBotModule"), [#20993](https://github.com/OpenRA/OpenRA/pull/20993 "Moved mine layer bot module to commons and polish"), [#21053](https://github.com/OpenRA/OpenRA/pull/21053 "Fix some basic bug in AI")]
 * Added a 2-3 minute delay until AI builds radar domes to allow it to focus on production. [[#20981](https://github.com/OpenRA/OpenRA/pull/20981 "Delay AI's radar dome by 2-3 minutes")]
 * Added new multiplayer-only map Shuriken Island. [[#20923](https://github.com/OpenRA/OpenRA/pull/20923 "Add Shuriken Island to the RA official map pool")]
 * Fixed Iron Curtain allowing buildings behind it. [#20832](https://github.com/OpenRA/OpenRA/pull/20832)
@@ -49,6 +49,7 @@ Allow queueing up scatter and move Nudge to an activity")]
    * Added `Locomotor` property for `Husk` Trait. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
    * Added `AutoCarryCondition` to `AutoCarryall`. [[#20398](https://github.com/OpenRA/OpenRA/pull/20398 "AutoCarryall can receive manual order and auto action can be turn on/off by condition")]
    * Added `ProductionMinCashRequirement` to `UnitBuilderBotModule` and `BaseBuilderBotModuleInfo`. [[#20133](https://github.com/OpenRA/OpenRA/pull/20133 "Improve UnitBuilderBotModule and BaseBuilderBotModule multi-queue performance")]
+   * Added `AircraftTargetTypes` to `SquadManagerBotModule`. [[#21053](https://github.com/OpenRA/OpenRA/pull/21053 "Fix some basic bug in AI")]
    * Made `Cargo` trait conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
    * Made `Caryall` trait conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
    * Made `AutoCarryall` trait conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
