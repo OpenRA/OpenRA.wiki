@@ -12,7 +12,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed nudging being unavailable in waypoint mode and missing target line. [[#20493](https://github.com/OpenRA/OpenRA/pull/20493 "
 Allow queueing up scatter and move Nudge to an activity")]
 * Added crushing to ground based husks. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
-* Added a `Play Map` button to the map editor menu. [#20120](https://github.com/OpenRA/OpenRA/pull/20120)
+* Added a `Play Map` button to the map editor menu. [[#20120](https://github.com/OpenRA/OpenRA/pull/20120 "Add Play Map button to map editor")]
 * Automatically order blocking units away when trying to deploy an MCV. [[#21016](https://github.com/OpenRA/OpenRA/pull/21016 "Automatically order units away when trying to deploy transform")]
 * Improved AI's pathfinding and target selection logic. [[#20227](https://github.com/OpenRA/OpenRA/pull/20227 "Add helper methods to locate actors that can be reached via a path.")]
 
@@ -21,7 +21,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Added mine layer operations to Turtle AI. [[#20574](https://github.com/OpenRA/OpenRA/pull/20574 "Add MinelayerBotModule"), [#20993](https://github.com/OpenRA/OpenRA/pull/20993 "Moved mine layer bot module to commons and polish"), [#21053](https://github.com/OpenRA/OpenRA/pull/21053 "Fix some basic bug in AI")]
 * Added a 2-3 minute delay until AI builds radar domes to allow it to focus on production. [[#20981](https://github.com/OpenRA/OpenRA/pull/20981 "Delay AI's radar dome by 2-3 minutes")]
 * Added new multiplayer-only map Shuriken Island. [[#20923](https://github.com/OpenRA/OpenRA/pull/20923 "Add Shuriken Island to the RA official map pool")]
-* Fixed Iron Curtain allowing buildings behind it. [#20832](https://github.com/OpenRA/OpenRA/pull/20832)
+* Removed the ability to hide units and structures behind Iron Curtain. [[#20832](https://github.com/OpenRA/OpenRA/pull/20832)]
 * Removed map Haso Ridges. [[#20923](https://github.com/OpenRA/OpenRA/pull/20923 "Add Shuriken Island to the RA official map pool")]
 * Improved Naval AI. [[#21018](https://github.com/OpenRA/OpenRA/pull/21018 "Better Naval AI")]
 
@@ -32,25 +32,25 @@ Allow queueing up scatter and move Nudge to an activity")]
 **Engine and Modding**
 
 * Fixed `ProximityExternalCondition` not updating actors that changed owner after activation. [[#20511](https://github.com/OpenRA/OpenRA/pull/20511 "Fix ProximityExternalCondition ignoring the owner change event")]
-* Fixed `DropPodsPower` pinging the minimap without deploying. [#20806](https://github.com/OpenRA/OpenRA/pull/20806 "Fix Drop Pods")
+* Fixed `DropPodsPower` pinging the minimap without deploying. [[#20806](https://github.com/OpenRA/OpenRA/pull/20806 "Fix Drop Pods")]
 * Added support for using `InstantlyRepairs` via Lua. [[#20980](https://github.com/OpenRA/OpenRA/pull/20980 "Add InstantlyRepairsProperties")]
 * Added support for custom sounds for player leave, join and option change. [[#20050](https://github.com/OpenRA/OpenRA/pull/20050 "Added lobby sounds for leave, join and option change")]
 * Added more code style and quality rules. [[#20957](https://github.com/OpenRA/OpenRA/pull/20957 "Enable Culture Code Quality Rules"), [#21000](https://github.com/OpenRA/OpenRA/pull/21000 "Enforce more code style rules"), [#20996](https://github.com/OpenRA/OpenRA/pull/20996 "Enable Code Quality rule CA1851")]
 * Added new traits `DockClientManager` and `DockHost` taking over functionality from `Harvester` and `Refinery`. [[#20636](https://github.com/OpenRA/OpenRA/pull/20636 "Abstract docking from Refinery & Harvester")]
 * Added a Fluent-based translation system (Part 3). [[#20883](https://github.com/OpenRA/OpenRA/pull/20883 "More chrome string translation preparations"), [#20725](https://github.com/OpenRA/OpenRA/pull/20725 "Extract (transient) text notifications")]
-* Added a `FireWarheads` trait that detonates warheads periodically. [#20808](https://github.com/OpenRA/OpenRA/pull/20808 "Add TS mobile EMP")
-* Added an `Offset` field to `WithVoxelBody`. [#20808](https://github.com/OpenRA/OpenRA/pull/20808 "Add TS mobile EMP")
 * Made Bullet projectile extendable. [[#20931](https://github.com/OpenRA/OpenRA/pull/20931 "Make Bullet projectile extensible")]
 * Fixed not all OpenGL errors getting reported. [[#21014](https://github.com/OpenRA/OpenRA/pull/21014 "Report all OpenGL errors")]
 * Fixed `LockOnInaccuracy` field being ignored on missiles. [[#21040](https://github.com/OpenRA/OpenRA/pull/21040 "Fix the inaccuracy used when lock on in Missile.")]
 * Fixed AI sometimes pausing `UnitBuilderBotModule` when it chooses to build a unit with a `UnitDelay` defined. [[#20892](https://github.com/OpenRA/OpenRA/pull/20892 "Fix bug that AI producion pause when there is too many unit in UnitDelays")]
 * Trait changes:
    * Added `GrantConditionOnDeployWithCharge` trait. [[#20824](https://github.com/OpenRA/OpenRA/pull/20824 "Added manual Saboteur cloaking"), [#21001](https://github.com/OpenRA/OpenRA/pull/21001 "Remove a bogus CanDeploy check from order resolving for charge deploys")]
-   * Added `Locomotor` property for `Husk` Trait. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
+   * Added `FireWarheads` trait that detonates warheads periodically. [[#20808](https://github.com/OpenRA/OpenRA/pull/20808 "Add TS mobile EMP")]
+   * Added `Locomotor` property for `Husk` trait. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
    * Added `AutoCarryCondition` to `AutoCarryall`. [[#20398](https://github.com/OpenRA/OpenRA/pull/20398 "AutoCarryall can receive manual order and auto action can be turn on/off by condition")]
    * Added `ProductionMinCashRequirement` to `UnitBuilderBotModule` and `BaseBuilderBotModuleInfo`. [[#20133](https://github.com/OpenRA/OpenRA/pull/20133 "Improve UnitBuilderBotModule and BaseBuilderBotModule multi-queue performance")]
    * Added `AircraftTargetTypes` to `SquadManagerBotModule`. [[#21053](https://github.com/OpenRA/OpenRA/pull/21053 "Fix some basic bug in AI")]
-   * Made `Cargo` trait conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
-   * Made `Caryall` trait conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
-   * Made `AutoCarryall` trait conditional. [#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")
-   * Moved `ValidRelations` from `Capturable` to `Captures`. [#20261](https://github.com/OpenRA/OpenRA/pull/20261)
+   * Added `Offset` field to `WithVoxelBody`. [[#20808](https://github.com/OpenRA/OpenRA/pull/20808 "Add TS mobile EMP")]
+   * Made `Cargo` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
+   * Made `Caryall` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
+   * Made `AutoCarryall` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
+   * Moved `ValidRelations` from `Capturable` to `Captures`. [[#20261](https://github.com/OpenRA/OpenRA/pull/20261)]
