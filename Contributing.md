@@ -12,13 +12,12 @@ This project adheres to the Contributor Covenant [Code of Conduct](https://githu
 ## **What you need**
 - A GitHub account (this website!)
 - A Git client
-    - The official GitHub client for Windows and Mac is not suited for our workflow. Please do not use it.
+    - Git command line.
+    - The official GitHub client for Windows and Mac [Github Desktop](https://desktop.github.com) is not suited for our workflow. You may need to use in combination to Git command line.
     - [GitKraken](https://www.gitkraken.com/) is a great multi-platform Git client, supporting Windows, Mac, and Linux.
     - Windows only: [Git Extensions](http://gitextensions.github.io/) or [msysgit](http://msysgit.github.io/) work well.
-    - Alternatively, the Git command line is always an option. 
 - C# IDE (if you intend on modifying code)
     - [Visual Studio Code](https://code.visualstudio.com/) is a new multi-platform IDE by Microsoft designed to be a lighter version of Visual Studio. 
-    - [MonoDevelop](http://monodevelop.com/) is a nice IDE for Mono/C# development.
     - Windows only: [Microsoft Visual Studio](https://www.visualstudio.com/) 2013 or above or [SharpDevelop](http://www.icsharpcode.net/OpenSource/SD/Default.aspx)
 
 ## **GitHub account setup**
