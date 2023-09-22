@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed a crash when starting the game on 32-bit Windows. [[#21063](https://github.com/OpenRA/OpenRA/pull/21063 "Bumped Eluant NuGet version")]
 * Fixed `ScriptLobbyDropdown` crashing when its description is undefined. [[#21029](https://github.com/OpenRA/OpenRA/pull/21029 "Fixed empty ScriptLobbyDropdown description crashing the game despite being optional")]
 * Fixed AI not reacting to its units being shelled. [[#21034](https://github.com/OpenRA/OpenRA/pull/21034 "Fix Target.Invalid comparion bug in AutoTarget")]
+* Fixed mobile flak being buildable in some of the missions. [[#21070](https://github.com/OpenRA/OpenRA/pull/21070 "Disable flak truck in Soviet-13, others")]
 * Sped up the ending of mission Sarin Gas 3 and fixed an incomplete translation. [[#20999](https://github.com/OpenRA/OpenRA/pull/20999 "Add text fix, minor polish to Controlled Burn")]
 
 **Playtest 20230808**
