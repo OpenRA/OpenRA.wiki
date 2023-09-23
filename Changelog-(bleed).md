@@ -60,3 +60,7 @@ Allow queueing up scatter and move Nudge to an activity")]
    * Made `Caryall` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
    * Made `AutoCarryall` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
    * Moved `ValidRelations` from `Capturable` to `Captures`. [[#20261](https://github.com/OpenRA/OpenRA/pull/20261)]
+   * Changed resource storage traits. [#20761](https://github.com/OpenRA/OpenRA/pull/20761 "Extract StoresResources from Harvester")
+     * `StoresResources` → `StoresPlayerResources`.
+     * New `StoresResources` takes `Capacity` from `Harvester`.
+     * `WithHarvesterPipsDecoration` → `WithStoresResourcesPipsDecoration`
