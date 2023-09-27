@@ -2,7 +2,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **Upcoming Release**
 -------------------------
-* Added backup ExplicitSequenceFilenames to update rules. [#21026](https://github.com/OpenRA/OpenRA/pull/21026 "Add backup ExplicitSequenceFilenames to update rules")
+* Added backup ExplicitSequenceFilenames to update rules. [[#21026](https://github.com/OpenRA/OpenRA/pull/21026 "Add backup ExplicitSequenceFilenames to update rules")]
+* Added a player vote-kick system ingame. [[#21003](https://github.com/OpenRA/OpenRA/pull/21003 "Add vote kick")]
 * Fixed a bug where `AutoCarryalls` could kidnap a harvester and never let go. [[#21007](https://github.com/OpenRA/OpenRA/pull/21007 "Autocarryall put down unit when destination is cancelled")]
 * Fixed a crash when starting the game on 32-bit Windows. [[#21063](https://github.com/OpenRA/OpenRA/pull/21063 "Bumped Eluant NuGet version")]
 * Fixed `ScriptLobbyDropdown` crashing when its description is undefined. [[#21029](https://github.com/OpenRA/OpenRA/pull/21029 "Fixed empty ScriptLobbyDropdown description crashing the game despite being optional")]
