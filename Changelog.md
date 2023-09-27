@@ -1,6 +1,6 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Upcoming Release**
+**Playtest 20230927**
 -------------------------
 * Added backup ExplicitSequenceFilenames to update rules. [[#21026](https://github.com/OpenRA/OpenRA/pull/21026 "Add backup ExplicitSequenceFilenames to update rules")]
 * Added a player vote-kick system ingame. [[#21003](https://github.com/OpenRA/OpenRA/pull/21003 "Add vote kick")]
