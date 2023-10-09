@@ -46,6 +46,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Fixed `LockOnInaccuracy` field being ignored on missiles. [[#21040](https://github.com/OpenRA/OpenRA/pull/21040 "Fix the inaccuracy used when lock on in Missile.")]
 * Fixed AI sometimes pausing `UnitBuilderBotModule` when it chooses to build a unit with a `UnitDelay` defined. [[#20892](https://github.com/OpenRA/OpenRA/pull/20892 "Fix bug that AI production pause when there are too many units in UnitDelays")]
 * Fixed a crash in `EjectOnDeath` and causing overlaps despite free sub cells. [[#20515](https://github.com/OpenRA/OpenRA/pull/20515)]
+* Fixed `EjectOnDeath` not cancelling actor queued activities. [[#21084](https://github.com/OpenRA/OpenRA/pull/21084 "Callback in Passenger during UnloadCargo before re-adding it to the world")]
 * Fixed building placement position being incorrect on high altitude isometric maps. [[#20835](https://github.com/OpenRA/OpenRA/pull/20835 "Improve CandidateMouseoverCells logic")]
 * Fixed `Armament` not allowing `BurstDelays` of value 0. [#20675](https://github.com/OpenRA/OpenRA/pull/20675 "Fix Armament not working properly with value 0 in BurstDelays")
 * Removed the need for `PlaceholderModelSequence`. Added `VoxelCache` and `ModelRenderer` traits. [#21066](https://github.com/OpenRA/OpenRA/pull/21066)
