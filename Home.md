@@ -29,8 +29,11 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [PC Gaming Wiki](https://pcgamingwiki.com/wiki/OpenRA)
 * [OpenRA Editing Forums](https://ppmforums.com/index.php?f=929) at Project Perfect Mod
 * [OpenRA 1v1 Ladder](http://oraladder.net/)
+* [UptimeRobot](https://stats.uptimerobot.com/zDlwMS84DQ) ![Uptime Robot ratio (7 days)](https://img.shields.io/uptimerobot/ratio/7/m795439870-fa67ad094fa91fe56456034c)
+
 
 ## Guides
+
 * [[Playing the game]] - Learn the basics of gameplay
 * [[Making maps guide|Mapping]]  - Learn how to make maps with easy and advanced settings
 * [[Modding Guide]] - Learn how to make additional mods for the game, beyond RA and C&C
