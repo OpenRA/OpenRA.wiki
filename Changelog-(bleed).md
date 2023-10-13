@@ -25,8 +25,13 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Removed map Haso Ridges. [[#20923](https://github.com/OpenRA/OpenRA/pull/20923 "Add Shuriken Island to the RA official map pool")]
 * Improved Naval AI. [[#21018](https://github.com/OpenRA/OpenRA/pull/21018 "Better Naval AI")]
 
+**Tiberian Dawn**
+
+* Fixed the cargo plane not landing at the top of the airstrip. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
+
 **Dune 2000**
 
+* Made CHAOM space frigate have a delay before and after unloading cargo. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
 * Added temporary cloaking to the Saboteur. [[#20824](https://github.com/OpenRA/OpenRA/pull/20824 "Added manual Saboteur cloaking"), [#21001](https://github.com/OpenRA/OpenRA/pull/21001 "Remove a bogus CanDeploy check from order resolving for charge deploys")]
 
 **Engine and Modding**
@@ -66,6 +71,7 @@ Allow queueing up scatter and move Nudge to an activity")]
    * Made `Caryall` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
    * Made `AutoCarryall` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
    * Moved `ValidRelations` from `Capturable` to `Captures`. [[#20261](https://github.com/OpenRA/OpenRA/pull/20261)]
+   * Added `WaitTickBeforeProduce`, `WaitTickAfterProduce` and `LandOffset` to trait `ProductionAirdrop`. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
    * Changed resource storage traits. [#20761](https://github.com/OpenRA/OpenRA/pull/20761 "Extract StoresResources from Harvester")
      * `StoresResources` → `StoresPlayerResources`.
      * New `StoresResources` takes `Capacity` from `Harvester`.
