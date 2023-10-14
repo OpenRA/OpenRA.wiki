@@ -57,9 +57,8 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Fixed ProductionBar not showing full bar when units without value are produced. [[#21088](https://github.com/OpenRA/OpenRA/pull/21088 "Fix ProductionBar visually glitching for units without value")]
 * Fixed light source being unused in `ModelWidget`. [[#21117](https://github.com/OpenRA/OpenRA/pull/21117 "Several minor fixes to ModelWidget")] 
 * Fixed `AutoCrusher` trying to crush hidden actors. [[#21115](https://github.com/OpenRA/OpenRA/pull/21115 "Make AutoCrusher aware of Cloak and Disguise"), [#21121](https://github.com/OpenRA/OpenRA/pull/21121 "Fix AutoCrusher not working.")]
-* Removed the need for `PlaceholderModelSequence` in mod config. [#21066](https://github.com/OpenRA/OpenRA/pull/21066 "Turn ModelRenderer and VoxelCache into traits")]
+* Removed the need for `PlaceholderModelSequence` in mod config. [[#21066](https://github.com/OpenRA/OpenRA/pull/21066 "Turn ModelRenderer and VoxelCache into traits")]
 * Removed default facing from `ReinforceWithTransport`. [[#21089](https://github.com/OpenRA/OpenRA/pull/21089 "ReinforceWithTransport: no hardcoded land facing")]
-* Updated dependencies. [[#21099](https://github.com/OpenRA/OpenRA/pull/21099 "Update Linguini to 0.6")]
 * Trait changes:
    * Added `GrantConditionOnDeployWithCharge` trait. [[#20824](https://github.com/OpenRA/OpenRA/pull/20824 "Added manual Saboteur cloaking"), [#21001](https://github.com/OpenRA/OpenRA/pull/21001 "Remove a bogus CanDeploy check from order resolving for charge deploys"), [#21090](https://github.com/OpenRA/OpenRA/pull/21090 "GrantConditionOnDeployWithCharge requires no IMove")]
    * Added `FireWarheads` trait that detonates warheads periodically. [[#20808](https://github.com/OpenRA/OpenRA/pull/20808 "Add TS mobile EMP"), [#21096](https://github.com/OpenRA/OpenRA/pull/21096 "Small FireWarheads tweaks")]
@@ -75,7 +74,10 @@ Allow queueing up scatter and move Nudge to an activity")]
    * Made `AutoCrusher` trait conditional. [[#21115](https://github.com/OpenRA/OpenRA/pull/21115 "Make AutoCrusher aware of Cloak and Disguise")]
    * Moved `ValidRelations` from `Capturable` to `Captures`. [[#20261](https://github.com/OpenRA/OpenRA/pull/20261)]
    * Added `WaitTickBeforeProduce`, `WaitTickAfterProduce` and `LandOffset` to trait `ProductionAirdrop`. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
-   * Changed resource storage traits. [#20761](https://github.com/OpenRA/OpenRA/pull/20761 "Extract StoresResources from Harvester")
+   * Changed resource storage traits. [[#20761](https://github.com/OpenRA/OpenRA/pull/20761 "Extract StoresResources from Harvester")]
      * `StoresResources` → `StoresPlayerResources`.
      * New `StoresResources` takes `Capacity` from `Harvester`.
      * `WithHarvesterPipsDecoration` → `WithStoresResourcesPipsDecoration`
+
+**Packaging**
+* Update Linguini to 0.6. [[#21099](https://github.com/OpenRA/OpenRA/pull/21099 "Update Linguini to 0.6")]
