@@ -83,3 +83,6 @@ Allow queueing up scatter and move Nudge to an activity")]
 
 **Packaging**
 * Update Linguini to 0.6. [[#21099](https://github.com/OpenRA/OpenRA/pull/21099 "Update Linguini to 0.6")]
+
+**Utility**
+* Mark deprecated Lua methods. [[#21110](https://github.com/OpenRA/OpenRA/pull/21110 "Added missing deprecation notices to Lua docs")]
