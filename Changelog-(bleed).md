@@ -11,6 +11,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 * Fixed a crash when creating a new server while the map is being updated. [[#19990](https://github.com/OpenRA/OpenRA/pull/19990)]
 * Fixed nudging being unavailable in waypoint mode and missing target line. [[#20493](https://github.com/OpenRA/OpenRA/pull/20493 "
 Allow queueing up scatter and move Nudge to an activity")]
+* Fixed units in transports detecting cloaked units. [[#21128](https://github.com/OpenRA/OpenRA/pull/21128 "DetectCloaked: actor should be in world")]
 * Added crushing to ground based husks. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
 * Added a `Play Map` button to the map editor menu. [[#20120](https://github.com/OpenRA/OpenRA/pull/20120 "Add Play Map button to map editor")]
 * Automatically order blocking units away when trying to deploy an MCV. [[#21016](https://github.com/OpenRA/OpenRA/pull/21016 "Automatically order units away when trying to deploy transform")]
