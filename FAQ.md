@@ -32,7 +32,8 @@ And `graphics.log ` contains this message:
 High - GL Debug API Output: Error - GL_INVALID_OPERATION error generated. Function glPushAttrib is deprecated and not available in preview contexts.
 ```
 
-This is caused by a program injecting legacy OpenGL commands, mostly for overlays like Discord and RivaTuner do. See for more information https://github.com/OpenRA/OpenRA/issues/18047#issuecomment-624905514
+This is caused by a program injecting legacy OpenGL commands, mostly for overlays like Discord and RivaTuner do. See for more information 
+ [#18047](https://github.com/OpenRA/OpenRA/issues/18047#issuecomment-624905514)
 
 #### Legacy GPU with no OpenGL 3 support; `graphics.log` contains this message:
 ```
@@ -41,7 +42,7 @@ System.InvalidOperationException: No supported OpenGL profiles were found.
 The workaround is to add an argument on command line: `OpenRA-*.AppImage Graphics.DisableLegacyGL=False` (first run only, then it gets saved to settings.yaml).
 
 #### Linux: window is not responding
-Try setting the environment variable `GALLIUM_THREAD=0` before launching OpenRA.[Mesa#4847](https://gitlab.freedesktop.org/mesa/mesa/-/issues/4847)
+Try setting the environment variable `GALLIUM_THREAD=0` before launching OpenRA. [Mesa#4847](https://gitlab.freedesktop.org/mesa/mesa/-/issues/4847)
 
 ## How can I connect OpenRA to my forum account?
 You can find an in-depth tutorial [on our forum](https://forum.openra.net/viewtopic.php?f=82&t=20637). If you still need help, feel free to contact us on IRC or open a thread on the forum.
