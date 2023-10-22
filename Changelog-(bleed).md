@@ -85,6 +85,12 @@ Allow queueing up scatter and move Nudge to an activity")]
    * Added `GrantConditionOnClientDock` and `rantConditionOnHostDock` traits. [[#21072](https://github.com/OpenRA/OpenRA/pull/21072 "TS Service Depot: allow sell unit when repairing.")]
    * Moved `ValidRelations` from `Capturable` to `Captures`. [[#20261](https://github.com/OpenRA/OpenRA/pull/20261)]
    * Added `WaitTickBeforeProduce`, `WaitTickAfterProduce` and `LandOffset` to trait `ProductionAirdrop`. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
+   * Replaced palette modifiers with custom fragment shaders [[#21142](https://github.com/OpenRA/OpenRA/pull/21142] "Replace palette modifiers with custom fragment shaders")]
+     * `MenuPaletteEffect` → `MenuPostProcessEffect`.
+     * `ChronoshiftPaletteEffect` → `ChronoshiftPostProcessEffect`.
+     * `FlashPaletteEffect` → `FlashPostProcessEffect`.
+     * `GlobalLightingPaletteEffect` → `TintPostProcessEffect`.
+     * Warhead property `FlashPaletteEffect` → `FlashEffect`.
    * Changed resource storage traits. [[#20761](https://github.com/OpenRA/OpenRA/pull/20761 "Extract StoresResources from Harvester")]
      * `StoresResources` → `StoresPlayerResources`.
      * New `StoresResources` takes `Capacity` from `Harvester`.
