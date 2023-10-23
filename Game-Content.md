@@ -50,7 +50,7 @@ $ sudo snap install openra
 In this case, OpenRA is also sandboxed and can't access the Game CD or .ISO image. This can be resolved with the following command
 
 ```
-$ sudo connect openra:removable-media
+$ sudo snap connect openra:removable-media
 ```
 
 ## Manual installation
