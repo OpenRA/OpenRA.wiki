@@ -100,7 +100,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Check for Halloween :jack_o_lantern: has been replaced by a check against any date. [[#21125](https://github.com/OpenRA/OpenRA/pull/21125)]
 
 **Packaging**
-* Completely deprecated legacy OpenGL. [[#21143](https://github.com/OpenRA/OpenRA/pull/21143 "Remove legacy OpenGL support."), [#21145](https://github.com/OpenRA/OpenRA/pull/21145 "Fix shader type conversion.")]
+* Deprecated OpenGL 2.1 [[#21143](https://github.com/OpenRA/OpenRA/pull/21143 "Remove legacy OpenGL support."), [#21145](https://github.com/OpenRA/OpenRA/pull/21145 "Fix shader type conversion.")]
 * Update Linguini to 0.6. [[#21099](https://github.com/OpenRA/OpenRA/pull/21099 "Update Linguini to 0.6")]
 
 **Utility**
