@@ -77,7 +77,7 @@ Allow queueing up scatter and move Nudge to an activity")]
    * Added `ProductionMinCashRequirement` to `UnitBuilderBotModule` and `BaseBuilderBotModuleInfo`. [[#20133](https://github.com/OpenRA/OpenRA/pull/20133 "Improve UnitBuilderBotModule and BaseBuilderBotModule multi-queue performance")]
    * Added `AircraftTargetTypes` to `SquadManagerBotModule`. [[#21053](https://github.com/OpenRA/OpenRA/pull/21053 "Fix some basic bug in AI")]
    * Added `Offset` field to `WithVoxelBody`. [[#20808](https://github.com/OpenRA/OpenRA/pull/20808 "Add TS mobile EMP")]
-   * Added `VoxelCache` and `ModelRenderer` traits. [[#21066](https://github.com/OpenRA/OpenRA/pull/21066 "Turn ModelRenderer and VoxelCache into traits")\
+   * Added `VoxelCache` and `ModelRenderer` traits. [[#21066](https://github.com/OpenRA/OpenRA/pull/21066 "Turn ModelRenderer and VoxelCache into traits")]
    * Made `Cargo` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
    * Made `Caryall` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
    * Made `AutoCarryall` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
