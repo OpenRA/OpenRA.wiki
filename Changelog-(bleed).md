@@ -77,7 +77,7 @@ Allow queueing up scatter and move Nudge to an activity")]
    * Added `ProductionMinCashRequirement` to `UnitBuilderBotModule` and `BaseBuilderBotModuleInfo`. [[#20133](https://github.com/OpenRA/OpenRA/pull/20133 "Improve UnitBuilderBotModule and BaseBuilderBotModule multi-queue performance")]
    * Added `AircraftTargetTypes` to `SquadManagerBotModule`. [[#21053](https://github.com/OpenRA/OpenRA/pull/21053 "Fix some basic bug in AI")]
    * Added `Offset` field to `WithVoxelBody`. [[#20808](https://github.com/OpenRA/OpenRA/pull/20808 "Add TS mobile EMP")]
-   * Added `VoxelCache` and `ModelRenderer` traits. [#21066](https://github.com/OpenRA/OpenRA/pull/21066 "Turn ModelRenderer and VoxelCache into traits")
+   * Added `VoxelCache` and `ModelRenderer` traits. [[#21066](https://github.com/OpenRA/OpenRA/pull/21066 "Turn ModelRenderer and VoxelCache into traits")\
    * Made `Cargo` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
    * Made `Caryall` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
    * Made `AutoCarryall` trait conditional. [[#20534](https://github.com/OpenRA/OpenRA/pull/20534 "Made both Cargo and Carryall conditional")]
@@ -85,7 +85,7 @@ Allow queueing up scatter and move Nudge to an activity")]
    * Added `GrantConditionOnClientDock` and `rantConditionOnHostDock` traits. [[#21072](https://github.com/OpenRA/OpenRA/pull/21072 "TS Service Depot: allow sell unit when repairing.")]
    * Moved `ValidRelations` from `Capturable` to `Captures`. [[#20261](https://github.com/OpenRA/OpenRA/pull/20261)]
    * Added `WaitTickBeforeProduce`, `WaitTickAfterProduce` and `LandOffset` to trait `ProductionAirdrop`. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
-   * Replaced palette modifiers with custom fragment shaders [[#21142](https://github.com/OpenRA/OpenRA/pull/21142 "Replace palette modifiers with custom fragment shaders"), [#21145](https://github.com/OpenRA/OpenRA/pull/21145 "Fix shader type conversion.")]
+   * Replaced palette modifiers with custom fragment shaders [[#21142](https://github.com/OpenRA/OpenRA/pull/21142 "Replace palette modifiers with custom fragment shaders")]
      * `MenuPaletteEffect` → `MenuPostProcessEffect`.
      * `ChronoshiftPaletteEffect` → `ChronoshiftPostProcessEffect`.
      * `FlashPaletteEffect` → `FlashPostProcessEffect`.
@@ -100,7 +100,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Check for Halloween :jack_o_lantern: has been replaced by a check against any date. [[#21125](https://github.com/OpenRA/OpenRA/pull/21125)]
 
 **Packaging**
-* Deprecated legacy GLSL (OpenGL). [[#21143](https://github.com/OpenRA/OpenRA/pull/21143 "Remove legacy OpenGL support.")]
+* Completely deprecated legacy OpenGL. [[#21143](https://github.com/OpenRA/OpenRA/pull/21143 "Remove legacy OpenGL support."), [#21145](https://github.com/OpenRA/OpenRA/pull/21145 "Fix shader type conversion.")]
 * Update Linguini to 0.6. [[#21099](https://github.com/OpenRA/OpenRA/pull/21099 "Update Linguini to 0.6")]
 
 **Utility**
