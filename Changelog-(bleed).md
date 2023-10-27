@@ -25,6 +25,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Removed the ability to hide units and structures behind Iron Curtain. [[#20832](https://github.com/OpenRA/OpenRA/pull/20832)]
 * Removed map Haso Ridges. [[#20923](https://github.com/OpenRA/OpenRA/pull/20923 "Add Shuriken Island to the RA official map pool")]
 * Improved Naval AI. [[#21018](https://github.com/OpenRA/OpenRA/pull/21018 "Better Naval AI")]
+* Added a proper chrono vortex effect when a construction yard is chronoshifted. [[#21148](https://github.com/OpenRA/OpenRA/pull/21148 "Render Chrono Vortex using a shader effect")]
 
 **Tiberian Dawn**
 
