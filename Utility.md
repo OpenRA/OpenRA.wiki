@@ -1,5 +1,7 @@
 # How to use OpenRA Utility
 
+The utility contains a set of console-run tools and is included inside every release.
+
 ## Windows
 Navigate to your OpenRA directory, press <kbd>⇧</kbd> and right-click: choose _Open PowerShell window_ here. Type in `.\OpenRA.Utility.exe` to see a help screen.
 
