@@ -30,6 +30,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 **Tiberian Dawn**
 
 * Fixed the cargo plane not landing at the top of the airstrip. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
+* Polished ingame info menu's. [[#21168](https://github.com/OpenRA/OpenRA/pull/21168 "Fix margins of TD ingame menu panels.")]
 
 **Dune 2000**
 
