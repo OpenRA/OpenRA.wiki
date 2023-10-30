@@ -16,6 +16,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Added a `Play Map` button to the map editor menu. [[#20120](https://github.com/OpenRA/OpenRA/pull/20120 "Add Play Map button to map editor")]
 * Automatically order blocking units away when trying to deploy an MCV. [[#21016](https://github.com/OpenRA/OpenRA/pull/21016 "Automatically order units away when trying to deploy transform")]
 * Improved AI's pathfinding and target selection logic. [[#20227](https://github.com/OpenRA/OpenRA/pull/20227 "Add helper methods to locate actors that can be reached via a path."), [#20228](https://github.com/OpenRA/OpenRA/pull/20228 "Improve AI squad pathing and regrouping behavior."), [#21071](https://github.com/OpenRA/OpenRA/pull/21071 "Fix units considering terrain when entering other actors")]
+* Increased the sound source pool size to the maximum. [[#21174](https://github.com/OpenRA/OpenRA/pull/21174 "Increase sound source pool size to the maximum")]
 
 **Red Alert**
 
