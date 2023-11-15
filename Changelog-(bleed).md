@@ -33,6 +33,8 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Removed map Haso Ridges. [[#20923](https://github.com/OpenRA/OpenRA/pull/20923 "Add Shuriken Island to the RA official map pool")]
 * Improved Naval AI. [[#21018](https://github.com/OpenRA/OpenRA/pull/21018 "Better Naval AI")]
 * Added a proper chrono vortex effect when a construction yard is chronoshifted. [[#21148](https://github.com/OpenRA/OpenRA/pull/21148 "Render Chrono Vortex using a shader effect")]
+* Fixed technicians not being able to fire from a pillbox. [[#20538](https://github.com/OpenRA/OpenRA/pull/20538 "Add the ability for technician and rocket soldier to fire from a pillbox")]
+* Fixed rocket soldiers not being able to fire at aircraft from a pillbox. [[#20538](https://github.com/OpenRA/OpenRA/pull/20538 "Add the ability for technician and rocket soldier to fire from a pillbox")]
 
 **Tiberian Dawn**
 
