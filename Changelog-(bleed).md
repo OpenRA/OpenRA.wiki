@@ -110,6 +110,7 @@ Allow queueing up scatter and move Nudge to an activity")]
      * `FlashPaletteEffect` → `FlashPostProcessEffect`.
      * `GlobalLightingPaletteEffect` → `TintPostProcessEffect`.
      * Warhead property `FlashPaletteEffect` → `FlashEffect`.
+   * Removed d2k palettes `D2kFogPalette` and `PaletteFromScaledPalette`. [[#21210](https://github.com/OpenRA/OpenRA/pull/21210 "Simplify and polish D2k effects/palettes.")]
    * Changed resource storage traits. [[#20761](https://github.com/OpenRA/OpenRA/pull/20761 "Extract StoresResources from Harvester")]
      * `StoresResources` → `StoresPlayerResources`.
      * New `StoresResources` takes `Capacity` from `Harvester`.
