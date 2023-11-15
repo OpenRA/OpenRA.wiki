@@ -48,6 +48,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Fixed an oversight in the script of Harkonnen 09a. [[#21177](https://github.com/OpenRA/OpenRA/pull/21177 "Fix set of buildings of AtreidesSmall2Base in harkonnen09a.lua")]
 * Made CHAOM space frigate have a delay before and after unloading cargo. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
 * Added temporary cloaking to the Saboteur. [[#20824](https://github.com/OpenRA/OpenRA/pull/20824 "Added manual Saboteur cloaking"), [#21001](https://github.com/OpenRA/OpenRA/pull/21001 "Remove a bogus CanDeploy check from order resolving for charge deploys")]
+* Polished effects & palettes. [[#21210](https://github.com/OpenRA/OpenRA/pull/21210 "Simplify and polish D2k effects/palettes.")]
 
 **Engine and Modding**
 
