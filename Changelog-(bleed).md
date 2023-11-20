@@ -126,5 +126,8 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Updated Linguini to 0.6. [[#21099](https://github.com/OpenRA/OpenRA/pull/21099 "Update Linguini to 0.6")]
 * Updated DiscordRichPresence to 1.2.1.24 [[#21100](https://github.com/OpenRA/OpenRA/pull/21100 "Update DiscordRichPresence to version 1.2.1.24")]
 
+**Documentation**
+* Automated updates for our [documentation website](https://docs.openra.net/en/release/). [[#21130](https://github.com/OpenRA/OpenRA/pull/21130 "Automate documentation website updates")]
+
 **Utility**
 * Mark deprecated Lua methods. [[#21110](https://github.com/OpenRA/OpenRA/pull/21110 "Added missing deprecation notices to Lua docs")]
