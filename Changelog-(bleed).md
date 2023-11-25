@@ -132,3 +132,4 @@ Allow queueing up scatter and move Nudge to an activity")]
 
 **Utility**
 * Mark deprecated Lua methods. [[#21110](https://github.com/OpenRA/OpenRA/pull/21110 "Added missing deprecation notices to Lua docs")]
+* Add a command to extract strings from rules for localisation. [[#21204](https://github.com/OpenRA/OpenRA/pull/21204 "Add a utility command for extracting translation from rules and localise unit names / descriptions / encyclopedia")]
