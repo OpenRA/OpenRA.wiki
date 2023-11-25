@@ -72,6 +72,8 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Added translation support for YAML defined chrome UI. [[#21134](https://github.com/OpenRA/OpenRA/pull/21134 "Extract chrome strings"), [#21171](https://github.com/OpenRA/OpenRA/pull/21171 "Fix lobby faction tooltip rendering.")]
 * Added support for loading sprites with pre-multiplied alpha. [[#21160](https://github.com/OpenRA/OpenRA/pull/21160 "Support loading sprites with pre-multiplied alpha.")]
 * Added support for changing the `ZOffset` of the actor preview of `ActorPreviewPlaceBuildingPreview`. [[#21159](https://github.com/OpenRA/OpenRA/pull/21159 "Allow changing ZOffset of renderables in ActorPreviewPlaceBuildingPreview #21159")]
+* Added support for indexed PNG bit depths 1, 2 and 4. [[#21138](https://github.com/OpenRA/OpenRA/pull/21138 "
+Support more indexed PNGs and compress PNGs")]
 * Made Bullet projectile extendable. [[#20931](https://github.com/OpenRA/OpenRA/pull/20931 "Make Bullet projectile extensible")]
 * Fixed not all OpenGL errors getting reported. [[#21014](https://github.com/OpenRA/OpenRA/pull/21014 "Report all OpenGL errors")]
 * Fixed `LockOnInaccuracy` field being ignored on missiles. [[#21040](https://github.com/OpenRA/OpenRA/pull/21040 "Fix the inaccuracy used when lock on in Missile.")]
@@ -133,3 +135,5 @@ Allow queueing up scatter and move Nudge to an activity")]
 **Utility**
 * Mark deprecated Lua methods. [[#21110](https://github.com/OpenRA/OpenRA/pull/21110 "Added missing deprecation notices to Lua docs")]
 * Add a command to extract strings from rules for localisation. [[#21204](https://github.com/OpenRA/OpenRA/pull/21204 "Add a utility command for extracting translation from rules and localise unit names / descriptions / encyclopedia")]
+` Add a utility command to update, unpack, repack `.oramap` files. [[#21138](https://github.com/OpenRA/OpenRA/pull/21138 "
+Support more indexed PNGs and compress PNGs")]
