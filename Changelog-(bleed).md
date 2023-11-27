@@ -134,6 +134,5 @@ Support more indexed PNGs and compress PNGs")]
 
 **Utility**
 * Mark deprecated Lua methods. [[#21110](https://github.com/OpenRA/OpenRA/pull/21110 "Added missing deprecation notices to Lua docs")]
-* Add a command to extract strings from rules for localisation. [[#21204](https://github.com/OpenRA/OpenRA/pull/21204 "Add a utility command for extracting translation from rules and localise unit names / descriptions / encyclopedia")]
-` Add a utility command to update, unpack, repack `.oramap` files. [[#21138](https://github.com/OpenRA/OpenRA/pull/21138 "
-Support more indexed PNGs and compress PNGs")]
+* Add a command to extract strings from rules for localisation. [[#21204](https://github.com/OpenRA/OpenRA/pull/21204 "Add a utility command for extracting translation from rules and localise unit names / descriptions / encyclopedia")] 
+* Add a utility command to update, unpack, repack `.oramap` files. [[#21138](https://github.com/OpenRA/OpenRA/pull/21138 "Support more indexed PNGs and compress PNGs."), [#21231](https://github.com/OpenRA/OpenRA/pull/21231 "Fix a compiler warning in MapCommand.cs")]
