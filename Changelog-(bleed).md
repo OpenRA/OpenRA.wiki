@@ -125,6 +125,11 @@ Support more indexed PNGs and compress PNGs")]
      * `StoresResources` → `StoresPlayerResources`.
      * New `StoresResources` takes `Capacity` from `Harvester`.
      * `WithHarvesterPipsDecoration` → `WithStoresResourcesPipsDecoration`
+   * Added color shift palettes. [[#21238](https://github.com/OpenRA/OpenRA/pull/21238 "Move ColorShift traits into the main repo.")]
+     * Added `ColorPickerColorShift`
+     * Added `FixedColorShift`
+     * Added `FixedPlayerColorShift`
+     * Added `PlayerColorShift`
 
 **Lua**
 * Check for Halloween :jack_o_lantern: has been replaced by a check against any date. [[#21125](https://github.com/OpenRA/OpenRA/pull/21125)]
