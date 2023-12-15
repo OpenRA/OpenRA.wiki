@@ -137,6 +137,10 @@ Support more indexed PNGs and compress PNGs")]
      * Added `CloakedAlpha` property.
      * Added `CloakedColor` property.
      * `Palette` property was renamed to `CloakedPalette` and is null by default.
+   * Made `WeatherOverlay` conditional. [[#21182](https://github.com/OpenRA/OpenRA/pull/21182 "Allow WeatherOverlay fade in/out when enabled/disabled")]
+     * Added property `FadeOutTicks`
+     * Added property `FadeInTicks`
+     * Added property `InitialParticlePercentage`
 
 **Lua**
 * Check for Halloween :jack_o_lantern: has been replaced by a check against any date. [[#21125](https://github.com/OpenRA/OpenRA/pull/21125)]
