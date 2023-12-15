@@ -161,6 +161,6 @@ Support more indexed PNGs and compress PNGs")]
 
 **Utility**
 * Mark deprecated Lua methods. [[#21110](https://github.com/OpenRA/OpenRA/pull/21110 "Added missing deprecation notices to Lua docs")]
-* Added a command to extract strings from rules for localisation. [[#21204](https://github.com/OpenRA/OpenRA/pull/21204 "Add a utility command for extracting translation from rules and localise unit names / descriptions / encyclopedia")] 
+* Added a command to extract strings from rules for localisation. [[#21204](https://github.com/OpenRA/OpenRA/pull/21204 "Add a utility command for extracting translation from rules and localise unit names / descriptions / encyclopedia"), [#21241](https://github.com/OpenRA/OpenRA/pull/21241 "Add Translation to TooltipDescription")] 
 * Added a utility command to update, unpack, repack `.oramap` files. [[#21138](https://github.com/OpenRA/OpenRA/pull/21138 "Support more indexed PNGs and compress PNGs."), [#21231](https://github.com/OpenRA/OpenRA/pull/21231 "Fix a compiler warning in MapCommand.cs")]
 * Added a lint test that checks for matching actor and lua script names. [[#21251](https://github.com/OpenRA/OpenRA/pull/21251 "Rename the Radar Dome in Soviets08a to avoid a crash")]
