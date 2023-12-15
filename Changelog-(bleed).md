@@ -48,8 +48,8 @@ Allow queueing up scatter and move Nudge to an activity")]
 **Dune 2000**
 
 * Fixed smoke still rendering when a unit was picked up by carryall. [[#21131](https://github.com/OpenRA/OpenRA/pull/21131 "Those trait should work only when in world as well")]
+* Fixed Devastator weapon missing area of effect. [[#21222](https://github.com/OpenRA/OpenRA/pull/21222 "Fix Devastator AoE")]
 * Fixed an oversight in the script of Harkonnen 09a. [[#21177](https://github.com/OpenRA/OpenRA/pull/21177 "Fix set of buildings of AtreidesSmall2Base in harkonnen09a.lua")]
-* Fixed Devastator weapon missing area of effect. [[#21222](https://github.com/OpenRA/OpenRA/pull/21222)]
 * Fixed Harkonnen02a and Harkonnen02b missing primary objectives. [[#21245](https://github.com/OpenRA/OpenRA/pull/21245 "Fix D2k objectives, alerts in Ha2, Or4, At5")]
 * Polished up objectives in Ordos04 and Atreides05. [[#21245](https://github.com/OpenRA/OpenRA/pull/21245 "Fix D2k objectives, alerts in Ha2, Or4, At5")]
 * Made CHAOM space frigate have a delay before and after unloading cargo. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
