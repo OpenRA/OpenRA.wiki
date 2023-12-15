@@ -122,7 +122,7 @@ Support more indexed PNGs and compress PNGs")]
    * Added `GrantConditionOnClientDock` and `rantConditionOnHostDock` traits. [[#21072](https://github.com/OpenRA/OpenRA/pull/21072 "TS Service Depot: allow sell unit when repairing.")]
    * Moved `ValidRelations` from `Capturable` to `Captures`. [[#20261](https://github.com/OpenRA/OpenRA/pull/20261)]
    * Added `WaitTickBeforeProduce`, `WaitTickAfterProduce` and `LandOffset` to trait `ProductionAirdrop`. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
-   * Replaced palette modifiers with custom fragment shaders [[#21142](https://github.com/OpenRA/OpenRA/pull/21142 "Replace palette modifiers with custom fragment shaders"), [#21153](https://github.com/OpenRA/OpenRA/pull/21153 "Fix IRenderPostProcessPass texture unit binding. #21153")]
+   * Replaced palette modifiers with custom fragment shaders [[#21142](https://github.com/OpenRA/OpenRA/pull/21142 "Replace palette modifiers with custom fragment shaders"), [#21153](https://github.com/OpenRA/OpenRA/pull/21153 "Fix IRenderPostProcessPass texture unit binding. #21153"), [#21237](https://github.com/OpenRA/OpenRA/pull/21237 "Introduce Renderer.SwapWorldBuffer and Renderer.CloneWorldBuffer.")]
      * `MenuPaletteEffect` → `MenuPostProcessEffect`.
      * `ChronoshiftPaletteEffect` → `ChronoshiftPostProcessEffect`.
      * `FlashPaletteEffect` → `FlashPostProcessEffect`.
