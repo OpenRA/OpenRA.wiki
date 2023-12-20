@@ -1,3 +1,12 @@
+**[RA - October-December 2023, 1v1 Red Alert Global League (RAGL) Season 15](https://forum.openra.net/viewtopic.php?f=85&t=21794)**
+* Support: TTTPPP, milkman, .1, anjew
+* Versions: playtest-20230927, release-20231010
+* Maps: [Bossman [RAGL-15]](https://resource.openra.net/maps/54538/), [Cow Level [RAGL-15]](https://resource.openra.net/maps/54539/), [Dover [RAGL-15]](https://resource.openra.net/maps/54540/), [Glittering Gully [RAGL-15]](https://resource.openra.net/maps/54541/), [Overlook [RAGL-15]](https://resource.openra.net/maps/54542/), [Paranoia [RAGL-15]](https://resource.openra.net/maps/54543/), [Pleasant Plains [RAGL-15]](https://resource.openra.net/maps/54544/), [Scorched Earth II [RAGL-15]](https://resource.openra.net/maps/54545/), [Snap [RAGL-15]](https://resource.openra.net/maps/54546/), [Tank Trap [RAGL-15]](https://resource.openra.net/maps/54547/), [Timian v2 [RAGL-15]](https://resource.openra.net/maps/54565/), [Westworld [RAGL-15]](https://resource.openra.net/maps/54549/)
+* Casts: FiveAces ([YouTube](https://www.youtube.com/user/CovertFlobert/videos)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001)), milkman ([Twitch](https://www.twitch.tv/mm_openra)), Blackened ([YouTube](https://www.youtube.com/@Blackeneds_Barracks/videos), [Twitch](https://www.twitch.tv/blackenedra)), Dying Fetux ([Twitch](https://www.twitch.tv/dying_fetus_ora))
+* Players: 24
+* Prizes: TBD
+* ![master](http://i.imgur.com/P1sxEnN.png) ![fi](https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Flag_of_Finland.svg/16px-Flag_of_Finland.svg.png) Kav
+
 **[RA - May-July 2023, 1v1 Red Alert Global League (RAGL) Season 14](https://forum.openra.net/viewtopic.php?f=85&t=21739)**
 * Support: TTTPPP, milkman, .1, anjew
 * Versions: release-20230225
