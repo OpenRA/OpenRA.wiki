@@ -38,12 +38,14 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Improved Naval AI. [[#21018](https://github.com/OpenRA/OpenRA/pull/21018 "Better Naval AI")]
 * Added a proper chrono vortex effect when a construction yard is chronoshifted. [[#21148](https://github.com/OpenRA/OpenRA/pull/21148 "Render Chrono Vortex using a shader effect")]
 * Added a flash after medic or mechanic repairs a unit. [[#21269](https://github.com/OpenRA/OpenRA/pull/21269 "implements flashing on healing units")]
+* Added offsets to smudge smoke and fires. 🔥 [[#21272](https://github.com/OpenRA/OpenRA/pull/21272 "Add support for custom smudge smoke offset and add flame spawns to RA/TD - continued")]
 * Fixed technicians not being able to fire from a pillbox. [[#20538](https://github.com/OpenRA/OpenRA/pull/20538 "Add the ability for technician and rocket soldier to fire from a pillbox")]
 * Fixed rocket soldiers not being able to fire at aircraft from a pillbox. [[#20538](https://github.com/OpenRA/OpenRA/pull/20538 "Add the ability for technician and rocket soldier to fire from a pillbox")]
 * Removed a wrong difficulty definition from `Evacuation` and adjusted its AI bomber attacks. [[#21244](https://github.com/OpenRA/OpenRA/pull/21244 "Change bombers, remove Hard from Evacuation")]
 
 **Tiberian Dawn**
 
+* Added offsets to smudge smoke and fires. 🔥 [[#21272](https://github.com/OpenRA/OpenRA/pull/21272 "Add support for custom smudge smoke offset and add flame spawns to RA/TD - continued")]
 * Fixed the cargo plane not landing at the top of the airstrip. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
 * Polished ingame info menu's. [[#21168](https://github.com/OpenRA/OpenRA/pull/21168 "Fix margins of TD ingame menu panels.")]
 
