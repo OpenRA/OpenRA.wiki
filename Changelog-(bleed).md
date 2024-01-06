@@ -51,7 +51,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 
 **Dune 2000**
 
-* Use higher colour depth R16 sprites in D2k (instead of R8). [[#21240](https://github.com/OpenRA/OpenRA/pull/21240 "Use higher colour depth R16 sprites in D2k.")]
+* Use higher colour depth R16 sprites in D2k (instead of R8). [[#21240](https://github.com/OpenRA/OpenRA/pull/21240 "Use higher colour depth R16 sprites in D2k."), [#21258](https://github.com/OpenRA/OpenRA/pull/21258 "Replace D2k 8-bit custom tiles with 16-bit equivalents")]
 * Fixed smoke still rendering when a unit was picked up by carryall. [[#21131](https://github.com/OpenRA/OpenRA/pull/21131 "Those trait should work only when in world as well")]
 * Fixed Devastator weapon missing area of effect. [[#21222](https://github.com/OpenRA/OpenRA/pull/21222 "Fix Devastator AoE")]
 * Fixed an oversight in the script of Harkonnen 09a. [[#21177](https://github.com/OpenRA/OpenRA/pull/21177 "Fix set of buildings of AtreidesSmall2Base in harkonnen09a.lua")]
