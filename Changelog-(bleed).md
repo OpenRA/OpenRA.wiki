@@ -31,7 +31,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 
 * Added mine layer operations to Turtle AI. [[#20574](https://github.com/OpenRA/OpenRA/pull/20574 "Add MinelayerBotModule"), [#20993](https://github.com/OpenRA/OpenRA/pull/20993 "Moved mine layer bot module to commons and polish"), [#21053](https://github.com/OpenRA/OpenRA/pull/21053 "Fix some basic bug in AI")]
 * Added a 2-3 minute delay until AI builds radar domes to allow it to focus on production. [[#20981](https://github.com/OpenRA/OpenRA/pull/20981 "Delay AI's radar dome by 2-3 minutes")]
-* Fixed a crash in Soviet08a. [[#21251](https://github.com/OpenRA/OpenRA/pull/21251 "Rename the Radar Dome in Soviets08a to avoid a crash")]
+* Fixed crashes in Soviets08a, Soviets11a and Soviets11b. [[#21251](https://github.com/OpenRA/OpenRA/pull/21251 "Rename the Radar Dome in Soviets08a to avoid a crash"), [#21246](https://github.com/OpenRA/OpenRA/pull/21246 "Add IsDead/aircraft checks to Soviet 11")]
 * Added new multiplayer-only map Shuriken Island. [[#20923](https://github.com/OpenRA/OpenRA/pull/20923 "Add Shuriken Island to the RA official map pool")]
 * Removed the ability to hide units and structures behind Iron Curtain. [[#20832](https://github.com/OpenRA/OpenRA/pull/20832)]
 * Removed map Haos Ridges. [[#20923](https://github.com/OpenRA/OpenRA/pull/20923 "Add Shuriken Island to the RA official map pool")]
