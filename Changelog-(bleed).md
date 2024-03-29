@@ -49,6 +49,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Added offsets to smudge smoke and fires. 🔥 [[#21272](https://github.com/OpenRA/OpenRA/pull/21272 "Add support for custom smudge smoke offset and add flame spawns to RA/TD - continued"), [#21292](https://github.com/OpenRA/OpenRA/pull/21292 " Fix smudges incorrectly generating on slopes")]
 * Fixed technicians not being able to fire from a pillbox. [[#20538](https://github.com/OpenRA/OpenRA/pull/20538 "Add the ability for technician and rocket soldier to fire from a pillbox")]
 * Fixed rocket soldiers not being able to fire at aircraft from a pillbox. [[#20538](https://github.com/OpenRA/OpenRA/pull/20538 "Add the ability for technician and rocket soldier to fire from a pillbox")]
+* Fixed map import utility command mixing up barbed and wooden fences. [[#21373](https://github.com/OpenRA/OpenRA/pull/21373 "Fix RA+CnC map import of BARB/FENC")]
 * Removed a wrong difficulty definition from `Evacuation` and adjusted its AI bomber attacks. [[#21244](https://github.com/OpenRA/OpenRA/pull/21244 "Change bombers, remove Hard from Evacuation")]
 * Polished spy disguise targeting. [[#21277](https://github.com/OpenRA/OpenRA/pull/21277 "Don't allow to unspy a spy")]
 
@@ -58,6 +59,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Fixed the cargo plane not landing at the top of the airstrip. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
 * Polished ingame info menu's. [[#21168](https://github.com/OpenRA/OpenRA/pull/21168 "Fix margins of TD ingame menu panels.")]
 * Fixed infantry in landing craft exiting in a different order than they appear. [[#21362](https://github.com/OpenRA/OpenRA/pull/21362 "Correct landing craft passenger subcells")]
+* Fixed map import utility command mixing up barbed and wooden fences. [[#21373](https://github.com/OpenRA/OpenRA/pull/21373 "Fix RA+CnC map import of BARB/FENC")]
 
 **Dune 2000**
 
