@@ -75,6 +75,7 @@ Singleplayer missions should include a custom map preview by including a 360 x 2
 * [[Creating a new unit]]
 * [[Map Options]]
 * [[Map scripting]]
+* [[Mapping-modding-Ideas]]
  - [[Custom Paradrops on a Map]]
  - [[Triggers]]
  - [[Setting a patrol]]
