@@ -12,6 +12,7 @@ Table of content:
 - [Is that legal?](#is-that-legal)
 - [This is not true to the original!](#this-is-not-true-to-the-original)
 - [Some hotkeys do not work under Linux!](#some-hotkeys-do-not-work-under-linux)
+- [Is there a color-blind mode?](#is-there-a-color-blind-mode)
 
 ## My game just crashed!
 We're sorry to hear that. Please have a look at the crash logs to collect the basic information we need to help you. Depending on your operating system, this will be in a different location:
@@ -98,12 +99,21 @@ If you want the true legacy experience, visit our friends at [Play Red Alert 1 O
 
 There is also [Vanilla-Conquer](https://github.com/TheAssemblyArmada/Vanilla-Conquer/), a project which provides clean, cross-platform builds of the C&C Remastered Collection and the standalone legacy games. It uses C++ and SDL.
 
-There is also [D2k+](https://d2kplus.com/), a website dedicated to Dune 2000 modding and reverse engineering. Without their help the d2k mod in OpenRA would not be possible. They also offer patches and tutorials on how to play the original on modern computers.
+There is also [D2k+](https://d2kplus.com/), a website dedicated to Dune 2000 modding and reverse engineering. Without their help, the d2k mod in OpenRA would not be possible. They also offer patches and tutorials on how to play the original on modern computers.
 
 ## Some hotkeys do not work under Linux!
 OpenRA uses among others the <kbd>ALT</kbd> key for some hotkeys. This can conflict with system-defined key bindings for several window managers. You can either change the hotkey configuration in the game settings, or change your system settings:
 
-- Gnome: You can use the GnomeTweakTool to modify the default window action key. Open the tool and go to "Windows -> Window Action Key" and set it to "Super" or disable it.
-- Cinnamon: Go to "Windows -> Behavior -> Special key to move and resize windows". After setting that to "Disabled" the <kbd>ALT</kbd> key should work properly in OpenRA.
+- Gnome: You can use the GnomeTweakTool to modify the default window action key. Open the tool and go to `Windows → Window Action Key` and set it to `Super` or disable it.
+- Cinnamon: Go to `Windows → Behavior → Special key to move and resize windows`. After setting that to "Disabled" the <kbd>ALT</kbd> key should work properly in OpenRA.
 - KDE: Open the "System Settings" and go to "Window Management > Window Behavior > Window Actions tab". In the "Inner Window, Tilebar and..." panel, set the modifier key to Meta to disable window effect when holding down <kbd>ALT</kbd>.
 - OpenBox: Users reported that this StackOverflow [answer](https://stackoverflow.com/a/29200453) has helped them.
+
+## Is there a color-blind mode?
+You can go to `Settings → Display` and enable `Player Relationship Colors` to override player colors. The colors can be customized in `mods/common/metrics.yaml` to a blue vs. red with orange self scheme with 
+```MiniYAML
+	PlayerStanceColorAllies: 0000FF
+	PlayerStanceColorEnemies: FF0000
+	PlayerStanceColorNeutrals: FFFFFF
+	PlayerStanceColorSelf: FF8800
+```
