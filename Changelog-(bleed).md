@@ -84,6 +84,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Polished effects & palettes. [[#21210](https://github.com/OpenRA/OpenRA/pull/21210 "Simplify and polish D2k effects/palettes.")]
 * Polished the AI behaviour. [[#21226](https://github.com/OpenRA/OpenRA/pull/21226 "Minor adjustments for D2k AI")]
 * Added a 6 minute delay before the Shai Hulud spawns. 3.3 minutes for singleplayer. [[#21227](https://github.com/OpenRA/OpenRA/pull/21227 "Add initial delay for ActorSpawnManager")]
+* Added husks for Sonic tank, Missile tank, Deviator. Use a brighter overlay. Added shrapnels to tank explosions. [[#21307](https://github.com/OpenRA/OpenRA/pull/21307)]
 
 **Engine and Modding**
 
