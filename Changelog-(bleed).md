@@ -165,6 +165,7 @@ Support more indexed PNGs and compress PNGs")]
    * Added `MaxSmokeOffsetDistance` to `SmudgeLayer`. [[#21272](https://github.com/OpenRA/OpenRA/pull/21272 "Add support for custom smudge smoke offset and add flame spawns to RA/TD - continued"), [#21292](https://github.com/OpenRA/OpenRA/pull/21292 " Fix smudges incorrectly generating on slopes")]
    * Moved `ValidRelations` from `Capturable` to `Captures`. [[#20261](https://github.com/OpenRA/OpenRA/pull/20261)]
    * Added `WaitTickBeforeProduce`, `WaitTickAfterProduce` and `LandOffset` to trait `ProductionAirdrop`. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
+   * Changed default value of `BlockedCursor` property of `SpawnActorPower` and `GrantExternalConditionPower` traits. [[#21402](https://github.com/OpenRA/OpenRA/pull/21402 "Avoid redundant and hard-coded support power cursors")]
    * Replaced palette modifiers with custom fragment shaders [[#21142](https://github.com/OpenRA/OpenRA/pull/21142 "Replace palette modifiers with custom fragment shaders"), [#21153](https://github.com/OpenRA/OpenRA/pull/21153 "Fix IRenderPostProcessPass texture unit binding. #21153"), [#21237](https://github.com/OpenRA/OpenRA/pull/21237 "Introduce Renderer.SwapWorldBuffer and Renderer.CloneWorldBuffer."), [#21331](https://github.com/OpenRA/OpenRA/pull/21331 "Renderer: Dispose worldBuffer only when it was initialized.")]
      * `MenuPaletteEffect` → `MenuPostProcessEffect`.
      * `ChronoshiftPaletteEffect` → `ChronoshiftPostProcessEffect`.
