@@ -33,9 +33,9 @@ World:
 		ShortGameCheckboxEnabled: true
 		TechLevel: unrestricted # possible values: infantryonly, low, medium, nosuperweapons, unrestricted
 		GameSpeed: default # possible values: slowest, slower, default, fast, faster, fastest
-	MPStartLocations:
+	MapStartingLocations:
 		SeparateTeamSpawnsCheckboxEnabled: true
-	SpawnMPUnits:
+	SpawnStartingUnits:
 		StartingUnitsClass: none # possible values: none, light, heavy
 	TimeLimitManager:
 		TimeLimitLocked: true
