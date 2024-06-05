@@ -177,3 +177,6 @@ competitive players.
 - As soon as the second harvester is fresh out of the WF, the SD should also be
   ready for placement at 03:40. After placing it build an MCV (it should be
   ready at 04:20) and unlimited medium/heavy tanks.
+
+Kaution has made a useful [tutorial](https://youtu.be/XLyufo_VK9o) on this
+build.
