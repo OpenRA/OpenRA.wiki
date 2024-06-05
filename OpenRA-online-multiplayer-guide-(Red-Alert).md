@@ -107,4 +107,21 @@ patches: every tick spent travelling is a tick not spent harvesting ore.
 
 ### Micro
 
+Micro is short for micromanagement. Almost all units in OpenRA are quite
+simple-minded creatures: unless told otherwise they will not move, firing
+blindly on the nearest enemy unit. It is therefore the job of the distinguished
+commander to aid them in overcoming these base instincts and thus make use of
+units to their full effectiveness: tanks can be commanded to go forth and crush
+enemy infantry, artillery (and especially V2s) called upon to fire onto the
+centre of mass, and pillboxes ordered to single out expensive rocket soliders.
+
+However, it should be noted that these tactics do require quite a lot of
+clicking. As a new player, a personal recommendation is not to focus too much on
+micro first. Macro as it is can already be, to a player new to RTS, quite
+overwhelming; it is the author's humble opinion that more attention be given to
+that first, as it lays a foundation for the game. While smaller armies can
+absolutely win in the face of a larger but poorly-microed force, it requires at
+times exceptional skill to do so, far beyond the grasp of a novice. For this
+reason, many micro tips will only be mentioned much later into this guide.
+
 # Basic build orders
