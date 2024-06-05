@@ -7,7 +7,7 @@ back in 1995, RA is far from simple. There are some players who think that they
 can "figure things out on their own", sneering at those who simply "follow the
 meta" instead of devising their own playstyle; while this is certainly possible
 (e.g. despro) it is only because they have strong RTS background and have a
-powerful sensing of economy, unit control, and positining. Otherwise, it is
+powerful sensing of economy, unit control, and positioning. Otherwise, it is
 sensible to build up a solid intuition for the game first before experimenting.
 
 Much of the content here is adapted from the
@@ -76,29 +76,35 @@ When units are selected, you can control them as follows:
   building will slowly repair itself up to full health.
 
 ## On macro and micro
-The playing of an RTS such as Red Alert may be split into two portions: macro and
-micro. Broadly speaking, macro concerns itself with economy and production, while
-micro is about how individual units are used. It is essential to be proficient in
-both; without good micro, all your units will just be thrown at the enemy and
-wasted, but without good macro, you will not even have units to waste.
+
+The playing of an RTS such as Red Alert may be split into two portions: macro
+and micro. Broadly speaking, macro concerns itself with economy and production,
+while micro is about how individual units are used. It is essential to be
+proficient in both; without good micro, all your units will just be thrown at
+the enemy and wasted, but without good macro, you will not even have units to
+waste.
 
 ### Macro
 
 For macro, you want to ensure you never run out of cash, but "floating" (i.e.
 having lots of cash—perhaps >$4000) for long periods of time is usually not a
 good sign either. It's hard to present any hard numerical recommendations here,
-and "you'll get used to it" is the most honest statement; as a very rough rule of
-thumb though, you need one harvester per production facility. Exact calculations
-are avalilable [here](https://cdn.discordapp.com/attachments/543298338028650496/550396317365436416/RA_Income_and_Spending.docx?ex=666162c3&is=66601143&hm=81fa0057825b1d19cdd81ba92197d1bc9660cce21878f3057eaded862b5c05e5&) and [here](https://docs.google.com/spreadsheets/d/1c68_q5Q6AfilHMNPqb1juV4jDJ6gWVY0FRDfIfMm0S0/edit?usp=sharing),
+and "you'll get used to it" is the most honest statement; as a very rough rule
+of thumb though, you need one harvester per production facility. Exact
+calculations are avalilable
+[here](https://cdn.discordapp.com/attachments/543298338028650496/550396317365436416/RA_Income_and_Spending.docx?ex=666162c3&is=66601143&hm=81fa0057825b1d19cdd81ba92197d1bc9660cce21878f3057eaded862b5c05e5&)
+and
+[here](https://docs.google.com/spreadsheets/d/1c68_q5Q6AfilHMNPqb1juV4jDJ6gWVY0FRDfIfMm0S0/edit?usp=sharing),
 courtesy of SoScared. Reading them is not really neccesary.
 
-Additionally, the amount of ore on an ore patch obviously matters; on a "dry" mine
-harvesters spend a lot of time waiting for ore regrowth, leading to less efficient
-mining. Full, "juicy" mines support two harvesters per ore mine, while dry ones
-should be limited to one ore truck per mine.
+Additionally, the amount of ore on an ore patch obviously matters; on a "dry"
+mine harvesters spend a lot of time waiting for ore regrowth, leading to less
+efficient mining. Full, "juicy" mines support two harvesters per ore mine, while
+dry ones should be limited to one ore truck per mine. Some common beginner
+mistakes regarding harvester allocation include not transferring harvesters to a
+new expansion, and not building refineries *as close as possible* to ore
+patches: every tick spent travelling is a tick not spent harvesting ore.
 
 ### Micro
 
 # Basic build orders
-
-
