@@ -13,9 +13,38 @@ sensible to build up a solid intuition for the game first before experimenting.
 Much of the content here is adapted from the
 [quasi-official OpenRA Academy](https://academy.openra.net).
 
-# Basics
+# Preliminaries
 
-## Syntax/terminology
+## Structure/unit abbreviations
+
+### Structures
+
+- Com Centre: Communications Centre
+- Chrono: Chronosphere
+- FC: Forward Command Centre
+- Gap: Gap Generator
+- IC: Iron Curtain
+- Pill: Pillbox
+- PP: Powerplant
+- Radar/Dome: Radar Dome \[Tier 2\]
+- RAX: Barracks
+- REF: Ore Refinery
+- SD: Service Depot \[Tier 1.5\]
+- TC: Tech Centre \[Tier 3\]
+- Tesla: Tesla Coil
+- WF: War Factory
+
+### Units
+
+Arty: Artillery CTank: Chrono Tank Demo: Demo Truck Engi: Engineer Flak Truck:
+Mobile Flak Flamer: Flamethrower Gren: Grenadier Harv: Harvester/ Ore Truck HT:
+Heavy Tanks LT: Light Tank MGG: Mobile Gap Generator MRJ: Mobile Radar Jammer
+MT: Medium Tank Shocky: Shock Trooper TTank: Tesla Tank V2: V2 rocket launcher
+:joy:
+
+## UI mechanics
+
+### keyboard shortcute syntax
 
 Since we will be discussing hotkeys quite a bit, here is some notation:
 
@@ -30,8 +59,6 @@ Also note that shortcuts involving clicking may differ based on whether you
 selected classic/modern control scheme, with the latter being the default and
 recommended scheme. We will be assuming the use of the modern control scheme
 from here.
-
-## UI mechanics
 
 ### Unit queuing
 
@@ -125,3 +152,28 @@ times exceptional skill to do so, far beyond the grasp of a novice. For this
 reason, many micro tips will only be mentioned much later into this guide.
 
 # Basic build orders
+
+## Double-refinery opening
+
+Also known as the 2ref BO, this opening, in the words of Happy, "allows an early
+army to be produced to pressure early on. \[It allows you to\] gain oil
+derricks, maintain map control, poke at enemy bases, or sit at base and make
+sure you won't lose to any cheese." Being the most "flexible" and safe build
+order, it has also become the most popular in the 1v1 scene; this does make some
+believe, albiet ignorantly, that it is the *only* build order practiced by
+competitive players.
+
+- The basic build order is: PP-RAX-REF-REF-PP-WF-REF-SD-PP-RAX-RAX-REF.
+- As soon as the barracks is placed, you can build $2200 worth of infantry, that
+  is 18 rifles and an engineer. Rocket soldiers are useless at this stage of the
+  game as there are no tanks out yet.
+- After placement of the second refinery, you can build another $1600-2000 of
+  infantry, e.g. 7 rifles and 3/4 rockets. Allied players can also build a
+  medic.
+- As soon as the war factory comes online, build a single light vehicle
+  (ranger/LT/flak/APC), followed by two harvesters.
+- When the first harvester comes out, start queuing mass infantry non-stop. A
+  ratio of 10:5 (2:1) rifles to rockets is recommended.
+- As soon as the second harvester is fresh out of the WF, the SD should also be
+  ready for placement at 03:40. After placing it build an MCV (it should be
+  ready at 04:20) and unlimited medium/heavy tanks.
