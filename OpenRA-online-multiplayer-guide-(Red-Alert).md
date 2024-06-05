@@ -113,7 +113,7 @@ blindly on the nearest enemy unit. It is therefore the job of the distinguished
 commander to aid them in overcoming these base instincts and thus make use of
 units to their full effectiveness: tanks can be commanded to go forth and crush
 enemy infantry, artillery (and especially V2s) called upon to fire onto the
-centre of mass, and pillboxes ordered to single out expensive rocket soliders.
+centre of mass, and pillboxes ordered to single out expensive rocket soldiers.
 
 However, it should be noted that these tactics do require quite a lot of
 clicking. As a new player, a personal recommendation is not to focus too much on
