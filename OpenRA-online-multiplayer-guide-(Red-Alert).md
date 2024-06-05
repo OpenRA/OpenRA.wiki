@@ -12,6 +12,7 @@ Since we will be discussing hotkeys quite a bit, here is some notation:
 - \<S-X> = shift+\<X>
 - \<left/mid/right> = left/middle/right-click
 - \<X Y> = \<X> followed by \<Y>
+
 Also note that shortcuts involving clicking may differ based on whether you selected classic/modern control scheme, with the latter being the default and recommended scheme. We will be assuming the use of the modern control scheme from here.
 
 ## UI mechanics
@@ -23,6 +24,7 @@ In the build palette on the left, there are a few queues:
 - \<Y> Vehicles
 - \<U> Aircraft
 - \<I> Naval
+
 Use the hotkeys to switch between them quickly. For buildings and defenses, switching to those tabs when construction is complete automatically selects them for placement, so using hotkeys there provides a massive speed boost to base building.
 
 - \<S-left> queues 5 units at a time.
@@ -30,3 +32,15 @@ Use the hotkeys to switch between them quickly. For buildings and defenses, swit
 - \<mid> cancels unit production queues without pausing production; likewise, \<S-mid> cancels 5.
 - \<right> pauses a unit production queue.
 - \<C-mid> cancels an entire queue.
+
+
+### Unit control
+When units are selected, you can control them as follows:
+- \<right> to move them to a location. Units will ignore all enemy units and find the shortest path to the destination.
+- \<A right> to attack-move them to a location. Units will move to the destination but will stop and attack enemy units while moving.**In general, never simply move your units, always use attack-move, or else you'll have the nasty surprise of watching your entire blob massacred without your units fighting back.**
+- \<C-A right> to assault-move, which will additionally target buildings as well (which attack-move ignores). Useful to kill an unguarded base/expansion. 
+- Holding 'shift' allows for queuing unit commands like movement orders and attack orders.
+- \<C> (or clicking on the repair wrench in the top right) then <left> on a vehicle will send it to the service depot to repair; on buildings, the building will slowly repair itself up to full health.
+
+
+## Build orders
