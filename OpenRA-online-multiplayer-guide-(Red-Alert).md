@@ -36,11 +36,22 @@ Much of the content here is adapted from the
 
 ### Units
 
-Arty: Artillery CTank: Chrono Tank Demo: Demo Truck Engi: Engineer Flak Truck:
-Mobile Flak Flamer: Flamethrower Gren: Grenadier Harv: Harvester/ Ore Truck HT:
-Heavy Tanks LT: Light Tank MGG: Mobile Gap Generator MRJ: Mobile Radar Jammer
-MT: Medium Tank Shocky: Shock Trooper TTank: Tesla Tank V2: V2 rocket launcher
-:joy:
+- Arty: Artillery
+- CTank: Chrono Tank
+- Demo: Demo Truck
+- Engi: Engineer
+- Flak (Truck): Mobile Flak
+- Flamer: Flamethrower
+- Gren: Grenadier
+- Harv: Harvester/Ore Truck
+- HT/heavy: Heavy Tank
+- LT: Light Tank
+- MGG: Mobile Gap Generator
+- MRJ: Mobile Radar Jammer
+- MT: Medium Tank
+- Shocky: Shock Trooper
+- TTank: Tesla Tank
+- V2: V2 rocket launcher :joy:
 
 ## UI mechanics
 
