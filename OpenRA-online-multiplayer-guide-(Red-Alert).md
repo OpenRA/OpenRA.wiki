@@ -40,7 +40,7 @@ When units are selected, you can control them as follows:
 - \<A right> to attack-move them to a location. Units will move to the destination but will stop and attack enemy units while moving.**In general, never simply move your units, always use attack-move, or else you'll have the nasty surprise of watching your entire blob massacred without your units fighting back.**
 - \<C-A right> to assault-move, which will additionally target buildings as well (which attack-move ignores). Useful to kill an unguarded base/expansion. 
 - Holding 'shift' allows for queuing unit commands like movement orders and attack orders.
-- \<C> (or clicking on the repair wrench in the top right) then <left> on a vehicle will send it to the service depot to repair; on buildings, the building will slowly repair itself up to full health.
+- \<C> (or clicking on the repair wrench in the top right) then \<left> on a vehicle will send it to the service depot to repair; on buildings, the building will slowly repair itself up to full health.
 
 
 ## Build orders
