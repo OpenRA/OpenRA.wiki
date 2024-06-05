@@ -6,27 +6,27 @@ Much of the content here is adapted from the [quasi-official OpenRA Academy](htt
 # Basics
 ## Syntax/terminology
 Since we will be discussing hotkeys quite a bit, here is some notation:
-- <uppercase letter> denotes a single letter keypress
-- <C-X> = ctrl+<X>
-- <M-X> = alt+<X>
-- <S-X> = shift+<X>
-- <left/mid/right> = left/middle/right-click
-- <X Y> = <X> followed by <Y>
+- \<uppercase letter> denotes a single letter keypress
+- \<C-X> = ctrl+\<X>
+- \<M-X> = alt+\<X>
+- \<S-X> = shift+\<X>
+- \<left/mid/right> = left/middle/right-click
+- \<X Y> = \<X> followed by \<Y>
 Also note that shortcuts involving clicking may differ based on whether you selected classic/modern control scheme, with the latter being the default and recommended scheme. We will be assuming the use of the modern control scheme from here.
 
 ## UI mechanics
 ### Unit queuing
 In the build palette on the left, there are a few queues:
-- <E> Buildings
-- <R> Defense
-- <T> Infantry
-- <Y> Vehicles
-- <U> Aircraft
-- <I> Naval
+- \<E> Buildings
+- \<R> Defense
+- \<T> Infantry
+- \<Y> Vehicles
+- \<U> Aircraft
+- \<I> Naval
 Use the hotkeys to switch between them quickly. For buildings and defenses, switching to those tabs when construction is complete automatically selects them for placement, so using hotkeys there provides a massive speed boost to base building.
 
-- <S-left> queues 5 units at a time.
-- <C-left> adds a unit to the front of the queue.
-- <mid> cancels unit production queues without pausing production; likewise, <S-mid> cancels 5.
-- <right> pauses a unit production queue.
-- <C-mid> cancels an entire queue.
+- \<S-left> queues 5 units at a time.
+- \<C-left> adds a unit to the front of the queue.
+- \<mid> cancels unit production queues without pausing production; likewise, \<S-mid> cancels 5.
+- \<right> pauses a unit production queue.
+- \<C-mid> cancels an entire queue.
