@@ -85,7 +85,7 @@ wasted, but without good macro, you will not even have units to waste.
 ### Macro
 
 For macro, you want to ensure you never run out of cash, but "floating" (i.e.
-having lots of cash -- perhaps >$4000) for long periods of time is usually not a
+having lots of cash—perhaps >$4000) for long periods of time is usually not a
 good sign either. It's hard to present any hard numerical recommendations here,
 and "you'll get used to it" is the most honest statement; as a very rough rule of
 thumb though, you need one harvester per production facility. Exact calculations
