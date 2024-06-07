@@ -125,7 +125,7 @@ the enemy and wasted. Without good macro, you will not have any units to begin w
 For macro, you want to ensure you never run out of cash, but "floating" (i.e.
 having lots of cash—perhaps >$4000) for long periods of time is not 
 good either. It's hard to present any numerical recommendations here,
-But "you'll get used to it" is the best advice. Exact
+but "you'll get used to it" is the best advice. Exact
 calculations are available.
 [here](https://cdn.discordapp.com/attachments/543298338028650496/550396317365436416/RA_Income_and_Spending.docx?ex=666162c3&is=66601143&hm=81fa0057825b1d19cdd81ba92197d1bc9660cce21878f3057eaded862b5c05e5&)
 and
