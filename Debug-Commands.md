@@ -1,4 +1,5 @@
-## Commands are text written in chat that does things depending on the text inputted.
+Commands are text written in chat that does things depending on input.
+
 ### The following commands are available:
 * /help: Lists available commands.
 * /terrainoverlay: Toggles the terrain geometry overlay.
