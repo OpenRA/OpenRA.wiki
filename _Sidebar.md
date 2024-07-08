@@ -9,10 +9,12 @@
 * [[Settings]] :wrench: 
 * [[Dedicated Server]] :black_medium_small_square: 
  - [RaspberryPi](https://github.com/OpenRA/OpenRA/wiki/OpenRA-on-RaspberryPi) :strawberry:
+ - [[Docker]] :whale2: 
 * [Badges & Icons](https://github.com/OpenRA/OpenRA/wiki/Badges-&-Icons) :1st_place_medal:  
 * [[Changelog]] :notebook:
 
 **Modders** :pencil2: 
+* [[Tools]] :toolbox: 
 * [[Audio guide]] :sound: 
  - [[Adding Sounds]]
 * **[[Traits]]** :memo:
