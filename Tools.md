@@ -1,5 +1,6 @@
 * [OpenRA Launcher](https://github.com/dragunoff/OpenRA-Launcher): desktop application for launching OpenRA mods and tracking new releases
 * [Map Modder](https://forum.openra.net/viewtopic.php?f=83&t=21067&p=311110&hilit=Map+modder+whocares#p311110): applies custom rules to maps
+* [Python Map Modder](https://github.com/aigles1/simpleoramapmodder): command-line python script that applies custom rules to maps
 * [OpenRA Tooling](https://github.com/ubitux/oratools): utilities for creating map packs, and extracting build orders and chat logs from replays
 * [Visual Studio extensions](https://marketplace.visualstudio.com/publishers/openra) for Lua Script and MiniYAML
 * [Image Shaper](https://ppmforums.com/topic-44476/image-shaper/): tool to convert image sequences into SHPs
