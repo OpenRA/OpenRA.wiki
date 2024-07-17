@@ -12,6 +12,7 @@
   * [[Docker]] :whale2: 
 * [Badges & Icons](https://github.com/OpenRA/OpenRA/wiki/Badges-&-Icons) :1st_place_medal:  
 * [[Changelog]] :notebook:
+* [[Donating]] :coin: 
 
 **Modders** :pencil2: 
 * [[Tools]] :toolbox: 
