@@ -70,6 +70,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 
 * Added offsets to smudge smoke and fires. 🔥 [[#21272](https://github.com/OpenRA/OpenRA/pull/21272 "Add support for custom smudge smoke offset and add flame spawns to RA/TD - continued"), [#21292](https://github.com/OpenRA/OpenRA/pull/21292 " Fix smudges incorrectly generating on slopes")]
 * Fixed the cargo plane not landing at the top of the airstrip. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
+* Polished missions gdi05b and gdi05c, GDI will fail if the GDI base is destroyed before its discovery. [[#21247](https://github.com/OpenRA/OpenRA/pull/21247 "Add base failure, Nod defense to gdi05b & gdi05c")]
 * Polished ingame info menu's. [[#21168](https://github.com/OpenRA/OpenRA/pull/21168 "Fix margins of TD ingame menu panels.")]
 * Fixed infantry in landing craft exiting in a different order than they appear. [[#21362](https://github.com/OpenRA/OpenRA/pull/21362 "Correct landing craft passenger subcells")]
 * Fixed map import utility command mixing up barbed and wooden fences. [[#21373](https://github.com/OpenRA/OpenRA/pull/21373 "Fix RA+CnC map import of BARB/FENC")]
