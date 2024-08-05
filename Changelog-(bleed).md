@@ -225,6 +225,7 @@ Support more indexed PNGs and compress PNGs")]
 * Updated DiscordRichPresence to 1.2.1.24 [[#21100](https://github.com/OpenRA/OpenRA/pull/21100 "Update DiscordRichPresence to version 1.2.1.24")]
 * Updated Linguini to 0.8.1 [[#21510](https://github.com/OpenRA/OpenRA/pull/21510 "Update Linguini to 0.8.1")]
 * Added a backwards compatible AppStream developer name. [[#21406](https://github.com/OpenRA/OpenRA/pull/21406 "AppStream Metadata: Add developer name")]
+* Automatically enable "Game Mode" on apple silicon. [[#21524](https://github.com/OpenRA/OpenRA/pull/21524 "Enable `Game Mode` on macOS >= 14.")]
 
 **Documentation**
 * Automated updates for our [documentation website](https://docs.openra.net/en/release/). [[#21130](https://github.com/OpenRA/OpenRA/pull/21130 "Automate documentation website updates"), [#21224](https://github.com/OpenRA/OpenRA/pull/21224 "Fix documentation workflow automation"). [#21232](https://github.com/OpenRA/OpenRA/pull/21232 "Fix documentation workflow always trying to commit"), [#21254](https://github.com/OpenRA/OpenRA/pull/21254 "Fix documentation workflow always trying to commit #2")]
