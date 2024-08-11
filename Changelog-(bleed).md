@@ -7,7 +7,7 @@ This is the **changelog for the development branch**, not the [changelog for the
 
 * Added custom map pool support for dedicated servers. [[#21179](https://github.com/OpenRA/OpenRA/pull/21179 "Add custom map pool support for dedicated servers")]
 * Added a button that resets lobby options to defaults. [[#21205](https://github.com/OpenRA/OpenRA/pull/21205 "Add a button to reset lobby options to default.")]
-* Added persistent skirmish lobby options. [[#21206](https://github.com/OpenRA/OpenRA/pull/21206 "Persist skirmish settings between sessions")]
+* Added persistent skirmish lobby options. [[#21206](https://github.com/OpenRA/OpenRA/pull/21206 "Persist skirmish settings between sessions"), [#21535](https://github.com/OpenRA/OpenRA/pull/21535 "Lock starting units in Fort Lonestar & Oil Spill")]
 * Added support for installing game assets from the Steam release of The Ultimate Collection. [[#21355](https://github.com/OpenRA/OpenRA/pull/21355 "Add installer metadata for the new Steam release of C&C TUC.")]
 * Added sorting to army and earnings graphs. [[#21410](https://github.com/OpenRA/OpenRA/pull/21410 "added sorting of names to earnings graph #21410")]
 * Added full remap player relationship colors instead of just health bars for better accessibility. [[#20699](https://github.com/OpenRA/OpenRA/pull/20699 "Apply player relationship colors to all player colors")]
