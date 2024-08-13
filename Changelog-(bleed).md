@@ -121,6 +121,8 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Fixed actors not tilting on slopes in map editor. [[#21271](https://github.com/OpenRA/OpenRA/pull/21271 "Adds tilting on slopes to suitable actor previews")]
 * Fixed missing map files preventing map saving in the map editor. [[#21345](https://github.com/OpenRA/OpenRA/pull/21345 "Fix missing map files preventing map saves")]
 * Fixed `ActorSpawnManager` using the same spawn point for all actors that are spawned in one go. [[#21437](https://github.com/OpenRA/OpenRA/pull/21437 "Fix actorSpawnManager use only one spawnpoint for all actors.")]
+* Fixed a crash in `Encyclopedia` in combination with multiple `Tooltip`. [[#21538](https://github.com/OpenRA/OpenRA/pull/21538 "
+Fix tooltips in the Encyclopedia.")]
 * Added support for using `InstantlyRepairs` via Lua. [[#20980](https://github.com/OpenRA/OpenRA/pull/20980 "Add InstantlyRepairsProperties")]
 * Added support for custom sounds for player leave, join and option change. [[#20050](https://github.com/OpenRA/OpenRA/pull/20050 "Added lobby sounds for leave, join and option change")]
 * Added support for more lobby options in single-player missions menu. [[#20934](https://github.com/OpenRA/OpenRA/pull/20934 "Allow mission use lobby options"), [#21169](https://github.com/OpenRA/OpenRA/pull/21169 "Fix a collection of mission browser layout issues"), [#21465](https://github.com/OpenRA/OpenRA/pull/21465 "Fixed a crash on empty mission options")]
