@@ -38,6 +38,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Fixed AI placing rally points in unpathable locations. [[#21475](https://github.com/OpenRA/OpenRA/pull/21475 "AI uses better rally point placement")]
 * Fixed unit from crates or starting position getting stuck. [[#21521](https://github.com/OpenRA/OpenRA/pull/21521 "Ensure starting units or units granted by a crate are not isolated."). [#21537](https://github.com/OpenRA/OpenRA/pull/21537 "Allow SpawnStartingUnits to have an immovable BaseActor")]
 * Fixed incompatible ZIP extra data crashing map updater. [[#21492](https://github.com/OpenRA/OpenRA/pull/21492 "Fix map update with incompatible ZIP extra data")]
+* Fixed logs not being written out when the Utility crashes. [[#21517](https://github.com/OpenRA/OpenRA/pull/21517 "Flush logs when crashing.")
 * Added crushing to ground based husks. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
 * Added a `Play Map` button to the map editor menu. [[#20120](https://github.com/OpenRA/OpenRA/pull/20120 "Add Play Map button to map editor")]
 * Fetch the player name from itch.io. [[#21285](https://github.com/OpenRA/OpenRA/pull/21285 "Fetch the player name from itch.io")]
