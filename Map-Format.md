@@ -125,15 +125,15 @@ Inline rule overrides may also be included as child nodes, as demonstrated with 
 
 Previous map formats also included the Videos and Options sections. These have been removed and their settings moved to the appropriate traits:
 
-* [`MissionData`](https://docs.openra.net/en/latest/release/traits/#missiondata) (Description and videos)
-* [`MapOptions`](https://docs.openra.net/en/latest/release/traits/#mapoptions) (Tech level, difficulties, short game)
-* [`Shroud`](https://docs.openra.net/en/latest/release/traits/#shroud) (Fog, Shroud, Explored Map)
-* [`CrateSpawner`](https://docs.openra.net/en/latest/release/traits/#cratespawner) (Crates)
-* [`MapBuildRadius`](https://docs.openra.net/en/latest/release/traits/#mapbuildradius) (Build off Allies' Conyards)
-* [`PlayerResources`](https://docs.openra.net/en/latest/release/traits/#playerresources) (Starting cash)
-* [`SpawnMPUnits`](https://docs.openra.net/en/latest/release/traits/#spawnmpunits) (Starting units)
-* [`MapCreeps`](https://docs.openra.net/en/latest/release/traits/#mapcreeps) (Viceroids, Worms)
-* [`DeveloperMode`](https://docs.openra.net/en/latest/release/traits/#developermode) (Cheats)
+* [`MissionData`](https://docs.openra.net/en/release/traits/#missiondata) (Description and videos)
+* [`MapOptions`](https://docs.openra.net/en/release/traits/#mapoptions) (Tech level, difficulties, short game)
+* [`Shroud`](https://docs.openra.net/en/release/traits/#shroud) (Fog, Shroud, Explored Map)
+* [`CrateSpawner`](https://docs.openra.net/en/release/traits/#cratespawner) (Crates)
+* [`MapBuildRadius`](https://docs.openra.net/en/release/traits/#mapbuildradius) (Build off Allies' Conyards)
+* [`PlayerResources`](https://docs.openra.net/en/release/traits/#playerresources) (Starting cash)
+* [`SpawnMPUnits`](https://docs.openra.net/en/release/traits/#spawnmpunits) (Starting units)
+* [`MapCreeps`](https://docs.openra.net/en/release/traits/#mapcreeps) (Viceroids, Worms)
+* [`DeveloperMode`](https://docs.openra.net/en/release/traits/#developermode) (Cheats)
 
 ### Upgrading the map format
 
