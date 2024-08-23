@@ -9,4 +9,5 @@
 * [3DS2VXL](https://ppmforums.com/viewtopic.php?t=25043): program for converting `.3ds` files to `.vxl` files
 * [XCC Utilities](https://xhp.xwis.net/): explorer and converter for game files
 * [Engie File Converter](https://moddingwiki.shikadi.net/wiki/Engie_File_Converter): game formats conversion tool 
-* [Vengi Voxel](https://vengi-voxel.de/): supports Command & Conquer `.vxl` files 
+* [Vengi Voxel](https://vengi-voxel.de/): supports Command & Conquer `.vxl` files
+* [Server latency tester](https://github.com/aigles1/oralatencytester/): tests your latency to Red Alert servers 
