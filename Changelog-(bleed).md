@@ -229,9 +229,8 @@ Support more indexed PNGs and compress PNGs")]
 
 **Packaging**
 * Deprecated OpenGL 2.1 [[#21143](https://github.com/OpenRA/OpenRA/pull/21143 "Remove legacy OpenGL support."), [#21145](https://github.com/OpenRA/OpenRA/pull/21145 "Fix shader type conversion.")]
-* Updated Linguini to 0.6. [[#21099](https://github.com/OpenRA/OpenRA/pull/21099 "Update Linguini to 0.6")]
+* Updated Linguini to 0.8.1 [[#21099](https://github.com/OpenRA/OpenRA/pull/21099 "Update Linguini to 0.6"), [#21510](https://github.com/OpenRA/OpenRA/pull/21510 "Update Linguini to 0.8.1")]
 * Updated DiscordRichPresence to 1.2.1.24 [[#21100](https://github.com/OpenRA/OpenRA/pull/21100 "Update DiscordRichPresence to version 1.2.1.24")]
-* Updated Linguini to 0.8.1 [[#21510](https://github.com/OpenRA/OpenRA/pull/21510 "Update Linguini to 0.8.1")]
 * Updated Pfim to 0.11.3. [[#21559](https://github.com/OpenRA/OpenRA/pull/21559 "Update Pfim to 0.11.3.")]
 * Added a backwards compatible AppStream developer name. [[#21406](https://github.com/OpenRA/OpenRA/pull/21406 "AppStream Metadata: Add developer name")]
 * Automatically enable "Game Mode" on apple silicon. [[#21524](https://github.com/OpenRA/OpenRA/pull/21524 "Enable `Game Mode` on macOS >= 14.")]
