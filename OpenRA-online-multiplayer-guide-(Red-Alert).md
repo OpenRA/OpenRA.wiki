@@ -148,7 +148,7 @@ tanks can be commanded to go forth and crush enemy infantry, artillery (and espe
 to target the centre of mass, and pillboxes ordered to prioritise expensive rocket soldiers.
 
 However, it should be noted that these tactics require extensive
-clicking. As a new player, you should not focus too much on
+clicking. As a new player, you probably should not focus too much on
 micro. Macro alone can be overwhelming to a player new to RTS. 
 Macro should be prioritised first, as it lays down the foundation for the game. 
 While a smaller army can win in the face of a larger but poorly microed force,
@@ -157,7 +157,7 @@ reason, many micro tips will only be mentioned later on in this guide.
 
 # Basic build orders
 
-## Double-refinery opening
+## Double refinery
 
 Also known as the 2ref BO, this opening, in the words of Happy, "allows an early
 army to be produced to pressure early on. \[It allows you to\] gain oil
