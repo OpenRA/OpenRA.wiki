@@ -176,7 +176,7 @@ competitive players.
   medic.
 - As soon as the war factory comes online, build a single light vehicle
   (ranger/LT/flak/APC), followed by two harvesters.
-- When the first harvester comes out, start queuing mass infantry non-stop. A
+- When the first harvester comes out, you can spamming mass infantry. A
   ratio of 10:5 (2:1) rifles to rockets is recommended.
 - As soon as the second harvester is fresh out of the WF, the SD should also be
   ready for placement at 03:40. After placing it build an MCV (it should be
@@ -184,3 +184,40 @@ competitive players.
 
 Kaution has made a useful [tutorial](https://youtu.be/XLyufo_VK9o) on this
 build.
+
+## War factory first/single refinery
+Abbreviated as wf1st or 1ref, this build is more greedy, having much less income in the
+hyper-early game (sub 1min) and thus sacrifices early army and map control, but gives a
+faster MCV (~4min) and potentially better army and economy scaling. This build can be
+risky as you are vulnerable to rushes; it is therefore recommended to try this only
+after you are intimately familiar with 2ref.
+
+- The basic build order is: PP-RAX-REF-WF-PP-REF-SD-RAX-RAX-PP.
+- You can build only $800-900 worth of infantry, i.e. 4-5 rifles and an engineer. Use
+  them well; don't try to be too aggressive and lose everything.
+- Build a pillbox/flame tower but **do not place it**. Only do so if you get rushed by
+  grenadiers or early rifle spam. If you feel safe you can cancel it in the event you
+  run out of cash to prevent inefficient stalling. In emergencies, harvesters can tank
+  and crush, but with huge opportunity cost... only attempt this build if you know what
+  you're doing.
+- Once the WF comes online build 3 harvesters and allocate them to suitable patches.
+  Note that you don't really have time for a light vehicle at first in this build.
+- Make sure to place your second refinery on the second ore patch (subject to the map).
+- Start spamming infantry when the second refinery is placed.
+- The SD should be ready a few seconds before the last harvester. Queue an mcv and
+  MT/HTs after its placement.
+
+# TODO
+
+# Intermediate
+## Tips and tricks
+### Macro
+- It may initially seem like a good idea to have "float": more than $2000 credits on
+  hand; more money is good, isn't it? This is actually not the case. Credits have
+  exactly zero use in combat: having an extra tank or two, or an extra radar dome
+  over your opponent, is much better than having an extra thousand or so spare cash
+  sitting in your (unnumbered Swiss) bank account. So if you find yourself floating,
+  build more barracks or tech, or even an extra WF. A prime example of this is on a
+  1ref build, where you can usually build 3 or even 4 barracks on your first
+  expansion because of the harder eco scaling.
+
