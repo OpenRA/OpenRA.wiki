@@ -123,10 +123,9 @@ the enemy and wasted. Without good macro, you will not have any units to begin w
 ### Macro
 
 For macro, you want to ensure you never run out of cash, but "floating" (i.e.
-having lots of cash—perhaps >$4000) for long periods of time is not 
-good either. It's hard to present any numerical recommendations here,
-but "you'll get used to it" is the best advice. Exact
-calculations are available.
+having lots of cash) for long periods of time is not good either. It's hard
+to present any numerical recommendations here, but "you'll get used to it"
+is the best advice. Exact calculations are available
 [here](https://cdn.discordapp.com/attachments/543298338028650496/550396317365436416/RA_Income_and_Spending.docx?ex=666162c3&is=66601143&hm=81fa0057825b1d19cdd81ba92197d1bc9660cce21878f3057eaded862b5c05e5&)
 and
 [here](https://docs.google.com/spreadsheets/d/1c68_q5Q6AfilHMNPqb1juV4jDJ6gWVY0FRDfIfMm0S0/edit?usp=sharing),
@@ -138,6 +137,10 @@ truck per dry mine. Full, "juicy" mines can support two  harvesters per ore mine
 Common beginner mistakes include not transferring harvesters to a
 new expansion, and not building refineries *as close as possible* to ore
 patches: every tick spent travelling is a tick not spent harvesting ore.
+
+Another important thing to note is that having more production makes production
+faster, up to 7 barracks/helipads/airfields/naval yards/sub pens. The maximum
+number of facilities is 4 for WFs.
 
 ### Micro
 
@@ -157,6 +160,19 @@ reason, many micro tips will only be mentioned later on in this guide.
 
 # Basic build orders
 
+First of all, it's recommended to watch casts of good players; a picture is worth a
+thousand words and a video with explanations is worth much more. Two prominent
+active channels are [Blackend's](https://www.youtube.com/@Blackeneds_Barracks) and
+[FiveAces'](https://www.youtube.com/@CovertFlobert), with the former being more
+educational these days. Watch these to get a feel for what players do.
+
+In Red Alert, you need to produce units to win. To produce units, you need money.
+To get money, you need refineries and ore trucks at different patches on the map.
+Thus these builds aim to help you get a second MCV to expand, while setting up
+sustainable economy and production, in particular infantry production; quoting Orb,
+"infantry are the damage dealers and your means to kill an opponent. The rest are
+simply tools. You can win without armour or air. You can't win without infantry."
+
 ## Double refinery
 
 Also known as the 2ref BO, this opening, in the words of Happy, "allows an early
@@ -167,7 +183,8 @@ order, it has also become the most popular in the 1v1 scene. However, this domin
 has led some, albeit ignorantly, to believe that it is the *only* build order practiced by
 competitive players.
 
-- The basic build order is: PP-RAX-REF-REF-PP-WF-REF-SD-PP-RAX-RAX-REF.
+- The basic build order is: PP-RAX-REF-REF-PP-WF-REF-SD-PP-RAX-RAX-REF(place at
+  expansion).
 - As soon as the barracks is placed, you can build $2200 worth of infantry, that
   is 18 rifles and an engineer. Rocket soldiers are useless at this stage of the
   game as there are no tanks out yet.
@@ -192,7 +209,7 @@ faster MCV (~4min) and potentially better army and economy scaling. This build c
 risky as you are vulnerable to rushes; it is therefore recommended to try this only
 after you are intimately familiar with 2ref.
 
-- The basic build order is: PP-RAX-REF-WF-PP-REF-SD-RAX-RAX-PP.
+- The basic build order is: PP-RAX-REF-WF-PP-REF-SD-RAX-RAX-PP-REF(place at expansion).
 - You can build only $800-900 worth of infantry, i.e. 4-5 rifles and an engineer. Use
   them well; don't try to be too aggressive and lose everything.
 - Build a pillbox/flame tower but **do not place it**. Only do so if you get rushed by
@@ -207,6 +224,15 @@ after you are intimately familiar with 2ref.
 - The SD should be ready a few seconds before the last harvester. Queue an mcv and
   MT/HTs after its placement.
 
+## Post-expansion
+After you get your expansion MCV out:
+- Move it to the nearest expansion ore patch, usually with two mines. Some maps don't
+  have double-mine expansions but bigger single-mine expansions.
+- Place the ref that should be ready as your MCV gets to the expansion. Place it and
+  "slide" two extra harvesters over from your main base.
+- Build a powerplant and two barracks.
+- Repeat this step again, for a total of 7 barracks (max infantry production).
+
 # TODO
 
 # Intermediate
@@ -220,4 +246,3 @@ after you are intimately familiar with 2ref.
   build more barracks or tech, or even an extra WF. A prime example of this is on a
   1ref build, where you can usually build 3 or even 4 barracks on your first
   expansion because of the harder eco scaling.
-
