@@ -42,7 +42,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Fixed logs not being written out when the Utility crashes. [[#21517](https://github.com/OpenRA/OpenRA/pull/21517 "Flush logs when crashing.")
 * Fixed The First Decade DVD asset installation. [[#21520](https://github.com/OpenRA/OpenRA/pull/21520 "Fix TFD asset installation.")]
 * Fixed a rare crash when selected units died. [[#21564](https://github.com/OpenRA/OpenRA/pull/21569 "InvalidOperationException: Attempted to get trait from destroyed object at RallyPointOrderTargeter")]
-* Fixed a hang in map editor when choosing `Play Map` on a mission and hitting `Back` again. [[#21573](https://github.com/OpenRA/OpenRA/pull/21573 "Fix OrderManager being deleted in map editor")]
+* Fixed a hang in map editor when choosing `Play Map` and hitting `Back` again. [[#21573](https://github.com/OpenRA/OpenRA/pull/21573 "Fix OrderManager being deleted in map editor"), [#21580](https://github.com/OpenRA/OpenRA/pull/21580)]
 * Added crushing to ground based husks. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
 * Added a `Play Map` button to the map editor menu. [[#20120](https://github.com/OpenRA/OpenRA/pull/20120 "Add Play Map button to map editor")]
 * Fetch the player name from itch.io. [[#21285](https://github.com/OpenRA/OpenRA/pull/21285 "Fetch the player name from itch.io")]
