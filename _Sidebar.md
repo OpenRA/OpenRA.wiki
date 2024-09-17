@@ -31,7 +31,7 @@
 * [[Modding Guide]]
   * [[Mod manifest]]
 * [[Pixelart]] :night_with_stars: 
-  * [[Utility]]
+* [[Utility]]
 
 **Developers** :wrench:
 * **[[Contributing]]** :heart:
