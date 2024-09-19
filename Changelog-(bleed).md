@@ -224,6 +224,7 @@ Support more indexed PNGs and compress PNGs")]
      * Added property `FadeInTicks`
      * Added property `InitialParticlePercentage`
    * Made `Hovers` work on all actors. [[#21338](https://github.com/OpenRA/OpenRA/pull/21338 "Hovers: remove dependency on IMove trait")]
+   * Renamed `Explodes` to `FireWarheadsOnDeath` and `ThrowsShrapnel` to `FireProjectilesOnDeath`. [[#21303](https://github.com/OpenRA/OpenRA/pull/21303 "Rename Explodes to FireWarheadOnDeath and ThrowsShrapnel to FireProjectilesOnDeath")]
 
 **Lua**
 * Check for Halloween :jack_o_lantern: has been replaced by a check against any date. [[#21125](https://github.com/OpenRA/OpenRA/pull/21125)]
