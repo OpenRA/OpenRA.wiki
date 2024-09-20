@@ -39,6 +39,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Fixed logs not being written out when the Utility crashes. [[#21517](https://github.com/OpenRA/OpenRA/pull/21517 "Flush logs when crashing.")
 * Fixed a rare crash when selected units died. [[#21564](https://github.com/OpenRA/OpenRA/pull/21569 "InvalidOperationException: Attempted to get trait from destroyed object at RallyPointOrderTargeter")]
 * Fixed the word-wrap of the credits text. [[#21589](https://github.com/OpenRA/OpenRA/pull/21589 "Fix CreditsLogic to word-wrap the text.")]
+* Fixed missile having no facing set before first game tick. [[#21278](https://github.com/OpenRA/OpenRA/pull/21278 "Fix missile having no facing set before first game tick")]
 * Added crushing to ground based husks. [[#20338](https://github.com/OpenRA/OpenRA/pull/20338 "Give husks the ability to crush")]
 * Added a `Play Map` button to the map editor menu. [[#20120](https://github.com/OpenRA/OpenRA/pull/20120 "Add Play Map button to map editor"), [#20101](https://github.com/OpenRA/OpenRA/pull/20101 "Prevent game from starting via checkboxes with unavailable map"), [#21573](https://github.com/OpenRA/OpenRA/pull/21573 "Fix OrderManager being deleted in map editor"), [#21580](https://github.com/OpenRA/OpenRA/pull/21580)]
 * Fetch the player name from itch.io. [[#21285](https://github.com/OpenRA/OpenRA/pull/21285 "Fetch the player name from itch.io")]
