@@ -171,6 +171,7 @@ Support more indexed PNGs and compress PNGs")]
 * Removed the need for `PlaceholderModelSequence` in mod config. [[#21066](https://github.com/OpenRA/OpenRA/pull/21066 "Turn ModelRenderer and VoxelCache into traits")]
 * Removed default facing from `ReinforceWithTransport`. [[#21089](https://github.com/OpenRA/OpenRA/pull/21089 "ReinforceWithTransport: no hardcoded land facing")]
 * Removed voxel viewer from common asset browser. [[#21118](https://github.com/OpenRA/OpenRA/pull/21118 "Move Voxel assets browser preview definitions from common to ts")]
+* Removed buggy `Draggable` from `BackgroundWidget`. [[#21594](https://github.com/OpenRA/OpenRA/pull/21594 "Remove drag support from BackgroundWidget")]
 * Improved TS map importer to better handle malformed maps. [[#21150](https://github.com/OpenRA/OpenRA/pull/21150 "ImportGen2Map: Fix imports of malformed maps Fixes #21126")]
 * Improved PNG filesize on save. [[#21225](https://github.com/OpenRA/OpenRA/pull/21225 "Task #20918 (Improve PNG filesize on save)")]
 * Trait changes:
