@@ -50,6 +50,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 **Red Alert**
 
 * Added Aftermath mission Negotiations. [[#20975](https://github.com/OpenRA/OpenRA/pull/20975 "Add Negotiations mission (Red Alert, scg47ea)")]
+* Added Allies13 mission. [[#19862](https://github.com/OpenRA/OpenRA/pull/19862 "Add Allies13")]
 * Added mine layer operations to Turtle AI. [[#20574](https://github.com/OpenRA/OpenRA/pull/20574 "Add MinelayerBotModule"), [#20993](https://github.com/OpenRA/OpenRA/pull/20993 "Moved mine layer bot module to commons and polish"), [#21053](https://github.com/OpenRA/OpenRA/pull/21053 "Fix some basic bug in AI"), [#21310](https://github.com/OpenRA/OpenRA/pull/21310 "Add Turtle condition to RA bots' mine laying")]
 * Added a 2-3 minute delay until AI builds radar domes to allow it to focus on production. [[#20981](https://github.com/OpenRA/OpenRA/pull/20981 "Delay AI's radar dome by 2-3 minutes")]
 * Added easy difficulty to Intervention and polished up the mission. [[#21398](https://github.com/OpenRA/OpenRA/pull/21398 "Add polish to Intervention")]
