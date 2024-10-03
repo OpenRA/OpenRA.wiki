@@ -175,6 +175,7 @@ Support more indexed PNGs and compress PNGs")]
 * Removed default facing from `ReinforceWithTransport`. [[#21089](https://github.com/OpenRA/OpenRA/pull/21089 "ReinforceWithTransport: no hardcoded land facing")]
 * Removed voxel viewer from common asset browser. [[#21118](https://github.com/OpenRA/OpenRA/pull/21118 "Move Voxel assets browser preview definitions from common to ts")]
 * Removed buggy `Draggable` from `BackgroundWidget`. [[#21594](https://github.com/OpenRA/OpenRA/pull/21594 "Remove drag support from BackgroundWidget")]
+* Removed `PARENT_TOP` and `PARENT_LEFT` from widgets. [[#21605](https://github.com/OpenRA/OpenRA/pull/21605 "Remove PARENT_TOP and PARENT_LEFT from integer expressions for widgets")]
 * Improved TS map importer to better handle malformed maps. [[#21150](https://github.com/OpenRA/OpenRA/pull/21150 "ImportGen2Map: Fix imports of malformed maps Fixes #21126")]
 * Improved PNG filesize on save. [[#21225](https://github.com/OpenRA/OpenRA/pull/21225 "Task #20918 (Improve PNG filesize on save)")]
 * Trait changes:
