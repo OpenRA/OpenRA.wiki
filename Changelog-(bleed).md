@@ -216,6 +216,7 @@ Support more indexed PNGs and compress PNGs")]
    * Added `UpdateFactionOnOwnerChange` flag to `Production` trait. [[#21219](https://github.com/OpenRA/OpenRA/pull/21219 "Update Production's Faction when its owner changes")]
    * Moved `ValidRelations` from `Capturable` to `Captures`. [[#20261](https://github.com/OpenRA/OpenRA/pull/20261)]
    * Added `WaitTickBeforeProduce`, `WaitTickAfterProduce` and `LandOffset` to trait `ProductionAirdrop`. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
+   * Added `EffectPaletteIsPlayerPalette` property to `SpawnActorPower` trait. [[#21563](https://github.com/OpenRA/OpenRA/pull/21633 "Support using player palettes as effect palette for SpawnActorPower")]
    * Changed default value of `BlockedCursor` property of `SpawnActorPower` and `GrantExternalConditionPower` traits. [[#21402](https://github.com/OpenRA/OpenRA/pull/21402 "Avoid redundant and hard-coded support power cursors")]
    * Docking refactor. [[#20636](https://github.com/OpenRA/OpenRA/pull/20636 "Abstract docking from Refinery & Harvester"), [#20659](https://github.com/OpenRA/OpenRA/pull/20659 "Add TransformsIntoDockClient"), [#21380](https://github.com/OpenRA/OpenRA/pull/21380 "Minelayer: remove unnecessary requirement on Rearmable"), [#21072](https://github.com/OpenRA/OpenRA/pull/21072 "TS Service Depot: allow sell unit when repairing."), [#21565](https://github.com/OpenRA/OpenRA/pull/21565 "Last docking PR for release")]
      * Added `DockHost` trait that allows the unit to dock to `Refinery`.
