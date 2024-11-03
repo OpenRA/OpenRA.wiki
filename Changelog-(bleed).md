@@ -85,7 +85,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 **Tiberian Dawn**
 
 * Added offsets to smudge smoke and fires. 🔥 [[#21272](https://github.com/OpenRA/OpenRA/pull/21272 "Add support for custom smudge smoke offset and add flame spawns to RA/TD - continued"), [#21292](https://github.com/OpenRA/OpenRA/pull/21292 " Fix smudges incorrectly generating on slopes")]
-* Added an in-game database describing buildings and units. [[#21553](https://github.com/OpenRA/OpenRA/pull/21553), [#21615](https://github.com/OpenRA/OpenRA/pull/21615 "Polishing up mission UI")]
+* Added an in-game database describing buildings and units. [[#21553](https://github.com/OpenRA/OpenRA/pull/21553), [#21615](https://github.com/OpenRA/OpenRA/pull/21615 "Polishing up mission UI"), [#21631](https://github.com/OpenRA/OpenRA/pull/21631 "Overhaul TD encyclopedia UI")]
 * Fixed the cargo plane not landing at the top of the airstrip. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
 * Polished missions gdi05b and gdi05c; the GDI will now fail if its base is destroyed before being discovered. [[#21247](https://github.com/OpenRA/OpenRA/pull/21247 "Add base failure, Nod defense to gdi05b & gdi05c")]
 * Polished in-game info menu's. [[#21168](https://github.com/OpenRA/OpenRA/pull/21168 "Fix margins of TD ingame menu panels.")]
