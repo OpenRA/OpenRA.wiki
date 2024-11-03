@@ -82,6 +82,24 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Removed an incorrect difficulty definition from `Evacuation` and adjusted the AI bomber attack patterns. [[#21244](https://github.com/OpenRA/OpenRA/pull/21244 "Change bombers, remove Hard from Evacuation")]
 * Polished spy disguise targeting. [[#21277](https://github.com/OpenRA/OpenRA/pull/21277 "Don't allow to unspy a spy")]
 * Balance Changes: adapt to community BI 4.3 rules [[#21544](https://github.com/OpenRA/OpenRA/pull/21544 "RA balance update")]
+   - Thief health 8000 (up from 5000), speed 72 (up from 68)
+   - Grenadier cost 150 (down from 160)
+   - Tanya cost 1800 (up from 1500)
+   - Iron Curtain cost 2000 (up from 1500)
+   - Tesla coil power consumption 80 (down from 100)
+   - Ranger health 18000 (up from 15000)
+   - Light tank health 23000 (down from 26000)
+   - Heavy tank speed 64 (up from 60)
+   - Demo truck wood damage 40 then 55 (up from 25 then 50)
+   - Mobile Gap Generator creates shroud 7c0 (up from 6c0)
+   - V2 Rocket Launcher reload delay 215 (down from 240)
+   - Infantry detection 1c512 (up from 1c0)
+   - Flame Tower detects cloak 5 cells (down from 6)
+   - Rocket soldier anti-air tracking 9c0 (down from 11c0)
+   - Yak min range 2c512 (down from 3c0)
+   - Sub Pen power 20 (down from 30)
+   - Shipyard power 20 (down from 30)
+   - Naval transport cost 500 (down from 700), speed 115 (down from 128), health 40000 (up from 35000)
 
 **Tiberian Dawn**
 
