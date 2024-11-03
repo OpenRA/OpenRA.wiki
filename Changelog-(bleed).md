@@ -81,6 +81,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 * Fixed map import utility command mixing up barbed and wooden fences. [[#21373](https://github.com/OpenRA/OpenRA/pull/21373 "Fix RA+CnC map import of BARB/FENC")]
 * Removed an incorrect difficulty definition from `Evacuation` and adjusted the AI bomber attack patterns. [[#21244](https://github.com/OpenRA/OpenRA/pull/21244 "Change bombers, remove Hard from Evacuation")]
 * Polished spy disguise targeting. [[#21277](https://github.com/OpenRA/OpenRA/pull/21277 "Don't allow to unspy a spy")]
+* Balance Changes: adapt to community BI 4.3 rules [[#21544](https://github.com/OpenRA/OpenRA/pull/21544 "RA balance update")]
 
 **Tiberian Dawn**
 
