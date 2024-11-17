@@ -115,7 +115,7 @@ Allow queueing up scatter and move Nudge to an activity")]
 **Dune 2000**
 
 * Added support for higher colour depth R16 sprites in D2k (instead of R8). [[#21240](https://github.com/OpenRA/OpenRA/pull/21240 "Use higher colour depth R16 sprites in D2k."), [#21258](https://github.com/OpenRA/OpenRA/pull/21258 "Replace D2k 8-bit custom tiles with 16-bit equivalents"), [#21372](https://github.com/OpenRA/OpenRA/pull/21372 "Replace BLOXMAS.R8 with R16 eqivalent"), [#21462](https://github.com/OpenRA/OpenRA/pull/21462 "Make MiniYaml inherits and removal more flexible"), [#21508](https://github.com/OpenRA/OpenRA/pull/21508 "Fix mod content installers.")]
-* Added a delay to the CHAOM space frigate before and after unloading cargo. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
+* Added a delay to the CHOAM space frigate before and after unloading cargo. [[#21107](https://github.com/OpenRA/OpenRA/pull/21107 "Add more airdrop options")]
 * Added temporary cloaking to the Saboteur. [[#20824](https://github.com/OpenRA/OpenRA/pull/20824 "Added manual Saboteur cloaking"), [#21001](https://github.com/OpenRA/OpenRA/pull/21001 "Remove a bogus CanDeploy check from order resolving for charge deploys")]
 * Added unique player join/leave and lobby option change sounds. [[#21265](https://github.com/OpenRA/OpenRA/pull/21265 "Add unique beacon and join/leave/change sounds in lobby"), [#21566](https://github.com/OpenRA/OpenRA/pull/21566 "Add sounds on joining and leaving skirmish menu")]
 * Added a 6 minute delay before the Shai Hulud spawns. 3.3 minutes for singleplayer. [[#21227](https://github.com/OpenRA/OpenRA/pull/21227 "Add initial delay for ActorSpawnManager")]
