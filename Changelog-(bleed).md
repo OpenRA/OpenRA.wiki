@@ -15,4 +15,6 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Packaging**
 
+* Updated DependancyModel 6.0.2. [[#21657](https://github.com/OpenRA/OpenRA/pull/21657 "Fix unrelated CVE warnings")]
+
 **Utility**
