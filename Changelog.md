@@ -3,7 +3,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Upcoming Release**
 -------------------------
 
-Fix carryalls picking up the shadow 👻. [[#21646](https://github.com/OpenRA/OpenRA/pull/21646 "Fix Animation shadow to account for height.")]
+* Fixed carryalls picking up the shadow 👻. [[#21646](https://github.com/OpenRA/OpenRA/pull/21646 "Fix Animation shadow to account for height.")]
+* Updated `DependancyModel` to 6.0.2. [[#21657](https://github.com/OpenRA/OpenRA/pull/21657 "Fix unrelated CVE warnings")]
 
 **Playtest 20241116**
 -------------------------
