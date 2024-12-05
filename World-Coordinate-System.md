@@ -42,8 +42,10 @@ Location on a map.
 ---
 
 ## Images
-Courtesy of [Phrohdoh](https://github.com/Phrohdoh), [FRenzy](https://github.com/FRenzy-OpenRA)
+Courtesy of [Phrohdoh](https://github.com/Phrohdoh), [FRenzy](https://github.com/FRenzy-OpenRA), [Ashley Newson](https://github.com/ashleynewson)
 ### Various
 ![Various demonstrated](http://i.imgur.com/nWJZO8x.png)
 ### MPos
 ![MPos demonstrated](http://i.imgur.com/HDTM90d.png)
+### CPos, MPos, WPos, memory, and map.bin layout
+![coordinates-export](https://github.com/user-attachments/assets/1ff080df-4382-4490-96bf-3106012e3a96)
