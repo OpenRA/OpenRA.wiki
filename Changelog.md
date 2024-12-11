@@ -5,7 +5,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed carryalls picking up the shadow 👻. [[#21646](https://github.com/OpenRA/OpenRA/pull/21646 "Fix Animation shadow to account for height.")]
 * Updated `DependancyModel` to 6.0.2. [[#21657](https://github.com/OpenRA/OpenRA/pull/21657 "Fix unrelated CVE warnings")]
-* Fix minimising the window on Windows 10 glitching out. [[#21673](https://github.com/OpenRA/OpenRA/pull/21673 "Revert Restore threaded renderer on Windows in windowed mode.")]
+* Fixed minimizing the window on Windows 10 glitching out. [[#21673](https://github.com/OpenRA/OpenRA/pull/21673 "Revert Restore threaded renderer on Windows in windowed mode.")]
+* Fixed broken condition support for `InstantlyRepairable`. [[#21670](https://github.com/OpenRA/OpenRA/pull/21670 "Fix broken condition support for InstantlyRepairable")]
 * Improved translation keys. [[#21659](https://github.com/OpenRA/OpenRA/pull/21659 "Translation Key Fixes Round 2")]
 
 **Playtest 20241116**
