@@ -5,6 +5,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Fixed carryalls picking up the shadow 👻. [[#21646](https://github.com/OpenRA/OpenRA/pull/21646 "Fix Animation shadow to account for height.")]
 * Updated `DependancyModel` to 6.0.2. [[#21657](https://github.com/OpenRA/OpenRA/pull/21657 "Fix unrelated CVE warnings")]
+* Updated 'NuGet.CommandLine' to 6.12.1. [[#21664](https://github.com/OpenRA/OpenRA/pull/21664 "Fix \"Package 'NuGet.CommandLine' 4.4.1 has a known moderate severity vulnerability\" #21664")]
 * Fixed minimizing the window on Windows 10 glitching out. [[#21673](https://github.com/OpenRA/OpenRA/pull/21673 "Revert Restore threaded renderer on Windows in windowed mode.")]
 * Fixed broken condition support for `InstantlyRepairable`. [[#21670](https://github.com/OpenRA/OpenRA/pull/21670 "Fix broken condition support for InstantlyRepairable")]
 * Fixed 2 `BaseBuilderBotModule` crashes. [[#21665](https://github.com/OpenRA/OpenRA/pull/21665 "Fix BaseBuilderBotModule.LocomotorsForProducibles.")]
