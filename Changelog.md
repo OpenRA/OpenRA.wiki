@@ -3,6 +3,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Upcoming Release**
 -------------------------
 
+* Added a "Delete selection" button to the map editor, complete with a hotkey. [[#21677](https://github.com/OpenRA/OpenRA/pull/21677 "Add delete button to the map editor")]
 * Fixed carryalls picking up the shadow 👻. [[#21646](https://github.com/OpenRA/OpenRA/pull/21646 "Fix Animation shadow to account for height.")]
 * Updated `DependancyModel` to 6.0.2. [[#21657](https://github.com/OpenRA/OpenRA/pull/21657 "Fix unrelated CVE warnings")]
 * Updated 'NuGet.CommandLine' to 6.12.1. [[#21664](https://github.com/OpenRA/OpenRA/pull/21664 "Fix \"Package 'NuGet.CommandLine' 4.4.1 has a known moderate severity vulnerability\" #21664")]
