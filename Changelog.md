@@ -12,7 +12,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed 2 `BaseBuilderBotModule` crashes. [[#21665](https://github.com/OpenRA/OpenRA/pull/21665 "Fix BaseBuilderBotModule.LocomotorsForProducibles.")]
 * Fixed up new lines and indentations of units descriptions and encyclopedias [[#21675](https://github.com/OpenRA/OpenRA/pull/21675 "Fixup new lines of units descriptions and encyclopedias")]
 * Fixed D2k not loading installed music and video packages. [[#21651](https://github.com/OpenRA/OpenRA/pull/21651 "Fix D2k \"missing\" music and movies")]
-* Improved translation keys. [[#21659](https://github.com/OpenRA/OpenRA/pull/21659 "Translation Key Fixes Round 2")]
+* Improved translation keys. [[#21659](https://github.com/OpenRA/OpenRA/pull/21659 "Translation Key Fixes Round 2"), [#21678](https://github.com/OpenRA/OpenRA/pull/21678 "Minor Addition to Translation Key Fixes Round 2")]
 * Improved Battlefield News dropdown. [[#21672](https://github.com/OpenRA/OpenRA/pull/21672 "Reduce the size of battlefield news when messages are short")]
 
 **Playtest 20241116**
