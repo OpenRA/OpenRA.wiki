@@ -11,11 +11,12 @@ good understanding of economy, unit control, and positioning. Thus, it is
 best to build up a solid intuition for the game first before experimenting.
 
 Much of the content here is adapted from the
-[quasi-official OpenRA Academy](https://academy.openra.net).
+[quasi-official OpenRA Academy](https://academy.openra.net), as well as guides
+written by BeTe and edited by (Not) New.
 
 # Preliminaries
 
-## Structure/unit abbreviations
+## Structure/unit Abbreviations
 
 ### Structures
 
@@ -53,9 +54,9 @@ Much of the content here is adapted from the
 - TTank: Tesla Tank
 - V2: V2 rocket launcher :joy:
 
-## UI mechanics
+## UI Mechanics
 
-### keyboard shortcut syntax
+### Keyboard Shortcut Syntax
 
 Since we will be discussing hotkeys quite a bit, here is some notation:
 
@@ -114,11 +115,12 @@ When units are selected, you can control them as follows:
 
 ## On macro and micro
 
-An RTS such as Red Alert can be split into two sections: macro
-and micro. In essence, macro focuses on managing economy and production,
-while micro is about how individual units are used. It is essential to be
-proficient in both; without good micro, all your units will be thrown at
-the enemy and wasted. Without good macro, you will not have any units to begin with.
+An RTS such as Red Alert can be split into two sections: macro and
+micro. In essence, macro focuses on managing economy and production,
+while micro is about how individual units are used. It is essential to
+be proficient in both; without good micro, all your units will be thrown
+at the enemy and wasted. Without good macro, you will not have any units
+to begin with.
 
 ### Macro
 
@@ -133,7 +135,7 @@ courtesy of SoScared. Reading them is not really neccesary.
 
 The amount of ore on an ore patch matters. On a "dry" mine, harvesters spend
 a lot of time waiting for ore regrowth, leading to less efficient mining. One 
-truck per dry mine. Full, "juicy" mines can support two  harvesters per ore mine.
+truck per dry mine. Full, "juicy" mines can support two harvesters per ore mine.
 Common beginner mistakes include not transferring harvesters to a
 new expansion, and not building refineries *as close as possible* to ore
 patches: every tick spent travelling is a tick not spent harvesting ore.
@@ -142,46 +144,48 @@ Another important thing to note is that having more production makes production
 faster, up to 7 barracks/helipads/airfields/naval yards/sub pens. The maximum
 number of facilities is 4 for WFs.
 
+Many newer players think opponents win because of better maneuvers,
+higher APM or better tactics. But in fact, most of the time, it's
+macro that has the biggest impact on the outcome of a battle!
+
 ### Micro
 
-Units in OpenRA are simple-minded creatures: unless told  otherwise they will not move,
-firing blindly on the nearest enemy unit. Therefore it is the job of the commander to aid
-units in overcoming these base instincts and make use of them to their full effectiveness:
-tanks can be commanded to go forth and crush enemy infantry, artillery (and especially V2s)
-to target the centre of mass, and pillboxes ordered to prioritise expensive rocket soldiers.
+Units in OpenRA are simple-minded creatures: unless told  otherwise they
+will not move, firing blindly on the nearest enemy unit. Therefore it is
+the job of the commander to aid units in overcoming these base instincts
+and make use of them to their full effectiveness: tanks can be commanded
+to go forth and crush enemy infantry, artillery (and especially V2s) to
+target the centre of mass, and pillboxes ordered to prioritise expensive
+rocket soldiers.
 
-However, it should be noted that these tactics require extensive
-clicking. As a new player, you probably should not focus too much on
-micro. Macro alone can be overwhelming to a player new to RTS. 
-Macro should be prioritised first, as it lays down the foundation for the game. 
-While a smaller army can win in the face of a larger but poorly microed force,
-exceptional skill, far beyond the grasp of a novice, is required to do so. For this
-reason, many micro tips will only be mentioned later on in this guide.
+However, as mentioned above, it should be noted that these tactics
+require extensive clicking. As a new player, you should not place
+focus on micro. Macro alone can be overwhelming to a player new to RTS.
+Macro should above all else be prioritised, as it lays down the foundation
+for the game.  While a smaller army can win in the face of a larger
+but poorly microed force, exceptional skill, far beyond the grasp of
+a novice, is required to do so. For this reason, many micro tips will
+only be mentioned later on in this guide.
 
-# Basic build orders
+# Basic Build Orders
 
-First of all, it's recommended to watch casts of good players; a picture is worth a
-thousand words and a video with explanations is worth much more. Two prominent
-active channels are [Blackend's](https://www.youtube.com/@Blackeneds_Barracks) and
-[FiveAces'](https://www.youtube.com/@CovertFlobert), with the former being more
-educational these days. Watch these to get a feel for what players do.
+In Red Alert, you need to produce units to win. To produce units,
+you need money.  To get money, you need refineries and ore trucks at
+different patches on the map.  Thus these builds aim to help you get a
+second MCV to expand, while setting up sustainable economy and production,
+in particular infantry production; quoting Orb, "infantry are the damage
+dealers and your means to kill an opponent. The rest are simply tools. You
+can win without armour or air. You can't win without infantry."
 
-In Red Alert, you need to produce units to win. To produce units, you need money.
-To get money, you need refineries and ore trucks at different patches on the map.
-Thus these builds aim to help you get a second MCV to expand, while setting up
-sustainable economy and production, in particular infantry production; quoting Orb,
-"infantry are the damage dealers and your means to kill an opponent. The rest are
-simply tools. You can win without armour or air. You can't win without infantry."
+## Double Refinery
 
-## Double refinery
-
-Also known as the 2ref BO, this opening, in the words of Happy, "allows an early
-army to be produced to pressure early on. \[It allows you to\] gain oil
-derricks, maintain map control, poke at enemy bases, or sit at base and make
-sure you won't lose to any cheese." Being the most "flexible" and safe build
-order, it has also become the most popular in the 1v1 scene. However, this dominance
-has led some, albeit ignorantly, to believe that it is the *only* build order practiced by
-competitive players.
+Also known as the 2ref BO, this opening, in the words of Happy, "allows an
+early army to be produced to pressure early on. \[It allows you to\] gain
+oil derricks, maintain map control, poke at enemy bases, or sit at base
+and make sure you won't lose to any cheese." Being the most "flexible"
+and safe build order, it has also become the most popular in the 1v1
+scene. However, this dominance has led some, albeit ignorantly, to believe
+that it is the *only* build order practiced by competitive players.
 
 - The basic build order is: PP-RAX-REF-REF-PP-WF-REF-SD-PP-RAX-RAX-REF(place at
   expansion).
@@ -197,12 +201,12 @@ competitive players.
   ratio of 10:5 (2:1) rifles to rockets is recommended.
 - As soon as the second harvester is fresh out of the WF, the SD should also be
   ready for placement at 03:40. After placing it build an MCV (it should be
-  ready at 04:20) and unlimited medium/heavy tanks.
+  ready at **04:20**) and unlimited medium/heavy tanks.
 
 Kaution has made a useful [tutorial](https://youtu.be/XLyufo_VK9o) on this
 build.
 
-## War factory first/single refinery
+## War Factory First/Single Refinery
 Abbreviated as wf1st or 1ref, this build is more greedy, having much less income in the
 hyper-early game (sub 1min) and thus sacrifices early army and map control, but gives a
 faster MCV (~4min) and potentially better army and economy scaling. This build can be
@@ -233,7 +237,42 @@ After you get your expansion MCV out:
 - Build a powerplant and two barracks.
 - Repeat this step again, for a total of 7 barracks (max infantry production).
 
-# TODO
+Additionally, it's recommended to watch casts of good
+players; a picture is worth a thousand words and a video with
+explanations is worth much more. Two prominent active channels
+are [Blackend's](https://www.youtube.com/@Blackeneds_Barracks) and
+[FiveAces'](https://www.youtube.com/@CovertFlobert), with the former
+being more educational these days. Watch these to get a feel for what
+players do.
+
+# Scouting
+Attacking is an important skill; it's how you win a game after all. Of
+similar importance is learning to defend from attacks. However
+one other crucial skill in the game that many newbies miss is the
+*scouting*. Without it, it is impossible to know *where* and *when*
+to attack; sending your whole army into a heavily- fortified position
+is a great way to speedrun the game--losing it that is.
+
+There are two main ways of scouting in OpenRA: active and passive scouting.
+
+## Passive Scouting
+This is the "main" form of scouting in this game. Passive scouting
+involves placing rifle scouts around the map to cover important points
+where your opponent can come from. The sooner you figure out where
+your opponent is, the more time you'll have to prepare a defense or
+counterattack. If there is an attack coming that way, the rifle scout
+will get killed, but it would have given its life for the valuable
+information. In the following game example, our defender spotted the
+army on time and was able to prepare a defense. (TODO)
+
+## Active Scouting
+Active scouting takes more effort but can tell you much more about
+the opponent's base, tech level, army locations etc. It involves
+running around with a light vehicle (ranger/flak truck is ideal)
+and scouting out things. Have good control so as to not lose your
+scout! This is usually done in the earlygame to find the main army
+and scout out rushes, but as you get better at multitasking you
+will find yourself doing this in the midgame as well.
 
 # Intermediate
 ## Tips and tricks
