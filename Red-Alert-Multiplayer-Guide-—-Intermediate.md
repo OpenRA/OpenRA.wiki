@@ -27,17 +27,16 @@ sneak an army in that way. The opponent's economy is a prime target;
 ore trucks are defenseless and expensive to rebuild.
 
 ## How
-
-### Concaves This is a term you will hear mentioned a lot, and
-for good reason: it is one of the biggest determinants of how
-engagements go. A wide formation with tanks in front can have a
-huge impact on the outcome of a fight. It's so significant, that
-in some situations, it can allow you to defeat an army more than
-twice as large. Let's see an example of Masters RAGL match [Fazzar vs
-Blackend](https://www.youtube.com/watch?v=aTP9K1G7eVU.) They both had
-good micro and similar army size, but Fazzar had a wider concave, and
-was thus able to eat up Blackend's army.
-Let’s take a look at a few screenshots (TODO)
+### Concaves
+This is a term you will hear mentioned a lot, and for good reason: it is
+one of the biggest determinants of how engagements go. A wide formation
+with tanks in front can have a huge impact on the outcome of a fight. It's
+so significant, that in some situations, it can allow you to defeat an
+army more than twice as large. Let's see an example of Masters RAGL match
+[Fazzar vs Blackend](https://www.youtube.com/watch?v=aTP9K1G7eVU.) They
+both had good micro and similar army size, but Fazzar had a wider concave,
+and was thus able to eat up Blackend's army.  Let’s take a look at a
+few screenshots (TODO)
 
 ### Tank Usage
 - as a meatshield
