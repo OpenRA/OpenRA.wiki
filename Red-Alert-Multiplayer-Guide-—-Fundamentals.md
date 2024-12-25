@@ -131,7 +131,7 @@ is the best advice. Exact calculations are available
 [here](https://cdn.discordapp.com/attachments/543298338028650496/550396317365436416/RA_Income_and_Spending.docx?ex=666162c3&is=66601143&hm=81fa0057825b1d19cdd81ba92197d1bc9660cce21878f3057eaded862b5c05e5&)
 and
 [here](https://docs.google.com/spreadsheets/d/1c68_q5Q6AfilHMNPqb1juV4jDJ6gWVY0FRDfIfMm0S0/edit?usp=sharing),
-courtesy of SoScared. Reading them is not really neccesary.
+courtesy of SoScared. Reading them is not really necessary.
 
 The amount of ore on an ore patch matters. On a "dry" mine, harvesters spend
 a lot of time waiting for ore regrowth, leading to less efficient mining. One 
