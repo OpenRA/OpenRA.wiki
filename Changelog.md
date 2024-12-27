@@ -5,17 +5,19 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 * Added a "Delete selection" button to the map editor, complete with a hotkey. [[#21677](https://github.com/OpenRA/OpenRA/pull/21677 "Add delete button to the map editor")]
 * Fixed carryalls picking up the shadow 👻. [[#21646](https://github.com/OpenRA/OpenRA/pull/21646 "Fix Animation shadow to account for height.")]
-* Updated `DependancyModel` to 6.0.2. [[#21657](https://github.com/OpenRA/OpenRA/pull/21657 "Fix unrelated CVE warnings")]
-* Updated 'NuGet.CommandLine' to 6.12.1. [[#21664](https://github.com/OpenRA/OpenRA/pull/21664 "Fix \"Package 'NuGet.CommandLine' 4.4.1 has a known moderate severity vulnerability\" #21664")]
 * Fixed minimizing the window on Windows 10 glitching out. [[#21673](https://github.com/OpenRA/OpenRA/pull/21673 "Revert Restore threaded renderer on Windows in windowed mode.")]
 * Fixed broken condition support for `InstantlyRepairable`. [[#21670](https://github.com/OpenRA/OpenRA/pull/21670 "Fix broken condition support for InstantlyRepairable")]
-* Fixed 2 `BaseBuilderBotModule` crashes. [[#21665](https://github.com/OpenRA/OpenRA/pull/21665 "Fix BaseBuilderBotModule.LocomotorsForProducibles.")]
-* Fixed up new lines and indentations of units descriptions and encyclopedias [[#21675](https://github.com/OpenRA/OpenRA/pull/21675 "Fixup new lines of units descriptions and encyclopedias")]
+* Fixed a couple of crashes in `BaseBuilderBotModule`. [[#21665](https://github.com/OpenRA/OpenRA/pull/21665 "Fix BaseBuilderBotModule.LocomotorsForProducibles.")]
+* Fixed up new lines and indentations of units descriptions and encyclopedias. [[#21675](https://github.com/OpenRA/OpenRA/pull/21675 "Fixup new lines of units descriptions and encyclopedias")]
 * Fixed D2k not loading installed music and video packages. [[#21651](https://github.com/OpenRA/OpenRA/pull/21651 "Fix D2k \"missing\" music and movies")]
 * Fixed issues with queueing Harvester orders. [[#21662](https://github.com/OpenRA/OpenRA/pull/21662 "Fix harvesters refusing to allow queuing up docking orders when invalid")]
 * Fixed queueing of Saboteur cloak order. [[#21661](https://github.com/OpenRA/OpenRA/pull/21661 "Add deploy while moving to Saboteur")]
 * Improved translation keys. [[#21659](https://github.com/OpenRA/OpenRA/pull/21659 "Translation Key Fixes Round 2"), [#21678](https://github.com/OpenRA/OpenRA/pull/21678 "Minor Addition to Translation Key Fixes Round 2")]
 * Improved Battlefield News dropdown. [[#21672](https://github.com/OpenRA/OpenRA/pull/21672 "Reduce the size of battlefield news when messages are short")]
+
+**Packaging**
+* Updated `DependancyModel` to 6.0.2. [[#21657](https://github.com/OpenRA/OpenRA/pull/21657 "Fix unrelated CVE warnings")]
+* Updated `NuGet.CommandLine` to 6.12.1. [[#21664](https://github.com/OpenRA/OpenRA/pull/21664 "Fix \"Package 'NuGet.CommandLine' 4.4.1 has a known moderate severity vulnerability\" #21664")]
 
 **Playtest 20241116**
 -------------------------
