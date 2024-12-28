@@ -1,6 +1,6 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Upcoming Release**
+**Playtest 20241228**
 -------------------------
 
 * Added a "Delete selection" button to the map editor, complete with a hotkey. [[#21677](https://github.com/OpenRA/OpenRA/pull/21677 "Add delete button to the map editor")]
