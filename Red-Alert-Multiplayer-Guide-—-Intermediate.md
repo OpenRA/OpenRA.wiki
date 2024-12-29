@@ -39,7 +39,7 @@ and was thus able to eat up Blackend's army.  Let’s take a look at a
 few screenshots (TODO)
 
 ### Tank Usage
-- as a meatshield
+- As a meatshield
 
     In big army blobs, tanks are not meant to deal damage, but to soak
     damage from the enemy army, while your rifles and rockets inflict
@@ -47,21 +47,21 @@ few screenshots (TODO)
     tanks in front of your infantry. **This is the most important use
     for tanks.**
 
-- to crush
+- To crush
 
     You can use tanks to crush infantry or to make them go prone which
     can be a huge deal. It's also important to learn when to send tanks
     in for crushing. Against many rockets, it’s better to keep your
     tanks close to your army until the number of rockets has decreased.
 
-- as anti-armour damage
+- As anti-armour damage
 
     Of course, you still can use tanks to target-fire other tanks or
     static defenses (tank shells do a fair amount of damage to other
     tanks) but their primary use is to soak damage. This does take micro
     so don't bother with this if you can't keep up.
 
-- as harvester hunters
+- As harvester hunters
 
     Since they have good anti-armour damage, you can use them to hunt the
     opponent's harvesters. This is quite common. This gives the opponent
@@ -72,13 +72,24 @@ few screenshots (TODO)
     of the aggression in a game due to the small commitment (one or two
     tanks) and their mobility allowing for a quick retreat once noticed.
 
-# Tips and tricks
-## Macro
-- It may initially seem like a good idea to have "float": more than $2000 credits on
-  hand; more money is good, isn't it? This is actually not the case. Credits have
-  exactly zero use in combat: having an extra tank or two, or an extra radar dome
-  over your opponent, is much better than having an extra thousand or so spare cash
-  sitting in your (unnumbered Swiss) bank account. So if you find yourself floating,
-  build more barracks or tech, or even an extra WF. A prime example of this is on a
-  1ref build, where you can usually build 3 or even 4 barracks on your first
-  expansion because of the harder eco scaling.
+# Teching up
+**Don’t be late with tech structures and units. Even 10-20 seconds can
+decide a game sometimes.** A common mistake made by most players—not
+just beginners—is being too late with technology structures and
+units. There are many factors behind when to do so, but just keep in mind
+that building Tier 2 (Radar Dome as requirement) and Tier 3 (tech center
+as requirement) units and structures will help you to win.  Let's consider
+the following radical and simplified example: assuming that you and your
+opponent are exactly the same in macro, economy, technology and everything
+else in the game is in a stalemate. The map is locked, both sides have
+strong defenses, and their armies are in good positions. Can you imagine
+how you'd feel if your opponent built a Nuke Silo 20 seconds before you
+did, and the nuke timer starts ticking? Once an A-Bomb is launched, the
+game is most likely lost. It will force you to be anxious, and rush in
+to try to kill his army, probably losing you the game . The alternative
+is to wait and be wiped out by an A-Bomb. And we speak only of 20 seconds.
+
+A good heurestic to *when* to tech up is just as soon as possible,
+**after infantry production has been max'd out.** After your second
+expansion and 7 rax, your economy should be able to support a radar
+dome and some airfields/helipads.
