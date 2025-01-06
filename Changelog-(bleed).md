@@ -12,6 +12,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 **Dune 2000**
 
 **Engine and Modding**
+- Added the option for maps to set a limit on the size of the viewport. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
 
 **Packaging**
 
