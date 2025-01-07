@@ -16,5 +16,6 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Packaging**
 - Removed support for compiling and running via Mono. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠")]
+- Removed support FreeBSD. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠")]
 
 **Utility**
