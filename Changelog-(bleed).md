@@ -19,3 +19,4 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Removed support FreeBSD. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠")]
 
 **Utility**
+- Added links to the source code to engine documentation. [[#21692](https://github.com/OpenRA/OpenRA/pull/21692 "Add filenames to Trait/Weapon/SpriteSequence docs metadata.")]
