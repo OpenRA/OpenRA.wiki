@@ -5,6 +5,8 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **General improvements**
 
+- Fixed units continuing to follow out of range the unattackable targets [[#21636](https://github.com/OpenRA/OpenRA/pull/21636 "Avoid unit continuing to follow the unattackable target around #21636")]
+
 **Red Alert**
 
 **Tiberian Dawn**
