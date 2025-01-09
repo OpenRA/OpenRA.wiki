@@ -9,6 +9,8 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Red Alert**
 
+- Added RA procedural map generator. [[#21637](https://github.com/OpenRA/OpenRA/pull/21637 "Add experimental RA procedural map generator")]
+
 **Tiberian Dawn**
 
 **Dune 2000**
