@@ -14,7 +14,7 @@ OpenRA.Utility.exe cnc --import-td-map filename.ini
 OpenRA.Utility.exe ra --import-ra-map filename.ini
 OpenRA.Utility.exe d2k --import-d2k-map filename.map TILESET
 ```
-where TILESET is something like `BLOXBASE.R8` (also see [D2k Mission Map Tilesets](https://github.com/OpenRA/OpenRA/wiki/Mission-Map-Tilesets)).
+where TILESET is something like `BLOXBASE.R8` (also see [[D2k Map Tilesets]]).
 
 The converted map will be saved in the current working directory as `filename.oramap`.
 
