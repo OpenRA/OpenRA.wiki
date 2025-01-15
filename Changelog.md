@@ -1,5 +1,10 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Upcoming Release**
+-------------------------
+
+* Fixed Tiberian Dawn mission nod-06c secondary capture objective not working. [[#21699](https://github.com/OpenRA/OpenRA/pull/21699 "Correct nod-06c capture objective")
+
 **Playtest 20241228**
 -------------------------
 
