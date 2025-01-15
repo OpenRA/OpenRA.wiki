@@ -21,7 +21,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added the option for maps to set a limit on the size of the viewport. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
 
 **Packaging**
-- Removed support for compiling and running via Mono. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠")]
+- Removed support for compiling and running via Mono. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types.")]
 - Removed support FreeBSD. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠")]
 
 **Documentation**
