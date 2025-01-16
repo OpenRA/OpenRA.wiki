@@ -9,7 +9,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Red Alert**
 
-- Added RA procedural map generator. [[#21637](https://github.com/OpenRA/OpenRA/pull/21637 "Add experimental RA procedural map generator"), [#21704](https://github.com/OpenRA/OpenRA/pull/21704 "Fix map generator failures due to broken TilingPath edge extension")]
+- Added RA procedural map generator. [[#21637](https://github.com/OpenRA/OpenRA/pull/21637 "Add experimental RA procedural map generator"), [#21704](https://github.com/OpenRA/OpenRA/pull/21704 "Fix map generator failures due to broken TilingPath edge extension"), [#21707](https://github.com/OpenRA/OpenRA/pull/21707 "Fix an out-of-bounds CellLayer access in RaMapGenerator")]
 
 **Tiberian Dawn**
 
