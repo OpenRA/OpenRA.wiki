@@ -27,6 +27,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Documentation**
 - Added links to GitHub source code in the online documentation. [[#21694](https://github.com/OpenRA/OpenRA/pull/21694 "Added link to GH source code to online documentation")]
+- Improved documentation scripts. [[#21696](https://github.com/OpenRA/OpenRA/pull/21696 "Improve utility documentation extraction")]
 
 **Utility**
 - Added links to the source code to engine documentation. [[#21692](https://github.com/OpenRA/OpenRA/pull/21692 "Add filenames to Trait/Weapon/SpriteSequence docs metadata.")]
