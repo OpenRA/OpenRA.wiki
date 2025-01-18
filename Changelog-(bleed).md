@@ -26,7 +26,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Removed support FreeBSD. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠")]
 
 **Documentation**
-- Added links to GitHub source code in the online documentation. [[#21694](https://github.com/OpenRA/OpenRA/pull/21694 "Added link to GH source code to online documentation")]
+- Added links to GitHub source code in the online documentation. [[#21694](https://github.com/OpenRA/OpenRA/pull/21694 "Added link to GH source code to online documentation"), [#21714](https://github.com/OpenRA/OpenRA/pull/21714 "Fix bleed documentation")]
 - Improved documentation scripts. [[#21696](https://github.com/OpenRA/OpenRA/pull/21696 "Improve utility documentation extraction")]
 
 **Utility**
