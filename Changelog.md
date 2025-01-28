@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed Tiberian Dawn mission nod-06c secondary capture objective not working. [[#21699](https://github.com/OpenRA/OpenRA/pull/21699 "Correct nod-06c capture objective")]
 * Fixed owner tooltip being visible for D2k special mission Outposts [[#21723](https://github.com/OpenRA/OpenRA/pull/21723 "Hide owner row for D2k special mission Outposts")]
 * Fixed Dune 2000 mission ordos-04 crashing. [[#21708](https://github.com/OpenRA/OpenRA/pull/21708 "Fix ordos-04 to use internal bot names.")]
+* Fixed game save / load notifications not playing on RA missions monster-tank-madness and mousetrap. [[#21725](https://github.com/OpenRA/OpenRA/pull/21725 "Restore StartGameNotification in missions")]
 * Fixed lua API lying that actors they occupy space or have a facing. [[#21684](https://github.com/OpenRA/OpenRA/pull/21684 "Don't bind bogus Location or Facing lua properties for actors without Location or Facing")]
 
 **Playtest 20241228**
