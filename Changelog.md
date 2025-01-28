@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed Outpost owner tooltip being visible for D2K missions ordos-04 and harkonnen-05. [[#21723](https://github.com/OpenRA/OpenRA/pull/21723 "Hide owner row for D2k special mission Outposts")]
 * Fixed Dune 2000 mission ordos-04 crashing. [[#21708](https://github.com/OpenRA/OpenRA/pull/21708 "Fix ordos-04 to use internal bot names.")]
 * Fixed game save / load notifications not playing on RA missions monster-tank-madness and mousetrap. [[#21725](https://github.com/OpenRA/OpenRA/pull/21725 "Restore StartGameNotification in missions")]
+* Fixed RA allies-08b mission objective referring to the wrong direction. [[#21724](https://github.com/OpenRA/OpenRA/pull/21724 "Fix some campaign Fluent keys")]
 * Fixed lua API lying that actors they occupy space or have a facing. [[#21684](https://github.com/OpenRA/OpenRA/pull/21684 "Don't bind bogus Location or Facing lua properties for actors without Location or Facing")]
 
 **Playtest 20241228**
