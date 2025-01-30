@@ -3,6 +3,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Upcoming Release**
 -------------------------
 
+* Fixed Red Alert desert bridges being unrapairable from the north. [[#21731](https://github.com/OpenRA/OpenRA/pull/21731 "Fix unrepairable desert bridge")]
 * Fixed Tiberian Dawn mission nod-06c secondary capture objective not working. [[#21699](https://github.com/OpenRA/OpenRA/pull/21699 "Correct nod-06c capture objective")]
 * Fixed Outpost owner tooltip being visible for D2K missions ordos-04 and harkonnen-05. [[#21723](https://github.com/OpenRA/OpenRA/pull/21723 "Hide owner row for D2k special mission Outposts")]
 * Fixed Dune 2000 mission ordos-04 crashing. [[#21708](https://github.com/OpenRA/OpenRA/pull/21708 "Fix ordos-04 to use internal bot names.")]
