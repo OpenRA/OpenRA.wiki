@@ -11,6 +11,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed RA allies-08b mission objective referring to the wrong direction. [[#21724](https://github.com/OpenRA/OpenRA/pull/21724 "Fix some campaign Fluent keys")]
 * Fixed lua API lying that actors they occupy space or have a facing. [[#21684](https://github.com/OpenRA/OpenRA/pull/21684 "Don't bind bogus Location or Facing lua properties for actors without Location or Facing")]
 * Fixed D2k harvesters displaying pickup indicators on shellmap. [[#21722](https://github.com/OpenRA/OpenRA/pull/21722 "D2k shellmap: Hide pickup indicators")]
+* Fixed a crash when loading a saved game against bots. [[#21736](https://github.com/OpenRA/OpenRA/pull/21736 "Match the squad check inside .CenterPosition")]
 
 **Playtest 20241228**
 -------------------------
