@@ -12,7 +12,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed lua API lying that actors they occupy space or have a facing. [[#21684](https://github.com/OpenRA/OpenRA/pull/21684 "Don't bind bogus Location or Facing lua properties for actors without Location or Facing")]
 * Improved Lua documentation. [[#21740](https://github.com/OpenRA/OpenRA/pull/21740 "Add Lua documentation details")]
 * Fixed D2k harvesters displaying pickup indicators on shellmap. [[#21722](https://github.com/OpenRA/OpenRA/pull/21722 "D2k shellmap: Hide pickup indicators")]
-* Fixed a crash when loading a saved game against bots. [[#21736](https://github.com/OpenRA/OpenRA/pull/21736 "Match the squad check inside .CenterPosition")]
+* Fixed a crash when loading a saved game against bots. [[#21736](https://github.com/OpenRA/OpenRA/pull/21736 "Match the squad check inside .CenterPosition"), [#21742](https://github.com/OpenRA/OpenRA/pull/21742 "Fix a bad comparison against Target.Invalid")]
 * Updated SDL to 2.32.0. [[#21743](https://github.com/OpenRA/OpenRA/pull/21743 "Update SDL to 2.32.0")]
 
 **Playtest 20241228**
