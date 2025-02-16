@@ -3,17 +3,17 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Upcoming Release**
 -------------------------
 
-* Added a simpler UI for single-player missions, with only difficulty and speed as setting. [[#21710](https://github.com/OpenRA/OpenRA/pull/21710 "Re-add a mini lobby options menu to missionbrowser")]
-* Fixed Red Alert desert bridges being unrapairable from the north. [[#21731](https://github.com/OpenRA/OpenRA/pull/21731 "Fix unrepairable desert bridge")]
+* Added a simpler option selection to the mission browser. [[#21710](https://github.com/OpenRA/OpenRA/pull/21710 "Re-add a mini lobby options menu to missionbrowser")]
+* Fixed Red Alert desert bridges being unrepairable from the north. [[#21731](https://github.com/OpenRA/OpenRA/pull/21731 "Fix unrepairable desert bridge")]
+* Fixed crashes when creating a game save in a match against bots. [[#21736](https://github.com/OpenRA/OpenRA/pull/21736 "Match the squad check inside .CenterPosition"), [#21742](https://github.com/OpenRA/OpenRA/pull/21742 "Fix a bad comparison against Target.Invalid")]
 * Fixed Tiberian Dawn mission nod-06c secondary capture objective not working. [[#21699](https://github.com/OpenRA/OpenRA/pull/21699 "Correct nod-06c capture objective")]
-* Fixed Outpost owner tooltip being visible for D2K missions ordos-04 and harkonnen-05. [[#21723](https://github.com/OpenRA/OpenRA/pull/21723 "Hide owner row for D2k special mission Outposts")]
 * Fixed Dune 2000 mission ordos-04 crashing. [[#21708](https://github.com/OpenRA/OpenRA/pull/21708 "Fix ordos-04 to use internal bot names.")]
+* Fixed Outpost owner tooltip being visible for Dune 2000 missions ordos-04 and harkonnen-05. [[#21723](https://github.com/OpenRA/OpenRA/pull/21723 "Hide owner row for D2k special mission Outposts")]
 * Fixed game save / load notifications not playing on RA missions monster-tank-madness and mousetrap. [[#21725](https://github.com/OpenRA/OpenRA/pull/21725 "Restore StartGameNotification in missions")]
-* Fixed RA allies-08b mission objective referring to the wrong direction. [[#21724](https://github.com/OpenRA/OpenRA/pull/21724 "Fix some campaign Fluent keys")]
-* Fixed lua API lying that actors they occupy space or have a facing. [[#21684](https://github.com/OpenRA/OpenRA/pull/21684 "Don't bind bogus Location or Facing lua properties for actors without Location or Facing")]
+* Fixed Red Alert allies-08b mission objective referring to the wrong direction. [[#21724](https://github.com/OpenRA/OpenRA/pull/21724 "Fix some campaign Fluent keys")]
+* Fixed Dune 2000 harvesters displaying pickup indicators on the shellmap. [[#21722](https://github.com/OpenRA/OpenRA/pull/21722 "D2k shellmap: Hide pickup indicators")]
+* Fixed lua API lying that actors occupy space or have a facing. [[#21684](https://github.com/OpenRA/OpenRA/pull/21684 "Don't bind bogus Location or Facing lua properties for actors without Location or Facing")]
 * Improved Lua documentation. [[#21740](https://github.com/OpenRA/OpenRA/pull/21740 "Add Lua documentation details")]
-* Fixed D2k harvesters displaying pickup indicators on shellmap. [[#21722](https://github.com/OpenRA/OpenRA/pull/21722 "D2k shellmap: Hide pickup indicators")]
-* Fixed a crash when loading a saved game against bots. [[#21736](https://github.com/OpenRA/OpenRA/pull/21736 "Match the squad check inside .CenterPosition"), [#21742](https://github.com/OpenRA/OpenRA/pull/21742 "Fix a bad comparison against Target.Invalid")]
 * Updated SDL to 2.32.0. [[#21743](https://github.com/OpenRA/OpenRA/pull/21743 "Update SDL to 2.32.0")]
 
 **Playtest 20241228**
