@@ -25,7 +25,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 * Added `ZOffset` to `TeslaZap` projectile. [[#21685](https://github.com/OpenRA/OpenRA/pull/21685 "Add z offset to TeslaZap")]
 
 **Packaging**
-- Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0")]
+- Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0"), [#21745](https://github.com/OpenRA/OpenRA/pull/21745 "Enable Net 7 and Net 8 style rules.")]
 - Removed FreeBSD packaging. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠")]
 
 **Documentation**
