@@ -15,6 +15,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed lua API lying that actors occupy space or have a facing. [[#21684](https://github.com/OpenRA/OpenRA/pull/21684 "Don't bind bogus Location or Facing lua properties for actors without Location or Facing")]
 * Improved Lua documentation. [[#21740](https://github.com/OpenRA/OpenRA/pull/21740 "Add Lua documentation details")]
 * Updated SDL to 2.32.0. [[#21743](https://github.com/OpenRA/OpenRA/pull/21743 "Update SDL to 2.32.0")]
+* Additional string changes. [[#21750](https://github.com/OpenRA/OpenRA/pull/21750 "Adjust to a 4 space standard")]
 
 **Playtest 20241228**
 -------------------------
