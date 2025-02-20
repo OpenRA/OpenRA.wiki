@@ -1,6 +1,6 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Upcoming Release**
+**Playtest 20250220**
 -------------------------
 
 * Added a simpler option selection to the mission browser. [[#21710](https://github.com/OpenRA/OpenRA/pull/21710 "Re-add a mini lobby options menu to missionbrowser")]
