@@ -1,5 +1,10 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
+**Upcoming Release**
+-------------------------
+
+* Added graceful handling for invalid factions. [[#21756](https://github.com/OpenRA/OpenRA/pull/21756 "Sanitize saved skirmish factions.")]
+
 **Playtest 20250220**
 -------------------------
 
