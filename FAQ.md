@@ -9,6 +9,7 @@ Table of content:
 - [Where do bugs go?](#where-do-bugs-go)
 - [How can I help?](#how-can-i-help)
 - [Do I need the original RA/C&C game installed?](#do-i-need-the-original-racc-game-installed)
+  - [Where are the Soviet campaign videos after importing the Remastered Collection?](#where-are-the-soviet-campaign-videos-after-importing-the-remastered-collection)
 - [Is that legal?](#is-that-legal)
 - [This is not true to the original!](#this-is-not-true-to-the-original)
 - [Some hotkeys do not work under Linux!](#some-hotkeys-do-not-work-under-linux)
@@ -74,7 +75,10 @@ Get involved! There are a few ways you can do this.
 * Join the community: The [forums](https://forum.openra.net) as well as [IRC chat](irc://chat.freenode.net/openra) are a great place for future mod discussions and game-play ideas.
 
 ## Do I need the original RA/C&C game installed?
-No. OpenRA is completely standalone. When you run the game for the first time, it will download a copy of the game's files that it needs to run, or it will extract the game's files from the CD.
+No. OpenRA is completely standalone. When you run the game for the first time, it will download a copy of the game's files that it needs to run, or it will extract the game's files from the CD or digital distributions.
+
+### Where are the Soviet campaign videos after importing the Remastered Collection?
+Electronic Arts didn't include the files. See [Game Content](https://github.com/OpenRA/OpenRA/wiki/Game-Content) on alternative ways to legally obtain them.
 
 ## Is that legal?
 OpenRA is a clean-room implementation of the original Westwood engine based on [reverse engineering](https://en.wikipedia.org/wiki/Reverse_engineering) the game-files without any disassembling, DLL injections or binary patches of the original executables. This is a completely Free/Libre and Open Source real-time strategy engine whose default mods depend on the original game files.
