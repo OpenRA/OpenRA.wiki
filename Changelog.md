@@ -4,6 +4,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 -------------------------
 
 * Added graceful handling for invalid factions. [[#21756](https://github.com/OpenRA/OpenRA/pull/21756 "Sanitize saved skirmish factions.")]
+* Fixed a rare crash in Red Alert soviet-06a and soviet-06b missions. [[#21763](https://github.com/OpenRA/OpenRA/pull/21763 "Fix soviet-06 harvester production crash")]
 
 **Playtest 20250220**
 -------------------------
