@@ -1,4 +1,4 @@
-This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20231010 of OpenRA.
+This documentation displays annotated settings with default values and description. Please do not edit it directly, but add new `[Desc("String")]` tags to the source code. This file has been automatically generated for version release-20250303 of OpenRA.
 
 All settings can be changed by starting the game via a command-line parameter like `Game.Mod=ra`.
 
@@ -71,11 +71,11 @@ Debug:
 ### UUID
 Sysinfo anonymous user identifier.
 
-**Default Value:** d852c022-f06e-4cb2-9c8f-127e2ba686a1
+**Default Value:** 7e85fabb-9124-4fbb-91e2-ea17a0e00651
 
 ```miniyaml
 Debug: 
-	UUID: d852c022-f06e-4cb2-9c8f-127e2ba686a1
+	UUID: 7e85fabb-9124-4fbb-91e2-ea17a0e00651
 ```
 ### DisplayDeveloperSettings
 Enable hidden developer settings in the Advanced settings tab.
@@ -258,15 +258,6 @@ Disable operating-system provided cursor rendering.
 ```miniyaml
 Graphics: 
 	DisableHardwareCursors: False
-```
-### DisableLegacyGL
-Disable legacy OpenGL 2.1 support.
-
-**Default Value:** True
-
-```miniyaml
-Graphics: 
-	DisableLegacyGL: True
 ```
 ### VideoDisplay
 Display index to use in a multi-monitor fullscreen setup.
@@ -470,6 +461,9 @@ For dedicated servers only, treat maps that fail the lint checks as invalid.
 Server: 
 	EnableLintChecks: True
 ```
+### MapPool
+For dedicated servers only, a comma separated list of map uids that are allowed to be used.
+
 ### FloodLimitJoinCooldown
 Delay in milliseconds before newly joined players can send chat messages.
 
