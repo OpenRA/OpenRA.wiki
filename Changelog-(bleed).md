@@ -30,6 +30,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Upgraded to C# 12. [[#21749](https://github.com/OpenRA/OpenRA/pull/21749 "Update LangVersion to C# 12.")]
 - Update C# style rules. [[#21745](https://github.com/OpenRA/OpenRA/pull/21745 "Enable Net 7 and Net 8 style rules."), [#21755](https://github.com/OpenRA/OpenRA/pull/21755 "Fix CA2024"), [#21757](https://github.com/OpenRA/OpenRA/pull/21757 "Fix RCS1257, RCS1258, RCS1261, RCS1262, RCS1265, RCS1266, RCS1267"), [#21754](https://github.com/OpenRA/OpenRA/pull/21754 "Fix IDE0200"), [#21771](https://github.com/OpenRA/OpenRA/pull/21771 "Show current pan behaviour & zoom modifier in input settings.")]
 - Removed FreeBSD packaging. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠")]
+- Improved FlatHub appearance. [[#21765](https://github.com/OpenRA/OpenRA/pull/21765 "Define AppStream brand colors")]
 - CI improvements. [[#21770](https://github.com/OpenRA/OpenRA/pull/21770 "Quiet the chocolatey install")]
 
 **Documentation**
