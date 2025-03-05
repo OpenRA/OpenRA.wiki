@@ -13,10 +13,12 @@ This is the **changelog for the development branch**, not the [the current stabl
 **Red Alert**
 
 - Added procedural map generator. [[#21637](https://github.com/OpenRA/OpenRA/pull/21637 "Add experimental RA procedural map generator"), [#21704](https://github.com/OpenRA/OpenRA/pull/21704 "Fix map generator failures due to broken TilingPath edge extension"), [#21707](https://github.com/OpenRA/OpenRA/pull/21707 "Fix an out-of-bounds CellLayer access in RaMapGenerator"), [#21705](https://github.com/OpenRA/OpenRA/pull/21705 "Generate more elaborate roads"), [#21717](https://github.com/OpenRA/OpenRA/pull/21717 "Fix bounding of circle drawing in CellLayerUtils"), [#21718](https://github.com/OpenRA/OpenRA/pull/21718 "Remove floating points from map generation"), [#21727](https://github.com/OpenRA/OpenRA/pull/21727 "Fix overflow when calculating array quantile index"), [#21728](https://github.com/OpenRA/OpenRA/pull/21728 "Fix illegal ore rings popping up around spawns in generated maps"), [#21721](https://github.com/OpenRA/OpenRA/pull/21721 "Refine map generator spawn placement rules"), [#21737](https://github.com/OpenRA/OpenRA/pull/21737 "Yield focus for map generator text settings"), [#21739](https://github.com/OpenRA/OpenRA/pull/21739 "Add decorative civilian buildings to random maps"), [#21744](https://github.com/OpenRA/OpenRA/pull/21744 "Add tooltips to some map generator settings"), [#21773](https://github.com/OpenRA/OpenRA/pull/21773 "Adjust map generator API")]
+- Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 
 **Tiberian Dawn**
 
 - Added CnC procedural map generator. [[#21702](https://github.com/OpenRA/OpenRA/pull/21702 "Add CnC map generator support")]
+- Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added attack move to civilians. [[#21781](https://github.com/OpenRA/OpenRA/pull/21781 "Add AutoTarget & Selectable to CnC civilians")]
 - Made tile MiniYaml ID's consistent with tileset ids. [[#21700](https://github.com/OpenRA/OpenRA/pull/21700 "Fix tileset MiniYaml keys to be consistent with Ids")]
 
