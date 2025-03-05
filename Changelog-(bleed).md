@@ -17,6 +17,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 **Tiberian Dawn**
 
 - Added CnC procedural map generator. [[#21702](https://github.com/OpenRA/OpenRA/pull/21702 "Add CnC map generator support")]
+- Added attack move to civilians. [[#21781](https://github.com/OpenRA/OpenRA/pull/21781 "Add AutoTarget & Selectable to CnC civilians")]
 - Made tile MiniYaml ID's consistent with tileset ids. [[#21700](https://github.com/OpenRA/OpenRA/pull/21700 "Fix tileset MiniYaml keys to be consistent with Ids")]
 
 **Dune 2000**
