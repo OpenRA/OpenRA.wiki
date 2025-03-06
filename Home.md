@@ -31,6 +31,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [PC Gaming Wiki](https://pcgamingwiki.com/wiki/OpenRA)
 * [OpenRA Editing Forums](https://ppmforums.com/index.php?f=929) at Project Perfect Mod
 * [OpenRA 1v1 Ladder](http://oraladder.net/)
+* [Red Alert Global League](https://ragl.org)
 * [UptimeRobot](https://stats.uptimerobot.com/zDlwMS84DQ) ![Uptime Robot ratio (7 days)](https://img.shields.io/uptimerobot/ratio/7/m795439870-fa67ad094fa91fe56456034c)
 
 
