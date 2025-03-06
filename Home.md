@@ -10,6 +10,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
   * [[development branch|Changelog (bleed)]]
   * [[historical|Historical Changelogs]]
   * [[historical (2015 and older)|Historical Changelogs (2015 and older)]]
+* [Community Discord Server](https://discord.openra.net) - Primary communications channel ![Shield](https://img.shields.io/discord/153649279762694144?style=social&logo=discord)
 
 ### Community Resources
 
@@ -18,7 +19,6 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [API Reference](https://docs.openra.net) - Documentation for modders [![Documentation Status](https://readthedocs.org/projects/openra/badge/?version=release)](https://docs.openra.net/en/release/?badge=release)
 * [OpenRA - Resources](https://resource.openra.net) - Exchange units, maps and replays ![Resources](https://img.shields.io/website?label=resources&up_message=online&url=https%3A%2F%2Fresource.openra.net)
 * IRC: [#openra](ircs://irc.libera.chat:6697/openra) on Libera.Chat ([webchat](https://web.libera.chat/#openra))
-* [Official Community Discord server](https://discord.openra.net) ![Shield](https://img.shields.io/discord/153649279762694144?style=social&logo=discord)
 * [Forums](https://forum.openra.net) - Bulletin Board ![Forums](https://img.shields.io/website?label=forum&up_message=online&url=https%3A%2F%2Fforum.openra.net)
 * [X](https://twitter.com/openra) ![Follower](https://img.shields.io/twitter/follow/openra)
 * [Reddit](https://www.reddit.com/r/openra/) ![Redditors](https://img.shields.io/reddit/subreddit-subscribers/openra?style=social)
