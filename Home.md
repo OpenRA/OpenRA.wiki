@@ -27,7 +27,6 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [Facebook](https://facebook.com/openra)
 * [Bluesky](https://bsky.app/profile/openra.net)
 * [Game Replays](https://www.gamereplays.org/openra/)
-* [OpenRA - Red Alert Wiki](http://openra-red-alert.wikia.com/)
 * [PC Gaming Wiki](https://pcgamingwiki.com/wiki/OpenRA)
 * [OpenRA Editing Forums](https://ppmforums.com/index.php?f=929) at Project Perfect Mod
 * [OpenRA 1v1 Ladder](http://oraladder.net/)
@@ -38,6 +37,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 ## Guides
 
 * [[Playing the game]] - Learn the basics of gameplay
+* [ORA Academy Discord](http://academy.openra.net/) - Learn how to play competitively
 * [[Making maps guide|Mapping]]  - Learn how to make maps with easy and advanced settings
 * [[Modding Guide]] - Learn how to make additional mods for the game, beyond RA and C&C
 * [[Dedicated Server]] - Instructions on how to run an OpenRA game server
