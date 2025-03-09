@@ -38,9 +38,8 @@ See the file `/home/resource/resource-site-update-instructions.md` on the server
 ### Announce
 * [Update the website and battlefield news](https://github.com/OpenRA/OpenRAWebsiteV3#updating-the-site) with the news, including the current playtest/release tags and the in-game notifier.
 * Announce on [Forum](https://forum.openra.net/viewforum.php?f=82) and [Discord](https://discord.com/channels/153649279762694144/256063291330265090/)
-* Link it on [Facebook](https://www.facebook.com/openra) and [Twitter](https://twitter.com/openra)
+* Link it on [Facebook](https://www.facebook.com/openra), [Twitter](https://twitter.com/openra), [Bluesky](https://bsky.app/profile/openra.net), [Reddit](https://www.reddit.com/r/openra/), [Mastodon](https://mastodon.social/@openra)
 * Copy the announcement on [ModDB](https://www.moddb.com/games/openra/) which also updates IndieDB.
-* Post on [reddit](https://www.reddit.com/r/openra/)
 
 ### Optional
 * Send false positive reports of .exe files to [Windows Defender](https://www.microsoft.com/en-us/wdsi/filesubmission?persona=SoftwareDeveloper)
