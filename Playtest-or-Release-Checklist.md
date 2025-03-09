@@ -28,7 +28,6 @@ We'll assume the upstream OpenRA repository is aliased to `upstream`.
 **Warning:** The current `make version` does not use the latest, but the first tag, so we need an extra commit to separate last playtest and new release. Don't forget to update the branches. [GitHub Actions](https://github.com/OpenRA/OpenRA/actions/workflows/packaging.yml) will automatically start building and deploying the packages at [GitHub releases](https://github.com/OpenRA/OpenRA/releases). The following has to be deployed manually:
 
 * Upload the engine to Resource Centre
-* [Deploy documentation](https://github.com/OpenRA/OpenRA/actions/workflows/documentation.yml)
 * [Deploy itch.io Packages](https://github.com/OpenRA/OpenRA/actions/workflows/itch.yml)
 
 ### Update the Resource Center
