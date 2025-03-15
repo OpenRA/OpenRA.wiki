@@ -2,7 +2,7 @@
 
 The OpenRA website is open to posts about anything related to OpenRA! If you’ve got something interesting to share, just add your page here:
 👉 [OpenRA Website News Posts](https://github.com/OpenRA/OpenRAWebsiteV3/tree/master/news/_posts).
-That said, the website is moderated and requires a higher level of quality. If you’re looking for a more casual, consider posting on the [OpenRA Forums](https://forum.openra.net/) instead.
+That said, the website is moderated and requires a higher level of quality. If you’re looking for a more casual setting, consider posting on the [OpenRA Forums](https://forum.openra.net/) instead.
 
 You can also spread the word by sharing your post on [Reddit](https://www.reddit.com/r/openra/)
 
