@@ -7,7 +7,7 @@ That said, the website is moderated and requires a higher level of quality. If y
 You can also spread the word by sharing your post on [Reddit](https://www.reddit.com/r/openra/)
 
 The Community Discord is where the developers and the most active members hang out. If you want your news to reach the right people, make sure to post there too:
-👉 [OpenRA Community Discord](https://discord.openra.net/)
+👉 [OpenRA Community Discord](https://discord.openra.net/) ![Shield](https://img.shields.io/discord/153649279762694144?style=social&logo=discord)
 
 ## Battlefield News
 
