@@ -11,6 +11,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
   * [[historical|Historical Changelogs]]
   * [[historical (2015 and older)|Historical Changelogs (2015 and older)]]
 * [Community Discord Server](https://discord.openra.net) - Primary communications channel ![Shield](https://img.shields.io/discord/153649279762694144?style=social&logo=discord)
+* [[Media]] - A guide on how to use OpenRA media to spread your message.
 
 ### Community Resources
 
