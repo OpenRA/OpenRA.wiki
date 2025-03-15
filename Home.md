@@ -21,6 +21,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [OpenRA - Resources](https://resource.openra.net) - Exchange units, maps and replays ![Resources](https://img.shields.io/website?label=resources&up_message=online&url=https%3A%2F%2Fresource.openra.net)
 * IRC: [#openra](ircs://irc.libera.chat:6697/openra) on Libera.Chat ([webchat](https://web.libera.chat/#openra))
 * [Forums](https://forum.openra.net) - Bulletin Board ![Forums](https://img.shields.io/website?label=forum&up_message=online&url=https%3A%2F%2Fforum.openra.net)
+* [ModDB](https://www.moddb.com/games/openra)
 * [X](https://twitter.com/openra) ![Follower](https://img.shields.io/twitter/follow/openra)
 * [Reddit](https://www.reddit.com/r/openra/) ![Redditors](https://img.shields.io/reddit/subreddit-subscribers/openra?style=social)
 * [YouTube](https://www.youtube.com/c/OpenRAnet) ![Subscribers](https://img.shields.io/youtube/channel/subscribers/UCRoiPL1J4K1-EhQeNazrYig)
