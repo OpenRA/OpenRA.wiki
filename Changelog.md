@@ -6,6 +6,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed tile 1141 in the Dune 2000 Arrakis tileset. [[#21801](https://github.com/OpenRA/OpenRA/pull/21801 "Fix wrong frame reference on 1141 tile in arrakis tileset")]
 * Fixed a crash when burning trees on the Tiberian Dawn Jungle tileset. [[#21792](https://github.com/OpenRA/OpenRA/pull/21792 "Fix tree husks on jungle tileset")]
 * Fixed a crash that can occur when capturing is stopped early. [[#21800](https://github.com/OpenRA/OpenRA/issues/21800 "Fix a potential crash when cancelling capture")]
+* Fixed harvester resource patch selection. [[#21785](https://github.com/OpenRA/OpenRA/pull/21785 "Harvesters prefer ore near to the refinery.
+")]
 
 **Release 20250303**
 -------------------------
