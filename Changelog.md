@@ -10,6 +10,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed harvester resource patch selection. [[#21785](https://github.com/OpenRA/OpenRA/pull/21785 "Harvesters prefer ore near to the refinery.
 ")]
 * Fixed `FlashPostProcessEffect` Red and Blue color channels being mixed up. [[#21807](https://github.com/OpenRA/OpenRA/pull/21807 "Fix FlashPostProcessEffect channel order.")]
+* Fixed Raspberry Pi GLSL bug. [[#21813](https://github.com/OpenRA/OpenRA/pull/21813 "Work around Raspberry Pi GLSL bug")]
 
 **Release 20250303**
 -------------------------
