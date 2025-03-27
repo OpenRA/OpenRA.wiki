@@ -7,7 +7,7 @@ That said, the website is moderated and requires a higher level of quality. If y
 You can also spread the word by sharing your post on [Reddit](https://www.reddit.com/r/openra/)
 
 The Community Discord is where the developers and the most active members hang out. If you want your news to reach the right people, make sure to post there too:
-👉 [OpenRA Community Discord](https://discord.openra.net/) ![Shield](https://img.shields.io/discord/153649279762694144?style=social&logo=discord)
+👉 [OpenRA Community Discord](https://discord.openra.net/)
 
 ## Battlefield News
 
@@ -17,9 +17,9 @@ Battlefield News is distributed to all OpenRA players! If there’s a major Open
 ## Stay Connected
 
 OpenRA is active on several social media platforms. Follow us for updates and community discussions:
-* [Mastodon](https://mastodon.social/@openra) ![Follow](https://img.shields.io/mastodon/follow/113545619323667788)
-* [YouTube](https://www.youtube.com/c/OpenRAnet) ![Subscribers](https://img.shields.io/youtube/channel/subscribers/UCRoiPL1J4K1-EhQeNazrYig)
-* [X](https://twitter.com/openra) ![Follower](https://img.shields.io/twitter/follow/openra)
+* [Mastodon](https://mastodon.social/@openra)
+* [YouTube](https://www.youtube.com/c/OpenRAnet)
+* [X](https://twitter.com/openra)
 * [Facebook](https://facebook.com/openra)
 * [Bluesky](https://bsky.app/profile/openra.net)
 
