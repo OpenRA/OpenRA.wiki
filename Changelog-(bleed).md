@@ -25,13 +25,15 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Dune 2000**
 - Update sonic tank spread damage to match the vanilla balance. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
+- Added a new sonic tank projectile that better matches the vanilla visuals. [[#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect.")]
 
 **Engine and Modding**
 - Added the option for maps to set a limit on the size of the viewport. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
 - Added code completion comments to the mod defined `.lua` scripts. [[#21741](https://github.com/OpenRA/OpenRA/pull/21741 "Annotate campaign.lua")]
 - Trait changes:
    - Added `ZOffset` to `TeslaZap` projectile. [[#21685](https://github.com/OpenRA/OpenRA/pull/21685 "Add z offset to TeslaZap")]
-   - Added `SonicBlast`. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
+   - Added `SonicBlast` projectile. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
+   - Added `SonicBlastRenderer` trait. [[#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect.")]
 
 **Packaging**
 - Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0")]
