@@ -15,7 +15,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed server list not translating bot names. [[#21815](https://github.com/OpenRA/OpenRA/pull/21815 "Use Fluent bot names in server list")]
 * Fixed Raspberry Pi GLSL bug. [[#21813](https://github.com/OpenRA/OpenRA/pull/21813 "Work around Raspberry Pi GLSL bug")]
 * Fixed alignment of lobby Team options. [[#21787](https://github.com/OpenRA/OpenRA/pull/21787 "Fix alignment")]
-
+* Added additional performance improvements. [[#21798](https://github.com/OpenRA/OpenRA/pull/21798 "Add missing dispose calls")]
 
 **Release 20250303**
 -------------------------
