@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed color remap glitches in Dune 2000 infantry crushed animation. [[#21809](https://github.com/OpenRA/OpenRA/pull/21809 "Fix green glitch in crush anim in d2k mod")]
 * Fixed weapon splash damage in Dune 2000 not matching the original game. [[#21810](https://github.com/OpenRA/OpenRA/pull/21810 "Fix wrong Spread on some Warheads")]
 * Fixed initial camera position in Dune 2000 menu background. [[#21819](https://github.com/OpenRA/OpenRA/pull/21819 "Fix camera being in an incorrect position of first frame")]
+* Fixed rallypoints not showing full target lines [[#21791](https://github.com/OpenRA/OpenRA/pull/21791 "Fix rallypoints not showing full target lines")]
 * Fixed a crash when burning trees on the Tiberian Dawn Jungle tileset. [[#21792](https://github.com/OpenRA/OpenRA/pull/21792 "Fix tree husks on jungle tileset")]
 * Fixed a crash that can occur when capturing is stopped early. [[#21800](https://github.com/OpenRA/OpenRA/issues/21800 "Fix a potential crash when cancelling capture")]
 * Fixed harvester resource patch selection. [[#21785](https://github.com/OpenRA/OpenRA/pull/21785 "Harvesters prefer ore near to the refinery.
