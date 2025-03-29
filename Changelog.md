@@ -4,7 +4,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 -------------------------
 
 * Fixed harvester resource patch selection. [[#21785](https://github.com/OpenRA/OpenRA/pull/21785 "Harvesters prefer ore near to the refinery.")]
-* Fixed rallypoints not showing full target lines [[#21791](https://github.com/OpenRA/OpenRA/pull/21791 "Fix rallypoints not showing full target lines")]
+* Fixed rallypoints not showing full target lines. [[#21791](https://github.com/OpenRA/OpenRA/pull/21791 "Fix rallypoints not showing full target lines")]
+* Fixed resource calculations in the map editor. [[#21820](https://github.com/OpenRA/OpenRA/pull/21820 "Fix resource calculation")]
 * Fixed UI alignment of lobby Team options. [[#21787](https://github.com/OpenRA/OpenRA/pull/21787 "Fix alignment")]
 * Fixed a crash that seldom can occur when capturing is stopped early. [[#21800](https://github.com/OpenRA/OpenRA/issues/21800 "Fix a potential crash when cancelling capture")]
 * Fixed server list not translating bot names. [[#21815](https://github.com/OpenRA/OpenRA/pull/21815 "Use Fluent bot names in server list")]
