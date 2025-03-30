@@ -8,7 +8,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed resource calculations in the map editor. [[#21820](https://github.com/OpenRA/OpenRA/pull/21820 "Fix resource calculation")]
 * Fixed UI alignment of lobby Team options. [[#21787](https://github.com/OpenRA/OpenRA/pull/21787 "Fix alignment")]
 * Fixed a crash that seldom can occur when capturing is stopped early. [[#21800](https://github.com/OpenRA/OpenRA/issues/21800 "Fix a potential crash when cancelling capture")]
-* Fixed server list and lobby not translating bot names. [[#21815](https://github.com/OpenRA/OpenRA/pull/21815 "Use Fluent bot names in server list"), [#21828](https://github.com/OpenRA/OpenRA/pull/21828 "Fix custom bot names being untranslated in lobby")]
+* Fixed server list and lobby not translating bot names. [[#21815](https://github.com/OpenRA/OpenRA/pull/21815 "Use Fluent bot names in server list"), [#21828](https://github.com/OpenRA/OpenRA/pull/21828 "Fix custom bot names being untranslated in lobby"), [#21830](https://github.com/OpenRA/OpenRA/pull/21830)]
 * Fixed a crash when burning trees on the Tiberian Dawn Jungle tileset. [[#21792](https://github.com/OpenRA/OpenRA/pull/21792 "Fix tree husks on jungle tileset")]
 * Fixed color remap glitches in Dune 2000 infantry crushed animation. [[#21809](https://github.com/OpenRA/OpenRA/pull/21809 "Fix green glitch in crush anim in d2k mod")]
 * Fixed weapon splash damage in Dune 2000 not matching the original game. [[#21810](https://github.com/OpenRA/OpenRA/pull/21810 "Fix wrong Spread on some Warheads")]
