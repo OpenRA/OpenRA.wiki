@@ -16,7 +16,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 * Fixed tile 1141 in the Dune 2000 Arrakis tileset. [[#21801](https://github.com/OpenRA/OpenRA/pull/21801 "Fix wrong frame reference on 1141 tile in arrakis tileset")]
 * Fixed `FlashPostProcessEffect` Red and Blue color channels being mixed up. [[#21807](https://github.com/OpenRA/OpenRA/pull/21807 "Fix FlashPostProcessEffect channel order.")]
 * Fixed Raspberry Pi GLSL bug. [[#21813](https://github.com/OpenRA/OpenRA/pull/21813 "Work around Raspberry Pi GLSL bug")]
-* Added additional performance improvements. [[#21798](https://github.com/OpenRA/OpenRA/pull/21798 "Add missing dispose calls")]
+* Added additional performance improvements. [[#21798](https://github.com/OpenRA/OpenRA/pull/21798 "Add missing dispose calls"), [#21831](https://github.com/OpenRA/OpenRA/pull/21831 "Increase perf for parsing remote maps")]
 
 **Release 20250303**
 -------------------------
