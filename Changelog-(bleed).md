@@ -30,6 +30,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 **Engine and Modding**
 - Added the option for maps to set a limit on the size of the viewport. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
 - Added code completion comments to the mod defined `.lua` scripts. [[#21741](https://github.com/OpenRA/OpenRA/pull/21741 "Annotate campaign.lua")]
+- Added optional sound to capturable blinking. [[#21686](https://github.com/OpenRA/OpenRA/pull/21686)]
 - Trait changes:
    - Added `ZOffset` to `TeslaZap` projectile. [[#21685](https://github.com/OpenRA/OpenRA/pull/21685 "Add z offset to TeslaZap")]
    - Added `SonicBlast` projectile. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
