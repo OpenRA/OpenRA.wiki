@@ -11,16 +11,16 @@ The Community Discord is where the developers and the most active members hang o
 
 ## Battlefield News
 
-Battlefield News is distributed to all OpenRA players! If there’s a major OpenRA-related event happening, be sure to post about it here:
+Battlefield News is distributed to all OpenRA players! It reaches across all of the mods. If there’s a major OpenRA-related event happening, be sure to post about it here:
 👉 [OpenRA Battlefield News](https://github.com/OpenRA/OpenRAWebsiteV3/tree/master/gamenews). Multiple news posts can run at the same time, so don’t hesitate to share important updates! 🚀
 
 ## Stay Connected
 
 OpenRA is active on several social media platforms. Follow us for updates and community discussions:
-* [Mastodon](https://mastodon.social/@openra)
-* [YouTube](https://www.youtube.com/c/OpenRAnet)
-* [X](https://twitter.com/openra)
 * [Facebook](https://facebook.com/openra)
+* [X](https://twitter.com/openra)
+* [YouTube](https://www.youtube.com/c/OpenRAnet)
+* [Mastodon](https://mastodon.social/@openra)
 * [Bluesky](https://bsky.app/profile/openra.net)
 
 If you’d like to use any of OpenRA’s official channels for promotion, feel free to reach out via our [Community Discord Server](https://discord.openra.net/).
