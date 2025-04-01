@@ -22,6 +22,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added attack move to civilians. [[#21781](https://github.com/OpenRA/OpenRA/pull/21781 "Add AutoTarget & Selectable to CnC civilians")]
 - Made tile MiniYaml ID's consistent with tileset ids. [[#21700](https://github.com/OpenRA/OpenRA/pull/21700 "Fix tileset MiniYaml keys to be consistent with Ids")]
+- Unified rules with TDHD. [[#21816](https://github.com/OpenRA/OpenRA/pull/21816 "Unify default TD rules with TDHD")]
 
 **Dune 2000**
 - Update sonic tank spread damage to match the vanilla balance. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
