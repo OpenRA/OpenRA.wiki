@@ -1,3 +1,12 @@
+**[RA - October-December 2024, 1v1 Red Alert Global League (RAGL) Season 16](https://forum.openra.net/viewtopic.php?f=85&t=21929)**
+* Support: TTTPPP, milkman, .1, anjew
+* Versions: release-20231010
+* Maps: [Bloody Winter [RAGL-16]](https://resource.openra.net/maps/59530/), [Champion [RAGL-16]](https://resource.openra.net/maps/59531/), [Darker Woods [RAGL-16]](https://resource.openra.net/maps/59532/), [Deadly Dunes [RAGL-16]](https://resource.openra.net/maps/59533/), [Elevation [RAGL-16]](https://resource.openra.net/maps/59534/), [Enhanced Snakes and Ladders [RAGL-16]](https://resource.openra.net/maps/59535/), [Island Fight [RAGL-16]](https://resource.openra.net/maps/59536/), [malevolence [RAGL-16]](https://resource.openra.net/maps/59537/), [Messened [RAGL-16]](https://resource.openra.net/maps/59538/), [Mini Asymmetric Battle [RAGL-16]](https://resource.openra.net/maps/59539/), [Slight Miscalculation [RAGL-16]](https://resource.openra.net/maps/59540/), [Styx [RAGL-16]](https://resource.openra.net/maps/59541/)
+* Casts: FiveAces ([YouTube](https://www.youtube.com/user/CovertFlobert/videos)), Nilhall ([bilibili (Chinese)](https://space.bilibili.com/17786001)), milkman ([Twitch](https://www.twitch.tv/mm_openra), [YouTube](https://www.youtube.com/@mm_openra)), Blackened ([YouTube](https://www.youtube.com/@Blackeneds_Barracks/videos), [Twitch](https://www.twitch.tv/blackenedra))
+* Players: 23
+* Prizes: €50
+* ![master](http://i.imgur.com/P1sxEnN.png) ![uk](https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Flag_of_the_United_Kingdom_%281-2%29.svg/16px-Flag_of_the_United_Kingdom_%281-2%29.svg.png) Fazzz
+
 **[RA - October-December 2023, 1v1 Red Alert Global League (RAGL) Season 15](https://forum.openra.net/viewtopic.php?f=85&t=21794)**
 * Support: TTTPPP, milkman, .1, anjew
 * Versions: playtest-20230927, release-20231010
