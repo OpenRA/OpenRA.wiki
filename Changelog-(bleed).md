@@ -28,6 +28,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added a new sonic tank projectile that better matches the vanilla visuals. [[#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect."), [#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect.")]
 
 **Engine and Modding**
+- Move `TileSize` definition from `MapGrid` to terrain info. [[#21822](https://github.com/OpenRA/OpenRA/pull/21816 "Move TileSize definition to terrain info.")]
 - Added the option for maps to set a limit on the size of the viewport. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
 - Added code completion comments to the mod-defined `.lua` scripts. [[#21741](https://github.com/OpenRA/OpenRA/pull/21741 "Annotate campaign.lua")]
 - Trait changes:
