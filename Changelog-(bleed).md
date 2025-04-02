@@ -27,6 +27,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 **Dune 2000**
 - Update sonic tank spread damage to match the vanilla balance. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
 - Added a new sonic tank projectile that better matches the vanilla visuals. [[#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect."), [#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect.")]
+- Improved the centering of the footprint cursor when placing structures. [[#21827](https://github.com/OpenRA/OpenRA/pull/21827 "Fix PBOG offset not accounting for zoom.")]
 
 **Engine and Modding**
 - Move `TileSize` definition from `MapGrid` to terrain info. [[#21822](https://github.com/OpenRA/OpenRA/pull/21816 "Move TileSize definition to terrain info.")]
