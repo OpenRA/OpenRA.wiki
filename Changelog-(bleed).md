@@ -6,7 +6,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 **General improvements**
 
 - Fixed units continuing to follow out of range the unattackable targets [[#21636](https://github.com/OpenRA/OpenRA/pull/21636 "Avoid unit continuing to follow the unattackable target around #21636")]
-- Performance improvements. [[#21758](https://github.com/OpenRA/OpenRA/pull/21758 "Some improvements for SpatiallyPartitioned.")]
+- Performance improvements. [[#21758](https://github.com/OpenRA/OpenRA/pull/21758 "Some improvements for SpatiallyPartitioned."), [#21843](https://github.com/OpenRA/OpenRA/pull/21843 "MiniYaml.From* methods support deferred execution.")]
 - Added auto-save to singleplayer. [[#21693](https://github.com/OpenRA/OpenRA/pull/21693 "Initial support for AutoSave for #21555")]
 - Removed map save dialog when creating a new map. [[#21777](https://github.com/OpenRA/OpenRA/pull/21777 "Remove save dialog when creating a new map.")]
 
