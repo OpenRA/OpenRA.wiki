@@ -41,6 +41,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed `FixedColorPalette` not being included in the asset editor. [#21825](https://github.com/OpenRA/OpenRA/pull/21825 "Remove redundant rtib sprites")]
 - Fixed issues with MiniYaml merging of removed nodes. [[#21839](https://github.com/OpenRA/OpenRA/pull/21839 "MiniYaml applies removal during merging as well as inheritance.")]
 - Fixed `BodyOrientation` not handling `QuantizedFacings: 0`. [[#21842](https://github.com/OpenRA/OpenRA/pull/21842 "Prevent crash when using QuantizedFacings: 0 on BodyOrientation.")]
+- Fixed aircraft trying to dock with different dock structures when unavailabe. [[#21854](https://github.com/OpenRA/OpenRA/pull/21854 "Docking: fix aircraft clients trying to dock with different host than expected")]
 - Trait changes:
    - Added `ViewportHeight` to `MapOptions` trait. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
    - Added `ZOffset` to `TeslaZap` projectile. [[#21685](https://github.com/OpenRA/OpenRA/pull/21685 "Add z offset to TeslaZap")]
