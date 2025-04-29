@@ -49,6 +49,7 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 ## Development Topics
 
 * **[[Development Goals]]** - A description of our philosophy and long-term goals
+* **[Documentation](https://docs.openra.net/en/release/)** -  Automatically generated modding reference
 * **[[Contributing]]** - Detailed guide on how to contribute to the project ![Contributors](https://img.shields.io/github/contributors/OpenRA/OpenRA)
   * [[Reviewing]]
 * **[[Compiling]]** - How to set up your development environment [![Continuous Integration](https://img.shields.io/github/actions/workflow/status/OpenRA/OpenRA/ci.yml)](https://github.com/OpenRA/OpenRA/actions/workflows/ci.yml) 
@@ -65,10 +66,11 @@ OpenRA is an open-source reimplementation of Westwood's _Command & Conquer: Red 
 * [[Sequences]] Introduction and Initialization - How to define sprite animation sequences
 * [[Palettes and Remaps]] - How player colors are applied to sprites
 * [[World Coordinate System]] - Differences between map and world coordinates
-* **[[Traits]]** - Documentation of the available YAML rules
-  * [[Traits (playtest)]] - Documentation of the upcoming new YAML rules
+* **[Traits](https://docs.openra.net/en/release/traits/)** - Documentation of the available YAML rules
+  * [Traits (playtest)](https://docs.openra.net/en/playtest/sprite-sequences/) - Documentation of the upcoming new YAML rules
+  * [Traits (bleed)](https://docs.openra.net/en/bleed/sprite-sequences/) - Documentation of the upcoming new YAML rules
 * **[[Map scripting]]** - How to write mission scripts in Lua
-  * [[Lua API]] and [[Lua API (playtest)]]
+  * [Lua API](https://docs.openra.net/en/release/lua/), [Lua API (playtest)](https://docs.openra.net/en/playtest/lua/), and [Lua API (bleed)](https://docs.openra.net/en/bleed/lua/)
 * [[Veterancy]] - How the unit promotion system works
 
 ### Other Topics
