@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 - Fixed units continuing to follow out of range the unattackable targets [[#21636](https://github.com/OpenRA/OpenRA/pull/21636 "Avoid unit continuing to follow the unattackable target around #21636")]
 - Improved smoothness of game start transitions. [[#21799](https://github.com/OpenRA/OpenRA/pull/21799 "Improve the first frames of a match starting")]
+- Notify when your units are attacked. [[#21884](https://github.com/OpenRA/OpenRA/pull/21884 "Notify when units attacked")]
 - Performance improvements. [[#21758](https://github.com/OpenRA/OpenRA/pull/21758 "Some improvements for SpatiallyPartitioned."), [#21843](https://github.com/OpenRA/OpenRA/pull/21843 "MiniYaml.From* methods support deferred execution."), [#21759](https://github.com/OpenRA/OpenRA/pull/21759 "Initialise VertexBuffers immediately"), [#21861](https://github.com/OpenRA/OpenRA/pull/21861 "Change Map.MapSize from int2 to Size."), [#21729](https://github.com/OpenRA/OpenRA/pull/21729 "Improve HD sheet creation")]
 - Added auto-save to singleplayer. [[#21693](https://github.com/OpenRA/OpenRA/pull/21693 "Initial support for AutoSave for #21555")]
 - Translation support. [[#21876](https://github.com/OpenRA/OpenRA/pull/21876 "Replace Tileset id with Environment name (and expose to Fluent)")]
@@ -55,6 +56,7 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Added `SonicBlastRenderer` trait. [[#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect.")]
    - Added 'Sound' to `CapturableProgressBlink` trait. [[#21686](https://github.com/OpenRA/OpenRA/pull/21686 "Add sound to capturable blink #21686")]
    - Added `EnterCursorOverrides` property to `DockClientManager` trait. [[#21814](https://github.com/OpenRA/OpenRA/pull/21814 "DockClientManager: enter cursor per DockHost's DockType")]
+   - Renamed `BaseAttackNotifier` trait to `DamageNotifier` and added `ValidTargets` and `InvalidTargets` properties. [[#21884](https://github.com/OpenRA/OpenRA/pull/21884 "Notify when units attacked")]
 
 **Packaging**
 - Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0")]
