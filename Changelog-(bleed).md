@@ -54,6 +54,7 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Added `SonicBlast` projectile. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
    - Added `SonicBlastRenderer` trait. [[#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect.")]
    - Added 'Sound' to `CapturableProgressBlink` trait. [[#21686](https://github.com/OpenRA/OpenRA/pull/21686 "Add sound to capturable blink #21686")]
+   - Added `EnterCursorOverrides` property to `DockClientManager` trait. [[#21814](https://github.com/OpenRA/OpenRA/pull/21814 "DockClientManager: enter cursor per DockHost's DockType")]
 
 **Packaging**
 - Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0")]
