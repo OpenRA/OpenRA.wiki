@@ -19,7 +19,7 @@ Battlefield News is distributed to all OpenRA players! It reaches across all of 
 OpenRA is active on several social media platforms. Follow us for updates and community discussions:
 * [Facebook](https://facebook.com/openra)
 * [X](https://twitter.com/openra)
-* [YouTube](https://www.youtube.com/c/OpenRAnet)
+* [YouTube](https://www.youtube.com/c/OpenRA_Engine)
 * [Mastodon](https://mastodon.social/@openra)
 * [Bluesky](https://bsky.app/profile/openra.net)
 
