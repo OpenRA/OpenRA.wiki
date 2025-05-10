@@ -20,6 +20,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added RA procedural map generator. [#21637](https://github.com/OpenRA/OpenRA/pull/21637 "Add experimental RA procedural map generator")
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added explosion effects to bridge destruction. [[#21783](https://github.com/OpenRA/OpenRA/pull/21783 "Add explosion effects to RA bridges")]
+- Added missing campaigns bots to missions. [[#21803](https://github.com/OpenRA/OpenRA/pull/21803 "Add missing campaign bots")] 
 - Fixed spies being able to disguise as themselves. [[#21632](https://github.com/OpenRA/OpenRA/pull/21632 "Don't allow actors to disguise themselves as themselves")]
 
 **Tiberian Dawn**
@@ -35,7 +36,8 @@ This is the **changelog for the development branch**, not the [the current stabl
 **Dune 2000**
 - Update sonic tank spread damage to match the vanilla balance. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
 - Added a new sonic tank projectile that better matches the vanilla visuals. [[#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect."), [#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect.")]
-- Add sound effects for Ornibombs, Devastator meltdowns and Saboteurs. [[#21834](https://github.com/OpenRA/OpenRA/pull/21834 "Add SoundFX for Ornibomb, Devastator meltdown and Saboteur")]
+- Added sound effects for Ornibombs, Devastator meltdowns and Saboteurs. [[#21834](https://github.com/OpenRA/OpenRA/pull/21834 "Add SoundFX for Ornibomb, Devastator meltdown and Saboteur")]
+- Added missing campaigns bots to `ordos-06a`. [[#21803](https://github.com/OpenRA/OpenRA/pull/21803 "Add missing campaign bots")] 
 - Improved the centering of the footprint cursor when placing structures. [[#21827](https://github.com/OpenRA/OpenRA/pull/21827 "Fix PBOG offset not accounting for zoom.")]
 
 **Engine and Modding**
