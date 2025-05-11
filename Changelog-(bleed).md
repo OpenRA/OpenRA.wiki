@@ -53,6 +53,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed `BodyOrientation` not handling `QuantizedFacings: 0`. [[#21842](https://github.com/OpenRA/OpenRA/pull/21842 "Prevent crash when using QuantizedFacings: 0 on BodyOrientation.")]
 - Fixed aircraft trying to dock with different dock structures when unavailabe. [[#21854](https://github.com/OpenRA/OpenRA/pull/21854 "Docking: fix aircraft clients trying to dock with different host than expected")]
 - Fixed `--dump-sequence-sheets` utility command generating empty sheets. [[#21370](https://github.com/OpenRA/OpenRA/pull/21370 "Don't allocate empty sheets")]
+- Fixed random disappearing of tabs when working with conditional production queues. [[#21906](https://github.com/OpenRA/OpenRA/pull/21906 "missing tabs in production sidebar")]
 - Improved support for localised strings. [[#21829](https://github.com/OpenRA/OpenRA/pull/21829)]
 - Trait changes:
    - Added `ViewportHeight` to `MapOptions` trait. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
