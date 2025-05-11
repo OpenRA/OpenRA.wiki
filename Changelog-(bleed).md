@@ -5,10 +5,10 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **General improvements**
 
-- Fixed units continuing to follow out of range the unattackable targets [[#21636](https://github.com/OpenRA/OpenRA/pull/21636 "Avoid unit continuing to follow the unattackable target around #21636")]
+- Fixed units continuing to follow out of range the unattackable targets. [[#21636](https://github.com/OpenRA/OpenRA/pull/21636 "Avoid unit continuing to follow the unattackable target around #21636")]
 - Improved smoothness of game start transitions. [[#21799](https://github.com/OpenRA/OpenRA/pull/21799 "Improve the first frames of a match starting")]
-- Notify when your units are attacked. [[#21884](https://github.com/OpenRA/OpenRA/pull/21884 "Notify when units attacked")]
 - Improved pathfinding accuracy over small distances. [[#21901](https://github.com/OpenRA/OpenRA/pull/21901 "When pathing, prefer optimal paths over short distances.")]
+- Notify when your units are attacked. [[#21884](https://github.com/OpenRA/OpenRA/pull/21884 "Notify when units attacked")]
 - Performance improvements. [[#21758](https://github.com/OpenRA/OpenRA/pull/21758 "Some improvements for SpatiallyPartitioned."), [#21843](https://github.com/OpenRA/OpenRA/pull/21843 "MiniYaml.From* methods support deferred execution."), [#21759](https://github.com/OpenRA/OpenRA/pull/21759 "Initialise VertexBuffers immediately"), [#21861](https://github.com/OpenRA/OpenRA/pull/21861 "Change Map.MapSize from int2 to Size."), [#21729](https://github.com/OpenRA/OpenRA/pull/21729 "Improve HD sheet creation")]
 - Added auto-save to singleplayer. [[#21693](https://github.com/OpenRA/OpenRA/pull/21693 "Initial support for AutoSave for #21555")]
 - Translation support. [[#21876](https://github.com/OpenRA/OpenRA/pull/21876 "Replace Tileset id with Environment name (and expose to Fluent)"), [#21891](https://github.com/OpenRA/OpenRA/pull/21891 "Rewrite CheckFluentReferences lint check")]
@@ -32,7 +32,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Made tile MiniYaml ID's consistent with tileset ids. [[#21700](https://github.com/OpenRA/OpenRA/pull/21700 "Fix tileset MiniYaml keys to be consistent with Ids")]
 - Removed the Jungle tileset. [[#21824](https://github.com/OpenRA/OpenRA/pull/21824 "Remove TD Jungle tileset.")]
 - Unified rules with TDHD. [[#21816](https://github.com/OpenRA/OpenRA/pull/21816 "Unify default TD rules with TDHD"), [#21825](https://github.com/OpenRA/OpenRA/pull/21825 "Remove redundant rtib sprites")]
-- Fix an incorrect tile definition in the WINTER tileset. [[#21836](https://github.com/OpenRA/OpenRA/pull/21836 "Fix incorrect tile definition")]
+- Fixed an incorrect tile definition in the WINTER tileset. [[#21836](https://github.com/OpenRA/OpenRA/pull/21836 "Fix incorrect tile definition")]
 
 **Dune 2000**
 - Update sonic tank spread damage to match the vanilla balance. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
@@ -44,7 +44,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Engine and Modding**
 - Added procedural map generator. [[#21704](https://github.com/OpenRA/OpenRA/pull/21704 "Fix map generator failures due to broken TilingPath edge extension"), [#21707](https://github.com/OpenRA/OpenRA/pull/21707 "Fix an out-of-bounds CellLayer access in RaMapGenerator"), [#21705](https://github.com/OpenRA/OpenRA/pull/21705 "Generate more elaborate roads"), [#21717](https://github.com/OpenRA/OpenRA/pull/21717 "Fix bounding of circle drawing in CellLayerUtils"), [#21718](https://github.com/OpenRA/OpenRA/pull/21718 "Remove floating points from map generation"), [#21727](https://github.com/OpenRA/OpenRA/pull/21727 "Fix overflow when calculating array quantile index"), [#21728](https://github.com/OpenRA/OpenRA/pull/21728 "Fix illegal ore rings popping up around spawns in generated maps"), [#21721](https://github.com/OpenRA/OpenRA/pull/21721 "Refine map generator spawn placement rules"), [#21737](https://github.com/OpenRA/OpenRA/pull/21737 "Yield focus for map generator text settings"), [#21739](https://github.com/OpenRA/OpenRA/pull/21739 "Add decorative civilian buildings to random maps"), [#21744](https://github.com/OpenRA/OpenRA/pull/21744 "Add tooltips to some map generator settings"), [#21773](https://github.com/OpenRA/OpenRA/pull/21773 "Adjust map generator API"), [#21808](https://github.com/OpenRA/OpenRA/pull/21808 "Fix CnC generated map oceans becoming debris-filled"), [#21849](https://github.com/OpenRA/OpenRA/pull/21849 "Rewrite map generator settings UI logic."), [#21845](https://github.com/OpenRA/OpenRA/pull/21845 "Support relaxed end points in TilingPath"), [#21850](https://github.com/OpenRA/OpenRA/pull/21850 "Simplify map generator Player and Symmetry options"), [#21846](https://github.com/OpenRA/OpenRA/pull/21846 "Use MultiBrush as the input and output of TilingPath"), [#21847](https://github.com/OpenRA/OpenRA/pull/21847 "Add map-generated beaches to more CnC tilesets"), [#21865](https://github.com/OpenRA/OpenRA/pull/21865 "Improve map-generated roads for awkward symmetries"), [#21863](https://github.com/OpenRA/OpenRA/pull/21863 "Skip dropdowns that have no valid options."), [#21859](https://github.com/OpenRA/OpenRA/pull/21859 "Split IMapGeneratorInfo into core backend and editor frontend."), [#21869](https://github.com/OpenRA/OpenRA/pull/21869 "Require map generators to specify valid tilesets."), [#21870](https://github.com/OpenRA/OpenRA/pull/21870 "Move map installed check to LobbyLogic."), [#21871](https://github.com/OpenRA/OpenRA/pull/21871 "Dynamically populate map chooser tabs."), [#21882](https://github.com/OpenRA/OpenRA/pull/21882 "Fix resource calculation in map generator"), [#21860](https://github.com/OpenRA/OpenRA/pull/21860 "Fix invalid CachedTransform uses of MapPreview."), [#21877](https://github.com/OpenRA/OpenRA/pull/21877 "Polish map generator settings.")]
-- Move `TileSize` definition from `MapGrid` to terrain info. [[#21822](https://github.com/OpenRA/OpenRA/pull/21816 "Move TileSize definition to terrain info.")]
+- Moved `TileSize` definition from `MapGrid` to terrain info. [[#21822](https://github.com/OpenRA/OpenRA/pull/21816 "Move TileSize definition to terrain info.")]
 - Added the option for maps to set a limit on the size of the viewport. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
 - Added code completion comments to the mod-defined `.lua` scripts. [[#21741](https://github.com/OpenRA/OpenRA/pull/21741 "Annotate campaign.lua")]
 - Change `Bridge` to use adjust terrain, rather than overlaying it. [[#21826](https://github.com/OpenRA/OpenRA/pull/21826 "Use the TerrainRenderer for rendering template-based bridges.")]
@@ -52,7 +52,6 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed issues with MiniYaml merging of removed nodes. [[#21839](https://github.com/OpenRA/OpenRA/pull/21839 "MiniYaml applies removal during merging as well as inheritance.")]
 - Fixed `BodyOrientation` not handling `QuantizedFacings: 0`. [[#21842](https://github.com/OpenRA/OpenRA/pull/21842 "Prevent crash when using QuantizedFacings: 0 on BodyOrientation.")]
 - Fixed aircraft trying to dock with different dock structures when unavailabe. [[#21854](https://github.com/OpenRA/OpenRA/pull/21854 "Docking: fix aircraft clients trying to dock with different host than expected")]
-- Fixed `--dump-sequence-sheets` utility command generating empty sheets. [[#21370](https://github.com/OpenRA/OpenRA/pull/21370 "Don't allocate empty sheets")]
 - Fixed random disappearing of tabs when working with conditional production queues. [[#21906](https://github.com/OpenRA/OpenRA/pull/21906 "missing tabs in production sidebar")]
 - Improved support for localised strings. [[#21829](https://github.com/OpenRA/OpenRA/pull/21829)]
 - Trait changes:
@@ -81,3 +80,4 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added links to the source code to engine documentation. [[#21692](https://github.com/OpenRA/OpenRA/pull/21692 "Add filenames to Trait/Weapon/SpriteSequence docs metadata.")]
 - Added fuzzer --fuzz-map-generator for map generator testing. [[#21713](https://github.com/OpenRA/OpenRA/pull/21713 "Add fuzzer for map generator testing")]
 - Added an `[AUTHOR]` parameter for importing maps that were not created by Westwood Studios. [[#21691](https://github.com/OpenRA/OpenRA/pull/21691)]
+- Fixed `--dump-sequence-sheets` utility command generating empty sheets. [[#21370](https://github.com/OpenRA/OpenRA/pull/21370 "Don't allocate empty sheets")]
