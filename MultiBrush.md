@@ -72,7 +72,7 @@ MultiBrush@427:
     Points: 1,3, 1,2, 2,2, 2,1, 3,1, 4,1
 ```
 
-![image](https://github.com/user-attachments/assets/3ed0f8bd-2af8-4f73-90ae-e3f4a2bf6fc0)
+![image](https://github.com/user-attachments/assets/02f78eb3-788b-44b7-be10-b4c094d1395c)
 
 # Tips for defining segmented MultiBrushes
 
