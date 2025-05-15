@@ -18,7 +18,8 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Red Alert**
 
-- Added RA procedural map generator. [#21637](https://github.com/OpenRA/OpenRA/pull/21637 "Add experimental RA procedural map generator")
+- Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser.")]
+- Added procedural map generator to map editor. [#21637](https://github.com/OpenRA/OpenRA/pull/21637 "Add experimental RA procedural map generator")
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added explosion effects to bridge destruction. [[#21783](https://github.com/OpenRA/OpenRA/pull/21783 "Add explosion effects to RA bridges")]
 - Added missing campaigns bots to missions. [[#21803](https://github.com/OpenRA/OpenRA/pull/21803 "Add missing campaign bots")]
@@ -27,7 +28,8 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Tiberian Dawn**
 
-- Added CnC procedural map generator. [[#21702](https://github.com/OpenRA/OpenRA/pull/21702 "Add CnC map generator support")]
+- Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser.")]
+- Added procedural map generator to map editor. [[#21702](https://github.com/OpenRA/OpenRA/pull/21702 "Add CnC map generator support")]
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added attack move to civilians. [[#21781](https://github.com/OpenRA/OpenRA/pull/21781 "Add AutoTarget & Selectable to CnC civilians")]
 - Made tile MiniYaml ID's consistent with tileset ids. [[#21700](https://github.com/OpenRA/OpenRA/pull/21700 "Fix tileset MiniYaml keys to be consistent with Ids")]
