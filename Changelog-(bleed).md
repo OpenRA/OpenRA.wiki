@@ -84,4 +84,5 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added links to the source code to engine documentation. [[#21692](https://github.com/OpenRA/OpenRA/pull/21692 "Add filenames to Trait/Weapon/SpriteSequence docs metadata.")]
 - Added fuzzer --fuzz-map-generator for map generator testing. [[#21713](https://github.com/OpenRA/OpenRA/pull/21713 "Add fuzzer for map generator testing")]
 - Added an `[AUTHOR]` parameter for importing maps that were not created by Westwood Studios. [[#21691](https://github.com/OpenRA/OpenRA/pull/21691)]
+- Improved --check-yaml robustness against bogus maps. [[#21918](https://github.com/OpenRA/OpenRA/pull/21918 "Improve --check-yaml robustness against bogus maps.")]
 - Fixed `--dump-sequence-sheets` utility command generating empty sheets. [[#21370](https://github.com/OpenRA/OpenRA/pull/21370 "Don't allocate empty sheets")]
