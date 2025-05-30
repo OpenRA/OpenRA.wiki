@@ -30,6 +30,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Tiberian Dawn**
 
+- Added `The Tiberium Strain` mission. [[#21784](https://github.com/OpenRA/OpenRA/pull/21784 "Add The Tiberium Strain (CnC, scb31ea)")]
 - Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser.")]
 - Added procedural map generator to map editor. [[#21702](https://github.com/OpenRA/OpenRA/pull/21702 "Add CnC map generator support")]
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
