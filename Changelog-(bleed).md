@@ -27,6 +27,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added missing campaigns bots to missions. [[#21803](https://github.com/OpenRA/OpenRA/pull/21803 "Add missing campaign bots")]
 - Fixed a crash in `Fall of Greece 1`. [[#21923](https://github.com/OpenRA/OpenRA/pull/21923 "Add IsDead checks to Fall of Greece 1")]
 - Fixed typo in `soviet-04b` mission description. [[#21908](https://github.com/OpenRA/OpenRA/pull/21908 "Fix typo in soviet 04b mission description")]
+- Fixed AI building naval in impossible spots on the map `Europe`. [[#21940](https://github.com/OpenRA/OpenRA/pull/21940 "Add 2 obstacles to europe to help AI")]
 - Fixed spies being able to disguise as themselves. [[#21632](https://github.com/OpenRA/OpenRA/pull/21632 "Don't allow actors to disguise themselves as themselves")]
 
 **Tiberian Dawn**
