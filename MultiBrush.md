@@ -42,7 +42,7 @@ MultiBrush@Island:
 
 ![image](https://github.com/user-attachments/assets/9a0253e4-9925-4d89-a15d-6702dced0d3a)
 
-MultiBrushes can be assigned a weight (default value 1000), which adjusts the relative probability of it being picked vs other MultiBrushes. This is currently only used for area painting (not for path tiling). There may be other factors which influence the selection probability in practice (such as overall size).
+MultiBrushes can be assigned a weight (default value 1000), which adjusts the relative probability of it being picked vs other MultiBrushes. This is supported for both area painting and path tiling, but there may be other factors which influence the selection probability in practice (such as overall size or shape compatibility).
 
 ```
 MultiBrush@CommonTree:
@@ -76,10 +76,10 @@ MultiBrush@427:
 
 # Tips for defining segmented MultiBrushes
 
-Some terrain features have an inside and an outside. For example, beaches have a water side and a land side, and cliffs have a low side and a high side. For these kinds of segments, you should pick a consistent "forward" direction. For example, RA and CnC use the convention that segments progress clockwise around elevated terrain (islands, mountains). Some tools (such as the map generator) may assume a certain convention.
+Some terrain features have an inside and an outside. For example, beaches have a land side and a water side, and cliffs have a high side and a low side. For these kinds of segments, you should pick a consistent "forward" direction. For example, RA and CnC use the convention that segments progress clockwise around elevated terrain (islands, mountains). Some tools (such as the map generator) may assume a certain convention.
 
-If instead you have a segment which has two equal sides, such as roads or rivers, you instead need to define two MultiBrushes for each template, each going in opposite directions. Note that the points for these two MultiBrushes might not simply be the same points reversed. For example, the way segments are defined for roads in RA and CnC is to follow the right-hand lane in both directions.
+If instead you have a segment which has two equal sides, such as roads or rivers, you instead need to define two MultiBrushes for each template, each going in opposite directions. Note that the point sequences for these two MultiBrushes might not simply be the same point sequences reversed. For example, the way segments are defined for roads in RA and CnC is to follow the right-hand lane in both directions.
 
 In RA and CnC, roads are complicated by having diagonals. The way road tiles fit together ultimately means there are 3 different inter-road connections, meaning multiple start/end types are needed. These are named "Road.Main" for horizontal and vertical, and "Road.In" and "Road.Out" for the diagonals. Naming these under a common "Road" name space has significance to the tooling that consumes MultiBrushes, allowing it to treat them as a group of related types.
 
-Segments definitions cannot meaningfully be applied to junction tiles.
+Segment definitions cannot meaningfully be applied to junction tiles.
