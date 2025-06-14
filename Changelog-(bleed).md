@@ -29,6 +29,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed typo in `soviet-04b` mission description. [[#21908](https://github.com/OpenRA/OpenRA/pull/21908 "Fix typo in soviet 04b mission description")]
 - Fixed AI building naval in impossible spots on the map `Europe`. [[#21940](https://github.com/OpenRA/OpenRA/pull/21940 "Add 2 obstacles to europe to help AI")]
 - Fixed spies being able to disguise as themselves. [[#21632](https://github.com/OpenRA/OpenRA/pull/21632 "Don't allow actors to disguise themselves as themselves")]
+- Fixed mine layer not getting XP when mines explode enemies. [[#21291](https://github.com/OpenRA/OpenRA/pull/21291 "Give XP to minelayer")]
 
 **Tiberian Dawn**
 
