@@ -72,6 +72,7 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Added `EnterCursorOverrides` property to `DockClientManager` trait. [[#21814](https://github.com/OpenRA/OpenRA/pull/21814 "DockClientManager: enter cursor per DockHost's DockType")]
    - Renamed `BaseAttackNotifier` trait to `DamageNotifier` and added `ValidTargets` and `InvalidTargets` properties. [[#21884](https://github.com/OpenRA/OpenRA/pull/21884 "Notify when units attacked")]
    - Added `DeathTypes` and `MinimumDamage`/`MaximumDamage` to `FireProjectilesOnDeath`. [[#21689](https://github.com/OpenRA/OpenRA/pull/21689 "Add extra configuration to FireProjectilesOnDeath")]
+   - Added `Parent` option to property `DamageSource` of trait `FireWarheadOnDeath`. [[#21291](https://github.com/OpenRA/OpenRA/pull/21291 "Give XP to minelayer")]
 
 **Packaging**
 - Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0")]
