@@ -45,6 +45,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed an incorrect tile definition in the WINTER tileset. [[#21836](https://github.com/OpenRA/OpenRA/pull/21836 "Fix incorrect tile definition")]
 
 **Dune 2000**
+- Added batches to D2k Starport. [[#21424](https://github.com/OpenRA/OpenRA/pull/21424 "D2k Starport")]
 - Update sonic tank spread damage to match the vanilla balance. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
 - Adjusted Trike muzzle animations to better match the original. [[#21900](https://github.com/OpenRA/OpenRA/pull/21900 "Fix trike stuck")
 - Added a new sonic tank projectile that better matches the vanilla visuals. [[#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect."), [#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect.")]
@@ -74,6 +75,9 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Renamed `BaseAttackNotifier` trait to `DamageNotifier` and added `ValidTargets` and `InvalidTargets` properties. [[#21884](https://github.com/OpenRA/OpenRA/pull/21884 "Notify when units attacked")]
    - Added `DeathTypes` and `MinimumDamage`/`MaximumDamage` to `FireProjectilesOnDeath`. [[#21689](https://github.com/OpenRA/OpenRA/pull/21689 "Add extra configuration to FireProjectilesOnDeath")]
    - Added `Parent` option to property `DamageSource` of trait `FireWarheadOnDeath`. [[#21291](https://github.com/OpenRA/OpenRA/pull/21291 "Give XP to minelayer")]
+   - Added `BulkProductionQueue` trait. [[#21424](https://github.com/OpenRA/OpenRA/pull/21424 "D2k Starport")]
+   - Added `ProductionBulkAirdrop` trait. [[#21424](https://github.com/OpenRA/OpenRA/pull/21424 "D2k Starport")]
+   - Added `BetweenUnloadDelay` property to `Cargo` trait. [[#21424](https://github.com/OpenRA/OpenRA/pull/21424 "D2k Starport")]
 
 **Packaging**
 - Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0")]
