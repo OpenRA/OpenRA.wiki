@@ -14,6 +14,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added path auto-tiling tool to map editor. [[#21904](https://github.com/OpenRA/OpenRA/pull/21904 "Add path auto-tiling tool to map editor"), [#21917](https://github.com/OpenRA/OpenRA/pull/21917 "Add additional MultiBrush segments for RA and CnC"), [#21939](https://github.com/OpenRA/OpenRA/pull/21939 "Remove empty Path Tiling Tool dropdown tooltips"), [#21929](https://github.com/OpenRA/OpenRA/pull/21929 "Fix Path Tiling tool rally confusion and crash"), [#21934](https://github.com/OpenRA/OpenRA/pull/21934 "Add pathtiling tool into d2k")]
 - Added copy-paste tool preview to the map editor. [[#21905](https://github.com/OpenRA/OpenRA/pull/21905 "Preview clipboard when copy-pasting in the map editor")]
 - Added scroll bars to graphs in observer mode. [[#21966](https://github.com/OpenRA/OpenRA/pull/21966 "ScrollableLineGraphWidget")]
+- Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser."), [#21975](https://github.com/OpenRA/OpenRA/pull/21975 "Refine lobby map generation logic")]
 - Fixed button order in game save and load browsers. [[#21912](https://github.com/OpenRA/OpenRA/pull/21912 "Fix button order in save browser.")]
 - Fixed scripted support powers not activating the building's sequences animation. [[#21969](https://github.com/OpenRA/OpenRA/pull/21969 "Use support sequences for scripted powers")]
 - Translation support. [[#21876](https://github.com/OpenRA/OpenRA/pull/21876 "Replace Tileset id with Environment name (and expose to Fluent)"), [#21891](https://github.com/OpenRA/OpenRA/pull/21891 "Rewrite CheckFluentReferences lint check")]
@@ -22,7 +23,6 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Red Alert**
 
-- Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser.")]
 - Added procedural map generator to map editor. [#21637](https://github.com/OpenRA/OpenRA/pull/21637 "Add experimental RA procedural map generator")
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added explosion effects to bridge destruction. [[#21783](https://github.com/OpenRA/OpenRA/pull/21783 "Add explosion effects to RA bridges")]
@@ -36,7 +36,6 @@ This is the **changelog for the development branch**, not the [the current stabl
 **Tiberian Dawn**
 
 - Added `The Tiberium Strain` mission. [[#21784](https://github.com/OpenRA/OpenRA/pull/21784 "Add The Tiberium Strain (CnC, scb31ea)")]
-- Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser.")]
 - Added procedural map generator to map editor. [[#21702](https://github.com/OpenRA/OpenRA/pull/21702 "Add CnC map generator support")]
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added attack move to civilians. [[#21781](https://github.com/OpenRA/OpenRA/pull/21781 "Add AutoTarget & Selectable to CnC civilians")]
