@@ -91,6 +91,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - CI improvements. [[#21770](https://github.com/OpenRA/OpenRA/pull/21770 "Quiet the chocolatey install")]
 - CI updates. [[#21943](https://github.com/OpenRA/OpenRA/pull/21943 "Update Windows server image")]
 - Enabled Dependabot. [[#21897](https://github.com/OpenRA/OpenRA/pull/21897 "Enable Dependabot for GitHub Actions")]
+- Fixed AppImage build. [[#21968](https://github.com/OpenRA/OpenRA/pull/21968 "Fix AppImage build")]
 
 **Documentation**
 - Added links to GitHub source code in the online documentation. [[#21694](https://github.com/OpenRA/OpenRA/pull/21694 "Added link to GH source code to online documentation"), [#21714](https://github.com/OpenRA/OpenRA/pull/21714 "Fix bleed documentation")]
