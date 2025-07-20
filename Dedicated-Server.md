@@ -5,7 +5,7 @@ OpenRA has a separate dedicated server which:
 * Spawns a new instance once a game has finished.
 
 ### Setup
-On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters. Please note that the script must be run from the installation/source directory. If you are running the script for an installed version (i.e. not built from source), you need to remove the `bin\` directory prefix from the server path in the script and adjust the `Engine.EngineDir` path.
+On Unix (Linux and Mac) take the [launch-dedicated.sh](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.sh) shell script and on Windows take the [launch-dedicated.cmd](https://github.com/OpenRA/OpenRA/blob/bleed/launch-dedicated.cmd) script as an example and adapt it to your needs. It enables the dedicated server mode by changing settings via command-line parameters. Please note that the script must be run from the installation/source directory. If you are running the script for an installed version (i.e. not built from source), you need to remove the `bin\` directory prefix from the server path in the script and adjust the `Engine.EngineDir` path (replace ".." with ".").
 
 You can also run OpenRA as a [Docker container](http://www.docker.com/) using the [OpenRA Docker files](https://github.com/rmoriz/openra-dockerfile) provided by the community.
 
