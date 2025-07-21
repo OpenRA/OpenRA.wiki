@@ -59,6 +59,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Moved `TileSize` definition from `MapGrid` to terrain info. [[#21822](https://github.com/OpenRA/OpenRA/pull/21816 "Move TileSize definition to terrain info.")]
 - Added the option for maps to set a limit on the size of the viewport. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
 - Added code completion comments to the mod-defined `.lua` scripts. [[#21741](https://github.com/OpenRA/OpenRA/pull/21741 "Annotate campaign.lua")]
+- Added the ability to edit script tags in the map editor. [[#21977](https://github.com/OpenRA/OpenRA/pull/21977 "Add script tags to map editor actor properties")]
 - Change `Bridge` to use adjust terrain, rather than overlaying it. [[#21826](https://github.com/OpenRA/OpenRA/pull/21826 "Use the TerrainRenderer for rendering template-based bridges.")]
 - Fixed `FixedColorPalette` not being included in the asset editor. [#21825](https://github.com/OpenRA/OpenRA/pull/21825 "Remove redundant rtib sprites")]
 - Fixed issues with MiniYaml merging of removed nodes. [[#21839](https://github.com/OpenRA/OpenRA/pull/21839 "MiniYaml applies removal during merging as well as inheritance.")]
