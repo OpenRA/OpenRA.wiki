@@ -61,6 +61,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added code completion comments to the mod-defined `.lua` scripts. [[#21741](https://github.com/OpenRA/OpenRA/pull/21741 "Annotate campaign.lua")]
 - Added the ability to edit script tags in the map editor. [[#21977](https://github.com/OpenRA/OpenRA/pull/21977 "Add script tags to map editor actor properties")]
 - Change `Bridge` to use adjust terrain, rather than overlaying it. [[#21826](https://github.com/OpenRA/OpenRA/pull/21826 "Use the TerrainRenderer for rendering template-based bridges.")]
+- Changed merker tiles to save in miniYAML format instead of json. [#21974](https://github.com/OpenRA/OpenRA/pull/21974 "Removed NewtonSoft.Json dependency in editor marker tiles")
 - Fixed `FixedColorPalette` not being included in the asset editor. [#21825](https://github.com/OpenRA/OpenRA/pull/21825 "Remove redundant rtib sprites")]
 - Fixed issues with MiniYaml merging of removed nodes. [[#21839](https://github.com/OpenRA/OpenRA/pull/21839 "MiniYaml applies removal during merging as well as inheritance.")]
 - Fixed `BodyOrientation` not handling `QuantizedFacings: 0`. [[#21842](https://github.com/OpenRA/OpenRA/pull/21842 "Prevent crash when using QuantizedFacings: 0 on BodyOrientation.")]
@@ -89,7 +90,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Update C# style rules. [[#21745](https://github.com/OpenRA/OpenRA/pull/21745 "Enable Net 7 and Net 8 style rules."), [#21755](https://github.com/OpenRA/OpenRA/pull/21755 "Fix CA2024"), [#21757](https://github.com/OpenRA/OpenRA/pull/21757 "Fix RCS1257, RCS1258, RCS1261, RCS1262, RCS1265, RCS1266, RCS1267"), [#21754](https://github.com/OpenRA/OpenRA/pull/21754 "Fix IDE0200"), [#21771](https://github.com/OpenRA/OpenRA/pull/21771 "Show current pan behaviour & zoom modifier in input settings."), [#21772](https://github.com/OpenRA/OpenRA/pull/21772 "Enable collection expressions style rules"), [#21832](https://github.com/OpenRA/OpenRA/pull/21832 "Silence IDE0290."), [#21963](https://github.com/OpenRA/OpenRA/pull/21963 "Fix error IDE0028: Collection initialization can be simplified.")]
 - Removed FreeBSD packaging. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠")]
 - Improved FlatHub appearance. [[#21765](https://github.com/OpenRA/OpenRA/pull/21765 "Define AppStream brand colors")]
-- Reduce dependency on `Newtonsoft.Json`. [[#21967](https://github.com/OpenRA/OpenRA/pull/21967 "Reduce dependency on Newtonsoft.Json"), [#21972](https://github.com/OpenRA/OpenRA/pull/21972 "Drop dependency on Newtonsoft.Json for utility commands")]
+- Reduce dependency on `Newtonsoft.Json`. [[#21967](https://github.com/OpenRA/OpenRA/pull/21967 "Reduce dependency on Newtonsoft.Json"), [#21972](https://github.com/OpenRA/OpenRA/pull/21972 "Drop dependency on Newtonsoft.Json for utility commands"), [#21974](https://github.com/OpenRA/OpenRA/pull/21974 "Removed NewtonSoft.Json dependency in editor marker tiles")]
 - CI improvements. [[#21770](https://github.com/OpenRA/OpenRA/pull/21770 "Quiet the chocolatey install")]
 - CI updates. [[#21943](https://github.com/OpenRA/OpenRA/pull/21943 "Update Windows server image")]
 - Enabled Dependabot. [[#21897](https://github.com/OpenRA/OpenRA/pull/21897 "Enable Dependabot for GitHub Actions")]
