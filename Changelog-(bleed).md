@@ -18,6 +18,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser."), [#21975](https://github.com/OpenRA/OpenRA/pull/21975 "Refine lobby map generation logic")]
 - Fixed button order in game save and load browsers. [[#21912](https://github.com/OpenRA/OpenRA/pull/21912 "Fix button order in save browser.")]
 - Fixed scripted support powers not activating the building's sequences animation. [[#21969](https://github.com/OpenRA/OpenRA/pull/21969 "Use support sequences for scripted powers")]
+- Fixed cancel notification not being called when units get cancelled by loss of prerequisites. [[#21991](https://github.com/OpenRA/OpenRA/pull/21991 "Notify player when an unbuildable item is cancelled.")]
 - Translation support. [[#21876](https://github.com/OpenRA/OpenRA/pull/21876 "Replace Tileset id with Environment name (and expose to Fluent)"), [#21891](https://github.com/OpenRA/OpenRA/pull/21891 "Rewrite CheckFluentReferences lint check")]
 - Removed map save dialog when creating a new map. [[#21777](https://github.com/OpenRA/OpenRA/pull/21777 "Remove save dialog when creating a new map.")]
 - Improved map preview loading. [[#21868](https://github.com/OpenRA/OpenRA/pull/21868 "Prevent remote map searches overwriting local or generated state.")]
