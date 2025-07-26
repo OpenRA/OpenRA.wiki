@@ -83,7 +83,7 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Added `BulkProductionQueue` trait. [[#21424](https://github.com/OpenRA/OpenRA/pull/21424 "D2k Starport")]
    - Added `ProductionBulkAirdrop` trait. [[#21424](https://github.com/OpenRA/OpenRA/pull/21424 "D2k Starport")]
    - Added `BetweenUnloadDelay` property to `Cargo` trait. [[#21424](https://github.com/OpenRA/OpenRA/pull/21424 "D2k Starport")]
-   - Removed `AllowPlacementOnResources` property from `Building` trait. [[#21907](https://github.com/OpenRA/OpenRA/pull/21907 "Remove AllowPlacementOnResources in Building and use TerrainTypes only")]
+   - Removed `AllowPlacementOnResources` property from `Building` trait. [[#21907](https://github.com/OpenRA/OpenRA/pull/21907 "Remove AllowPlacementOnResources in Building and use TerrainTypes only"), [#22000](https://github.com/OpenRA/OpenRA/pull/22000 "Fix the check in AllowResourceAt() method of the ResourceLayer class")]
 
 **Packaging**
 - Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0"), [#21994](https://github.com/OpenRA/OpenRA/pull/21994 "Removed msbuild reference from Makefile")]
