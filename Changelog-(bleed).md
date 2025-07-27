@@ -119,3 +119,6 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed references of multiple sequences not allowing for empty definitions. [[#21947](https://github.com/OpenRA/OpenRA/pull/21947 "Allow null sequence arrays")]
 - Removed 20210321 update path. [[#21945](https://github.com/OpenRA/OpenRA/pull/21945 "Dispose of old update rules")]
 - Removed `OpenRA.Utility(1,1):` prefix for warnings and errors. [[#21946](https://github.com/OpenRA/OpenRA/pull/21946 "Make rules lint utility cleaner")]
+
+**Dedicated Server**
+- Added an option to disable advertising on LAN. [[#21950](https://github.com/OpenRA/OpenRA/pull/21950 "Add server setting 'AdvertiseOnLocalNetwork'")]
