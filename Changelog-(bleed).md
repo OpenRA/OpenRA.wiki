@@ -73,6 +73,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed random disappearing of tabs when working with conditional production queues. [[#21906](https://github.com/OpenRA/OpenRA/pull/21906 "missing tabs in production sidebar")]
 - Fixed infinite building production failing to notify. [[#21983](https://github.com/OpenRA/OpenRA/pull/21983 "Fixes infinite building production notification bug")]
 - Improved support for localised strings. [[#21829](https://github.com/OpenRA/OpenRA/pull/21829)]
+- Mods no longer need to define a `World` actor. [[#21898](https://github.com/OpenRA/OpenRA/pull/21898 "Lint mod content")]
 - Trait changes:
    - Added `ViewportHeight` to `MapOptions` trait. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
    - Added `ZOffset` to `TeslaZap` projectile. [[#21685](https://github.com/OpenRA/OpenRA/pull/21685 "Add z offset to TeslaZap")]
