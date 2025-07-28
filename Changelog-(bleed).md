@@ -34,6 +34,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed AI building naval in impossible spots on the map `Europe`. [[#21940](https://github.com/OpenRA/OpenRA/pull/21940 "Add 2 obstacles to europe to help AI")]
 - Fixed spies being able to disguise as themselves. [[#21632](https://github.com/OpenRA/OpenRA/pull/21632 "Don't allow actors to disguise themselves as themselves")]
 - Fixed mine layer not getting XP when mines explode enemies. [[#21291](https://github.com/OpenRA/OpenRA/pull/21291 "Give XP to minelayer")]
+- Fixed AI in `allies-08` targeting the tech center instead of power plants on easy/normal difficulty. [[#21970](https://github.com/OpenRA/OpenRA/pull/21970 "allies-08ab: Remove tech center as bomber target")]
 
 **Tiberian Dawn**
 
