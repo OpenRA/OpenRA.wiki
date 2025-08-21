@@ -73,6 +73,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed aircraft trying to dock with different dock structures when unavailabe. [[#21854](https://github.com/OpenRA/OpenRA/pull/21854 "Docking: fix aircraft clients trying to dock with different host than expected")]
 - Fixed random disappearing of tabs when working with conditional production queues. [[#21906](https://github.com/OpenRA/OpenRA/pull/21906 "missing tabs in production sidebar")]
 - Fixed infinite building production failing to notify. [[#21983](https://github.com/OpenRA/OpenRA/pull/21983 "Fixes infinite building production notification bug")]
+- Fixed `FireProjectilesOnDeath` projectiles being spawned from underground. [[#21959](https://github.com/OpenRA/OpenRA/pull/21959 "Fix FireProjectilesOnDeath not working for aircraft husks")]
 - Improved support for localised strings. [[#21829](https://github.com/OpenRA/OpenRA/pull/21829)]
 - Mods no longer need to define a `World` actor. [[#21898](https://github.com/OpenRA/OpenRA/pull/21898 "Lint mod content")]
 - Trait changes:
