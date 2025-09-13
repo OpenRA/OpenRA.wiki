@@ -16,6 +16,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added scroll bars to graphs in observer mode. [[#21966](https://github.com/OpenRA/OpenRA/pull/21966 "ScrollableLineGraphWidget")]
 - Added procedural map generator to map editor. [[#21637](https://github.com/OpenRA/OpenRA/pull/21637 "Add experimental RA procedural map generator"), [#21702](https://github.com/OpenRA/OpenRA/pull/21702 "Add CnC map generator support"), [#21965](https://github.com/OpenRA/OpenRA/pull/21965 "Add D2K random map generator")]
 - Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser."), [#21975](https://github.com/OpenRA/OpenRA/pull/21975 "Refine lobby map generation logic")]
+- Added color localization to editor marker tile actions. [[#22043](https://github.com/OpenRA/OpenRA/pull/22043 "Refer to editor marker tiles by their color.")]
 - Fixed button order in game save and load browsers. [[#21912](https://github.com/OpenRA/OpenRA/pull/21912 "Fix button order in save browser.")]
 - Fixed scripted support powers not activating the building's sequences animation. [[#21969](https://github.com/OpenRA/OpenRA/pull/21969 "Use support sequences for scripted powers")]
 - Fixed cancel notification not being called when units get cancelled by loss of prerequisites. [[#21991](https://github.com/OpenRA/OpenRA/pull/21991 "Notify player when an unbuildable item is cancelled.")]
