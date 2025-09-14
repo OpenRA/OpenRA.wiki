@@ -134,3 +134,4 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Dedicated Server**
 - Added an option to disable advertising on LAN. [[#21950](https://github.com/OpenRA/OpenRA/pull/21950 "Add server setting 'AdvertiseOnLocalNetwork'")]
+- Fixed dropped clients sending another order crashing the server. [[#22049](https://github.com/OpenRA/OpenRA/pull/22049 "Fix dropped clients sending another order crashing the server")]
