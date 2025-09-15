@@ -101,6 +101,7 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Removed `AllowPlacementOnResources` property from `Building` trait. [[#21907](https://github.com/OpenRA/OpenRA/pull/21907 "Remove AllowPlacementOnResources in Building and use TerrainTypes only"), [#22000](https://github.com/OpenRA/OpenRA/pull/22000 "Fix the check in AllowResourceAt() method of the ResourceLayer class")]
    - Added `ResetOnDamaged` property to `FloatingSpriteEmitter` trait. [[#21902](https://github.com/OpenRA/OpenRA/pull/21902 "Add ResetOnDamaged to FloatingSpriteEmitter")]
    - Added `SmartDeploy` property to `GrantConditionOnDeploy` trait. [[#21690](https://github.com/OpenRA/OpenRA/pull/21690 "Add smart deploy")]
+   - Added `PowerDownBotModule` trait. [[#22045](https://github.com/OpenRA/OpenRA/pull/22045 "Add a simple PowerDownBotModule")]
    - Removed `AlwaysVisible` trait. [[#22038](https://github.com/OpenRA/OpenRA/pull/22038 "Remove AlwaysVisible")]
 
 **Packaging**
