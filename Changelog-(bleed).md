@@ -29,6 +29,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Translation support. [[#21876](https://github.com/OpenRA/OpenRA/pull/21876 "Replace Tileset id with Environment name (and expose to Fluent)"), [#21891](https://github.com/OpenRA/OpenRA/pull/21891 "Rewrite CheckFluentReferences lint check")]
 - Removed map save dialog when creating a new map. [[#21777](https://github.com/OpenRA/OpenRA/pull/21777 "Remove save dialog when creating a new map.")]
 - Removed default hotkey binding for relationship colors. [[#22044](https://github.com/OpenRA/OpenRA/pull/22044 "Remove default hotkey binding for relationship colors")]
+- Removed pinging master server in skirmish games. [[#22052](https://github.com/OpenRA/OpenRA/pull/22052 "Don't ping the master server in skirmish")]
 - Improved map preview loading. [[#21868](https://github.com/OpenRA/OpenRA/pull/21868 "Prevent remote map searches overwriting local or generated state.")]
 
 **Red Alert**
