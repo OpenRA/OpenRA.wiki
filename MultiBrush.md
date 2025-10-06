@@ -58,7 +58,7 @@ MultiBrush@RareHusk:
 
 Segment definitions can be used to describe how MultiBrushes can be stitched together to fit a path. They contain:
 
-- A start type, inner type, and end type, each with a direction: R, D, L, U, RD, LD, LU, RU. (Right, down, left, up, right-down, left-down, left-up, right-up respectively.)
+- A start type, end type, and optional inner type each with a direction: R, D, L, U, RD, LD, LU, RU. (Right, down, left, up, right-down, left-down, left-up, right-up respectively.) The inner type only needs to be specified if either or both of the start or end are not suitable inner types.
 - A sequence of points (typically aligned to cell corners) that defines where the start is and how it moves towards the end. Each step can only move one cell non-diagonally.
 
 Segmented brushes only join together if their start and end type (including the direction) match exactly.
@@ -70,7 +70,9 @@ MultiBrush@427:
   Template: 427
   Segment:
     Start: Beach.U
-    Inner: Beach
+    # The inner type for this segment doesn't need to be defined
+    # explicitly, as it can be implied from the Start and End.
+    # Inner: Beach
     End: Beach.R
     Points: 1,3, 1,2, 2,2, 2,1, 3,1, 4,1
 ```
@@ -83,6 +85,6 @@ Some terrain features have an inside and an outside. For example, beaches have a
 
 If instead you have a segment which has two equal sides, such as roads or rivers, you instead need to define two MultiBrushes for each template, each going in opposite directions. Note that the point sequences for these two MultiBrushes might not simply be the same point sequences reversed. For example, the way segments are defined for roads in RA and CnC is to follow the right-hand lane in both directions.
 
-In RA and CnC, roads are complicated by having diagonals. The way road tiles fit together ultimately means there are 3 different inter-road connections, meaning multiple start/end types are needed. These are named "Road.Main" for horizontal and vertical, and "Road.In" and "Road.Out" for the diagonals. Naming these under a common "Road" name space has significance to the tooling that consumes MultiBrushes, allowing it to treat them as a group of related types.
+In RA and CnC, roads are complicated by having diagonals. The way road tiles fit together ultimately means there are 3 different inter-road connections, meaning multiple start/end types are needed. These are named "Road.Main" for horizontal and vertical, and "Road.In" and "Road.Out" for the diagonals. Naming these under a common "Road" name space has significance to the tooling that consumes MultiBrushes, allowing it to treat them as a group of related types. These also use an explicit Inner type of "Road", as "Road.Main", "Road.In", and "Road.Out" shouldn't be considered Inner types.
 
 Segment definitions cannot meaningfully be applied to junction tiles.
