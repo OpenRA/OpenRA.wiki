@@ -16,11 +16,13 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 * [InstallShield v3](https://github.com/ahnurmi/openiw/wiki/InstallShield-v3)
 * [UltraQ](https://github.com/ultraq/redhorizon/blob/master/redhorizon-classic/source/nz/net/ultraq/redhorizon/classic/filetypes/)
 * [EngieFileConverter](http://nyerguds.arsaneus-design.com/project_stuff/2018/EngieFileConverter/release/)
+* [Command & Conquer Remastered Source Code](https://github.com/electronicarts/CnC_Remastered_Collection)
 
 ### Red Alert
 * [The Red Alert File Format Guide](http://cnc.wikia.com/wiki/Red_Alert_File_Formats_Guide)
 * [The Red Alert Single Player Mission Creation Guide](http://web.textfiles.com/games/racg110.txt)
 * [The Red Alert Internet Map Edit Guide](http://web.textfiles.com/games/mapguide.txt)
+* [The Red Alert Source Code](https://github.com/electronicarts/CnC_Red_Alert/)
 
 ### Tiberian Dawn
 * [C&C Gold extracted INI rules](http://nyerguds.arsaneus-design.com/cnc95upd/inirules/)
@@ -28,6 +30,7 @@ Thanks to the community there is now an exhaustive documentation on the game fil
 * [Command & Conquer Maps](http://vladan.bato.net/cnc/cncmap1f.txt)
 * [single-player maps](C&C-Singleplayer-Maps)
 * [missions](http://nyerguds.arsaneus-design.com/cncstuff/cctxt/ccmanual.txt)
+* [source code](https://github.com/electronicarts/CnC_Tiberian_Dawn)
 
 ### Dune 2000
 The [D2k+ Wiki](http://d2kplus.com/wiki/) has an extensive and growing list of file format specifications.
