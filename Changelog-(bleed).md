@@ -38,6 +38,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added explosion effects to bridge destruction. [[#21783](https://github.com/OpenRA/OpenRA/pull/21783 "Add explosion effects to RA bridges")]
 - Added missing campaigns bots to missions. [[#21803](https://github.com/OpenRA/OpenRA/pull/21803 "Add missing campaign bots")]
+- Added expansions to bots. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion")]
 - Fixed a crash in `Fall of Greece 1`. [[#21923](https://github.com/OpenRA/OpenRA/pull/21923 "Add IsDead checks to Fall of Greece 1")]
 - Fixed typo in `soviet-04b` mission description. [[#21908](https://github.com/OpenRA/OpenRA/pull/21908 "Fix typo in soviet 04b mission description")]
 - Fixed AI building naval in impossible spots on the map `Europe`. [[#21940](https://github.com/OpenRA/OpenRA/pull/21940 "Add 2 obstacles to europe to help AI")]
@@ -50,6 +51,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added `The Tiberium Strain` mission. [[#21784](https://github.com/OpenRA/OpenRA/pull/21784 "Add The Tiberium Strain (CnC, scb31ea)")]
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added attack move to civilians. [[#21781](https://github.com/OpenRA/OpenRA/pull/21781 "Add AutoTarget & Selectable to CnC civilians")]
+- Added expansions to bots. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion")]
 - Made tile MiniYaml ID's consistent with tileset ids. [[#21700](https://github.com/OpenRA/OpenRA/pull/21700 "Fix tileset MiniYaml keys to be consistent with Ids")]
 - Removed the Jungle tileset. [[#21824](https://github.com/OpenRA/OpenRA/pull/21824 "Remove TD Jungle tileset.")]
 - Unified rules with TDHD. [[#21816](https://github.com/OpenRA/OpenRA/pull/21816 "Unify default TD rules with TDHD"), [#21825](https://github.com/OpenRA/OpenRA/pull/21825 "Remove redundant rtib sprites")]
@@ -107,6 +109,23 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Added `SmartDeploy` property to `GrantConditionOnDeploy` trait. [[#21690](https://github.com/OpenRA/OpenRA/pull/21690 "Add smart deploy")]
    - Added `PowerDownBotModule` trait. [[#22045](https://github.com/OpenRA/OpenRA/pull/22045 "Add a simple PowerDownBotModule")]
    - Removed `AlwaysVisible` trait. [[#22038](https://github.com/OpenRA/OpenRA/pull/22038 "Remove AlwaysVisible")]
+   - Added AI expansions. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion")]
+      - Added `McvExpansionManagerBotModule` trait.
+      - Added `ResourceMapBotModule` trait.
+   - Smarter `BaseBuilderBotModule`. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion")]
+      - Removed `VehiclesFactoryTypes` and `BarracksTypes`.
+      - Added `TechTypes`.
+      - Added `CheckBestResourceLocationInterval`.
+      - Added `SellRefineryInterval`.
+      - Added `SellRefineryTooCloseCellDistance`.
+      - Added `SellRefineryNoResourceDistance`.
+      - Added `MaxRefineryPerIndice`.
+      - Added `ExpansionTolerate`.
+      - Added `ForceExpansionTolerate`.
+   - Smarter `HarvesterBotModule`. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion")]
+      - Added `ScanForLowEffectHarvestersInterval`.
+      - Added `ResourceCellsPerHarvester`.
+      - Added `InitialHarvesters`.
 
 **Packaging**
 - Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0"), [#21994](https://github.com/OpenRA/OpenRA/pull/21994 "Removed msbuild reference from Makefile")]
