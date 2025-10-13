@@ -69,6 +69,47 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Improved the centering of the footprint cursor when placing structures. [[#21827](https://github.com/OpenRA/OpenRA/pull/21827 "Fix PBOG offset not accounting for zoom.")]
 - Added Thumpers now synchronizing their deployment when selected together. [[#21690](https://github.com/OpenRA/OpenRA/pull/21690 "Add smart deploy")]
 - Fixed smoke not re-appearing on vehicles after getting damaged again. [[#21902](https://github.com/OpenRA/OpenRA/pull/21902 "Add ResetOnDamaged to FloatingSpriteEmitter")]
+- Balance patch: [#21930](https://github.com/OpenRA/OpenRA/pull/21930)
+    - Removed RevealOnFire from all units.
+    - New Starting unit option: MCV + Carryall.
+    - Added Carryall into light and heavy support unit mix.
+    - Building repair step from 500 to 300 per step.
+    - construction_yard: power from 30 to 50.
+    - Wind trap: Hp from 30000 to 28000.
+    - Barracks: BuildDuration from 268 to 290. Cost from 225$ to 300$, Power from -30 to -50.
+    - Refinery: Armor type from heavy to building.
+    - Light factory: BuildDuration from 321 to 390. Cost from 500$ to 600$. Power from -125 to -100.
+    - Heavy factory: cost from 1000$ to 1200$.
+    - Outpost: RevealsShroud from 5c768 to 11c0. Detect Cloaked withing 6c0 radius. Power from -125 to -75.
+    - Repair pad doesn’t require heavy.upgrade as prerequisite.
+    - Upgrade Build Durations: Barrack.Upgrade from 208 to 260, light.upgrade from 268 to 330, heavy.upgrade from 468 to 600.
+    - Medium Turret: Hp from 27000 to 24000. BuildDuration from 268 to 310. Detected clock from 1c768 to 4c768. Armor type from heavy to wall. Range from 5c0 to 6c0. Armor modifiers: None from 30 to 65, Wood from 60 to 80, Heavy from 80 to 30.
+    - Rocket turret: HP from 30000 to 27000. BuildDuration from 312 to 380. Detected clock from 1c768 to 4c768. Armor type from heavy to wall. Range from 5c512 to 7c0. Range limit from 7c614 to 10c0. Armor modifiers: Wood from 65 to 55, Light from 90 to 80.
+    - Wall cost from 20$ to 100$.
+    - Infantry prone damage reduction from 50% to 20%.
+    - Carryall: Cost from 1100$ to 1000$. Speed from 144 to 170. Idle speed 115. IdleTurn: 5. HP from 48000 to 20000.
+    - Light infantry: Range from 2c512 to 3c112, Spread from 480 to 512. Armor modifiers: None from 110 to 115, Wood from 75 to 65, Light from 40 to 35, Heavy from 18 to 13, Harvester from 25 to 23.
+    - Trooper: Cost from 90$ to 100$. BuildDuration from 85 to 124. Range from 3c0 to 3c870. Inaccuracy from 140 to 130. Spread from 1c0 to 870. Armor modifiers: None from 15 to 10, Wood from 45 to 55, Harvester from 50 to 60.
+    - Sardaukar: M_LMG range from 3c512 to 4c0, M_HMG: Range from 3c512 to 4c0.
+    - Grenadier: Range from 4c0 to 4c225. Spread from 2c0 to 1c512.
+    - Engineer: BuildDuration from 125 to 150.
+    - MCV prerequisite doesn’t require heavy factory upgrade.
+    - Trike: RevealsShroud from 4c768 to 5c512. range from 3c0 to 3870.
+    - Raider: HP from 10000 to 9200. BuildDuration from 225 to 255. Cost from 350$ to 330$.
+    - Stealth Raider: BuildDuration 225 to 275.
+    - Quad: Range from 3c512 to 4c225. Reload delay from 30 to 50. Burst from 1 to 2. Armor modifiers: Wall from 100 to 70, Harvester: from 50 to 55.
+    - Atreides combat tank: HP from 21000 to 22000. Range from 4c0 to 5c112. Damage from 2700 to 2800.
+    - Harkonnen combat tank: HP from 27000 to 28500. Range from 4c0 to 4c624. Damage from 2700 to 2800.
+    - Ordos combat tank: HP from from 18000 to 19000. Range from 4c0 to 4c624. Damage from 2700 to 2800. Reload from 45 to 44.
+    - Siege tank: Cost from 700$ to 800$. Build Duration from 375 to 475. HP from 12000 to 11500. Speed from 43 to 40. Explode when killed. Range from 5c512 to 6c900. Reload from 80 to 105. Versus wall armor from 100 to 70. Spread from 2c0 to 1c800. Damage vs none armor from 125 to 100.
+    - Missile tank: speed from 64 to 60. Range from 6c0 to 7c900. Armor modifiers:, Wood from 65 to 55, Light from 90 to 80.
+    - Sonic Tank: Cost from 1000 to 1100$. Range from 5c0 to 6c0.
+    - Devastator: cost from 1050$ to 1200$. Spread 1c0 to 1c225. Self destruct cannot be triggered when devastator is captured by Deviator. RevealsShroud 4c768 to 5c512 Self destruction time from 240 to 150.
+    - Deviator: HP from 11000 to 12500. RevealsShroud from 5c512 to 6c0. Captured units are no longer automatically targeted by the former allies. They are targeted only when captured unit attack first. Add gas leaks from deviator husk, that can capture units within 1 cell radius. Gas leaks disappears when husk is destroyed. Husk can be targeted by enemy without force fire. Self destruct spread from 3c0 to 6c0. Self destruct destroy resource in 5 cell radius.
+   - Deathhand support power: can kill any building/defenses (expect cy) in 6x6 cells.
+   - Airstrike support power: can kill any building/defenses (expect cy) in 7x3 cells
+   - Saboteur support power: replace temporary cloak with permanent one. Add self destruction option that detonate `plasmaExplosion `weapon with 6c0 radius effect. When building/vehicle is demolished plasmaExplosion is also applied. Doesn’t use prone.
+   - Fremen support power: Spawn 5 Fremens instead of 2.
 
 **Engine and Modding**
 - Added procedural map generator. [[#21704](https://github.com/OpenRA/OpenRA/pull/21704 "Fix map generator failures due to broken TilingPath edge extension"), [#21707](https://github.com/OpenRA/OpenRA/pull/21707 "Fix an out-of-bounds CellLayer access in RaMapGenerator"), [#21705](https://github.com/OpenRA/OpenRA/pull/21705 "Generate more elaborate roads"), [#21717](https://github.com/OpenRA/OpenRA/pull/21717 "Fix bounding of circle drawing in CellLayerUtils"), [#21718](https://github.com/OpenRA/OpenRA/pull/21718 "Remove floating points from map generation"), [#21727](https://github.com/OpenRA/OpenRA/pull/21727 "Fix overflow when calculating array quantile index"), [#21728](https://github.com/OpenRA/OpenRA/pull/21728 "Fix illegal ore rings popping up around spawns in generated maps"), [#21721](https://github.com/OpenRA/OpenRA/pull/21721 "Refine map generator spawn placement rules"), [#21737](https://github.com/OpenRA/OpenRA/pull/21737 "Yield focus for map generator text settings"), [#21739](https://github.com/OpenRA/OpenRA/pull/21739 "Add decorative civilian buildings to random maps"), [#21744](https://github.com/OpenRA/OpenRA/pull/21744 "Add tooltips to some map generator settings"), [#21773](https://github.com/OpenRA/OpenRA/pull/21773 "Adjust map generator API"), [#21808](https://github.com/OpenRA/OpenRA/pull/21808 "Fix CnC generated map oceans becoming debris-filled"), [#21849](https://github.com/OpenRA/OpenRA/pull/21849 "Rewrite map generator settings UI logic."), [#21845](https://github.com/OpenRA/OpenRA/pull/21845 "Support relaxed end points in TilingPath"), [#21850](https://github.com/OpenRA/OpenRA/pull/21850 "Simplify map generator Player and Symmetry options"), [#21846](https://github.com/OpenRA/OpenRA/pull/21846 "Use MultiBrush as the input and output of TilingPath"), [#21847](https://github.com/OpenRA/OpenRA/pull/21847 "Add map-generated beaches to more CnC tilesets"), [#21865](https://github.com/OpenRA/OpenRA/pull/21865 "Improve map-generated roads for awkward symmetries"), [#21863](https://github.com/OpenRA/OpenRA/pull/21863 "Skip dropdowns that have no valid options."), [#21859](https://github.com/OpenRA/OpenRA/pull/21859 "Split IMapGeneratorInfo into core backend and editor frontend."), [#21869](https://github.com/OpenRA/OpenRA/pull/21869 "Require map generators to specify valid tilesets."), [#21870](https://github.com/OpenRA/OpenRA/pull/21870 "Move map installed check to LobbyLogic."), [#21871](https://github.com/OpenRA/OpenRA/pull/21871 "Dynamically populate map chooser tabs."), [#21882](https://github.com/OpenRA/OpenRA/pull/21882 "Fix resource calculation in map generator"), [#21860](https://github.com/OpenRA/OpenRA/pull/21860 "Fix invalid CachedTransform uses of MapPreview."), [#21877](https://github.com/OpenRA/OpenRA/pull/21877 "Polish map generator settings."), [#21922](https://github.com/OpenRA/OpenRA/pull/21922 "Support PickAny templates in MultiBrushes"), [#21928](https://github.com/OpenRA/OpenRA/pull/21928 "Convert Direction.cs to enums and extensions"), [#21932](https://github.com/OpenRA/OpenRA/pull/21932 "Check for and fix non-unit MultiBrush segment steps"), [#21935](https://github.com/OpenRA/OpenRA/pull/21935 "Avoid denoising unbiased resources in map generator"), [#21938](https://github.com/OpenRA/OpenRA/pull/21926 "Fix copy-paste editor crash for RectangularIsometric"), [#21924](https://github.com/OpenRA/OpenRA/pull/21924 "Respect MultiBrush weights when path tiling"), [#21926](https://github.com/OpenRA/OpenRA/pull/21926 "Fix TilingPath bugs affecting non-RA/CnC mods"), [#21957](https://github.com/OpenRA/OpenRA/pull/21957 "Refactor ExperimentalMapGenerator into reusable methods"), [#22024](https://github.com/OpenRA/OpenRA/pull/22024 "Optimize Terraformer.PartitionPath"), [#22018](https://github.com/OpenRA/OpenRA/pull/22018 "Add watercliff support to ExperimentalMapGenerator"), [#22008](https://github.com/OpenRA/OpenRA/pull/22008 "Reduce MersenneTwister memory allocation
