@@ -69,7 +69,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Improved the centering of the footprint cursor when placing structures. [[#21827](https://github.com/OpenRA/OpenRA/pull/21827 "Fix PBOG offset not accounting for zoom.")]
 - Added Thumpers now synchronizing their deployment when selected together. [[#21690](https://github.com/OpenRA/OpenRA/pull/21690 "Add smart deploy")]
 - Fixed smoke not re-appearing on vehicles after getting damaged again. [[#21902](https://github.com/OpenRA/OpenRA/pull/21902 "Add ResetOnDamaged to FloatingSpriteEmitter")]
-- Balance patch: [#21930](https://github.com/OpenRA/OpenRA/pull/21930)
+- Balance patch: [[#21930](https://github.com/OpenRA/OpenRA/pull/21930 "D2k balance patch 2025")]
     - Removed RevealOnFire from all units.
     - New Starting unit option: MCV + Carryall.
     - Added Carryall into light and heavy support unit mix.
