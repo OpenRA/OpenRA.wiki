@@ -36,6 +36,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Red Alert**
 
+- Polished `Situation Critical` mission. [[#22130](https://github.com/OpenRA/OpenRA/pull/22130 "Add grace period & polish to Situation Critical")]
 - Added the `Proving Grounds` mission. [[#21894](https://github.com/OpenRA/OpenRA/pull/21894 "Add Proving Grounds mission (RA, scu31ea)")]
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added explosion effects to bridge destruction. [[#21783](https://github.com/OpenRA/OpenRA/pull/21783 "Add explosion effects to RA bridges")]
