@@ -40,6 +40,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added the `Proving Grounds` mission. [[#21894](https://github.com/OpenRA/OpenRA/pull/21894 "Add Proving Grounds mission (RA, scu31ea)")]
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added explosion effects to bridge destruction. [[#21783](https://github.com/OpenRA/OpenRA/pull/21783 "Add explosion effects to RA bridges")]
+- Added prolonged animations to smoke and fire. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
 - Added missing campaigns bots to missions. [[#21803](https://github.com/OpenRA/OpenRA/pull/21803 "Add missing campaign bots")]
 - Added expansions to bots. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion")]
 - Fixed a crash in `Fall of Greece 1`. [[#21923](https://github.com/OpenRA/OpenRA/pull/21923 "Add IsDead checks to Fall of Greece 1")]
@@ -48,6 +49,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed spies being able to disguise as themselves. [[#21632](https://github.com/OpenRA/OpenRA/pull/21632 "Don't allow actors to disguise themselves as themselves")]
 - Fixed mine layer not getting XP when mines explode enemies. [[#21291](https://github.com/OpenRA/OpenRA/pull/21291 "Give XP to minelayer")]
 - Fixed AI in `allies-08` targeting the tech center instead of power plants on easy/normal difficulty. [[#21970](https://github.com/OpenRA/OpenRA/pull/21970 "allies-08ab: Remove tech center as bomber target")]
+- Fixed smoke playing reverse animation when dissapearing. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
 
 **Tiberian Dawn**
 
@@ -55,9 +57,11 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added civilian idle sequences. [[#21782](https://github.com/OpenRA/OpenRA/pull/21782/ "Add civilian idle sequences")]
 - Added attack move to civilians. [[#21781](https://github.com/OpenRA/OpenRA/pull/21781 "Add AutoTarget & Selectable to CnC civilians")]
 - Added expansions to bots. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion")]
+- Added prolonged animations to smoke and fire. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
 - Made tile MiniYaml ID's consistent with tileset ids. [[#21700](https://github.com/OpenRA/OpenRA/pull/21700 "Fix tileset MiniYaml keys to be consistent with Ids")]
 - Removed the Jungle tileset. [[#21824](https://github.com/OpenRA/OpenRA/pull/21824 "Remove TD Jungle tileset.")]
 - Unified rules with TDHD. [[#21816](https://github.com/OpenRA/OpenRA/pull/21816 "Unify default TD rules with TDHD"), [#21825](https://github.com/OpenRA/OpenRA/pull/21825 "Remove redundant rtib sprites")]
+- Fixed smoke playing reverse animation when dissapearing. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
 - Fixed typos in `nod07a` and `nod08a` mission descriptions. [[#21949](https://github.com/OpenRA/OpenRA/pull/21949 "Fix 07a mission description"), [#21951](https://github.com/OpenRA/OpenRA/pull/21951 "Fix typo in NOD08a mission description")]
 - Fixed an incorrect tile definition in the WINTER tileset. [[#21836](https://github.com/OpenRA/OpenRA/pull/21836 "Fix incorrect tile definition")]
 - Fixed encyclopedia typos. [[#21971](https://github.com/OpenRA/OpenRA/pull/21971 "Fixes #21920 - Typo fix")]
@@ -71,6 +75,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added missing campaigns bots to `ordos-06a`. [[#21803](https://github.com/OpenRA/OpenRA/pull/21803 "Add missing campaign bots")]
 - Improved the centering of the footprint cursor when placing structures. [[#21827](https://github.com/OpenRA/OpenRA/pull/21827 "Fix PBOG offset not accounting for zoom.")]
 - Added Thumpers now synchronizing their deployment when selected together. [[#21690](https://github.com/OpenRA/OpenRA/pull/21690 "Add smart deploy")]
+- Added damaged effects to structures. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
 - Fixed smoke not re-appearing on vehicles after getting damaged again. [[#21902](https://github.com/OpenRA/OpenRA/pull/21902 "Add ResetOnDamaged to FloatingSpriteEmitter")]
 - Balance patch: [[#21930](https://github.com/OpenRA/OpenRA/pull/21930 "D2k balance patch 2025"), [#22129](https://github.com/OpenRA/OpenRA/pull/22129 "Fix extra prereq for D2k pad/MCV in missions"), [#22131](https://github.com/OpenRA/OpenRA/pull/22131 "Fix typos in encyclopedia")]
     - Removed RevealOnFire from all units.
@@ -170,6 +175,8 @@ This is the **changelog for the development branch**, not the [the current stabl
       - Added `ScanForLowEffectHarvestersInterval`.
       - Added `ResourceCellsPerHarvester`.
       - Added `InitialHarvesters`.
+   - Added `LoopCount` and `InitialDelay` properties to `WithDamageOverlay` trait. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
+   - Renamed `IdleSequence` property to `StartSequence` of `WithDamageOverlay` trait. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
 
 **Packaging**
 - Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0"), [#21994](https://github.com/OpenRA/OpenRA/pull/21994 "Removed msbuild reference from Makefile")]
