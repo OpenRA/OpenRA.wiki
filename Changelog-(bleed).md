@@ -67,7 +67,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed encyclopedia typos. [[#21971](https://github.com/OpenRA/OpenRA/pull/21971 "Fixes #21920 - Typo fix")]
 
 **Dune 2000**
-- Added batches to D2k Starport. [[#21424](https://github.com/OpenRA/OpenRA/pull/21424 "D2k Starport"), [#21985](https://github.com/OpenRA/OpenRA/pull/21985 "Fix atreides-05 frigate reinforcement")]
+- Added batches to D2k Starport. [[#21424](https://github.com/OpenRA/OpenRA/pull/21424 "D2k Starport"), [#21985](https://github.com/OpenRA/OpenRA/pull/21985 "Fix atreides-05 frigate reinforcement"), [#22133](https://github.com/OpenRA/OpenRA/pull/22133 "fix harkonnen logo")]
 - Update sonic tank spread damage to match the vanilla balance. [[#21432](https://github.com/OpenRA/OpenRA/pull/21432 "SonicBlast projectile")]
 - Adjusted Trike muzzle animations to better match the original. [[#21900](https://github.com/OpenRA/OpenRA/pull/21900 "Fix trike stuck")
 - Added a new sonic tank projectile that better matches the vanilla visuals. [[#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect."), [#21817](https://github.com/OpenRA/OpenRA/pull/21817 "Implement sonic blast rendering effect.")]
