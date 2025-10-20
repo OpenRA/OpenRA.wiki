@@ -161,7 +161,7 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Added AI expansions. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion"), [#22132](https://github.com/OpenRA/OpenRA/pull/22132 "Fix bot MCV not persisting when failed to deploy.")]
       - Added `McvExpansionManagerBotModule` trait.
       - Added `ResourceMapBotModule` trait.
-   - Smarter `BaseBuilderBotModule`. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion"), [#22126](https://github.com/OpenRA/OpenRA/pull/22126 "Fix D2k bots always crash")]
+   - Smarter `BaseBuilderBotModule`. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion"), [#22126](https://github.com/OpenRA/OpenRA/pull/22126 "Fix D2k bots always crash"), [#22134](https://github.com/OpenRA/OpenRA/pull/22134 "Allow Bots to build units in early game")]
       - Removed `VehiclesFactoryTypes` and `BarracksTypes`.
       - Added `TechTypes`.
       - Added `CheckBestResourceLocationInterval`.
