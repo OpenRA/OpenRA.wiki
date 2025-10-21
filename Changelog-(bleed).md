@@ -140,6 +140,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed `terrain-geometry` overlay crashing on tall maps. [[#22119](https://github.com/OpenRA/OpenRA/pull/22119 "Fix editor grid overlay height coloring calculation")]
 - Improved support for localised strings. [[#21829](https://github.com/OpenRA/OpenRA/pull/21829)]
 - Mods no longer need to define a `World` actor. [[#21898](https://github.com/OpenRA/OpenRA/pull/21898 "Lint mod content")]
+- Made wavreader more robust [[#21916](https://github.com/OpenRA/OpenRA/pull/21916 "Wavreader robustness #21916")]
 - Trait changes:
    - Added `ViewportHeight` to `MapOptions` trait. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
    - Added `ZOffset` to `TeslaZap` projectile. [[#21685](https://github.com/OpenRA/OpenRA/pull/21685 "Add z offset to TeslaZap")]
