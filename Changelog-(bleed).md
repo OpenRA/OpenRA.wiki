@@ -159,10 +159,10 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Added `SmartDeploy` property to `GrantConditionOnDeploy` trait. [[#21690](https://github.com/OpenRA/OpenRA/pull/21690 "Add smart deploy")]
    - Added `PowerDownBotModule` trait. [[#22045](https://github.com/OpenRA/OpenRA/pull/22045 "Add a simple PowerDownBotModule")]
    - Removed `AlwaysVisible` trait. [[#22038](https://github.com/OpenRA/OpenRA/pull/22038 "Remove AlwaysVisible")]
-   - Added AI expansions. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion"), [#22132](https://github.com/OpenRA/OpenRA/pull/22132 "Fix bot MCV not persisting when failed to deploy."), [#22145](https://github.com/OpenRA/OpenRA/pull/22145 "Fix McvExpansionManagerBotModule on CheckCurrentLocation mode.")]
+   - Added AI expansions. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion"), [#22132](https://github.com/OpenRA/OpenRA/pull/22132 "Fix bot MCV not persisting when failed to deploy."), [#22145](https://github.com/OpenRA/OpenRA/pull/22145 "Fix McvExpansionManagerBotModule on CheckCurrentLocation mode."), [#22128](https://github.com/OpenRA/OpenRA/pull/22128 "Fix bot traits crashing on missing ResourceMapBotModule")]
       - Added `McvExpansionManagerBotModule` trait.
       - Added `ResourceMapBotModule` trait.
-   - Smarter `BaseBuilderBotModule`. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion"), [#22126](https://github.com/OpenRA/OpenRA/pull/22126 "Fix D2k bots always crash"), [#22134](https://github.com/OpenRA/OpenRA/pull/22134 "Allow Bots to build units in early game")]
+   - Smarter `BaseBuilderBotModule`. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion"), [#22126](https://github.com/OpenRA/OpenRA/pull/22126 "Fix D2k bots always crash"), [#22134](https://github.com/OpenRA/OpenRA/pull/22134 "Allow Bots to build units in early game"), [#22128](https://github.com/OpenRA/OpenRA/pull/22128 "Fix bot traits crashing on missing ResourceMapBotModule")]
       - Removed `VehiclesFactoryTypes` and `BarracksTypes`.
       - Added `TechTypes`.
       - Added `CheckBestResourceLocationInterval`.
@@ -172,7 +172,7 @@ This is the **changelog for the development branch**, not the [the current stabl
       - Added `MaxRefineryPerIndice`.
       - Added `ExpansionTolerate`.
       - Added `ForceExpansionTolerate`.
-   - Smarter `HarvesterBotModule`. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion")]
+   - Smarter `HarvesterBotModule`. [[#22116](https://github.com/OpenRA/OpenRA/pull/22116 "AI MCV Expansion: MORE accurate expansion"), [#22128](https://github.com/OpenRA/OpenRA/pull/22128 "Fix bot traits crashing on missing ResourceMapBotModule")]
       - Added `ScanForLowEffectHarvestersInterval`.
       - Added `ResourceCellsPerHarvester`.
       - Added `InitialHarvesters`.
