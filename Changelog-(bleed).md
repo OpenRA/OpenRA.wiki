@@ -27,6 +27,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed bot Rush squad stealing units from other squads. [[#22035](https://github.com/OpenRA/OpenRA/pull/22035 "Avoid AI add other squad unit to Rush squad")]
 - Fixed bot Protection squad stealing units from other squads. [[#22036](https://github.com/OpenRA/OpenRA/pull/22036 "Protection squad use idle unit instead of unit around conyard ")]
 - Fixed refunds being counted as income in statistics panel. [[#22037](https://github.com/OpenRA/OpenRA/pull/22037 "Don't count refunds as income and deduct them from expenses.")]
+- Fixed lobby option UI misbehaving when maps become unavailable. [[#22153](https://github.com/OpenRA/OpenRA/pull/22153 "Fix lobby option handling when unknown maps become available.")]
 - Improved map scrolling behaviour. [[#21988](https://github.com/OpenRA/OpenRA/pull/21988 "Add smooth scrolling"), [#21989](https://github.com/OpenRA/OpenRA/pull/21989 "Add smooth minimap to world movement")]
 - Translation support. [[#21876](https://github.com/OpenRA/OpenRA/pull/21876 "Replace Tileset id with Environment name (and expose to Fluent)"), [#21891](https://github.com/OpenRA/OpenRA/pull/21891 "Rewrite CheckFluentReferences lint check")]
 - Removed map save dialog when creating a new map. [[#21777](https://github.com/OpenRA/OpenRA/pull/21777 "Remove save dialog when creating a new map.")]
