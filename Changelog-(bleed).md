@@ -25,7 +25,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed cancel notification not being called when units get cancelled by loss of prerequisites. [[#21991](https://github.com/OpenRA/OpenRA/pull/21991 "Notify player when an unbuildable item is cancelled.")]
 - Fixed a potential crash when reading `.mix` files. [[#20042](https://github.com/OpenRA/OpenRA/pull/20042 "Fix possible underflow in BlowfishKeyProvider.LenBigNum()")]
 - Fixed bot Rush squad stealing units from other squads. [[#22035](https://github.com/OpenRA/OpenRA/pull/22035 "Avoid AI add other squad unit to Rush squad")]
-- Fixed bot Protection squad stealing units from other squads. [[#22036](https://github.com/OpenRA/OpenRA/pull/22036 "Protection squad use idle unit instead of unit around conyard ")]
+- Fixed bot Protection squad stealing units from other squads. [[#22036](https://github.com/OpenRA/OpenRA/pull/22036 "Protection squad use idle unit instead of unit around conyard "), [#22162](https://github.com/OpenRA/OpenRA/pull/22162 "Fix suqadmanager crashing on ProtectOwn")]
 - Fixed refunds being counted as income in statistics panel. [[#22037](https://github.com/OpenRA/OpenRA/pull/22037 "Don't count refunds as income and deduct them from expenses.")]
 - Fixed lobby option UI misbehaving when maps become unavailable. [[#22153](https://github.com/OpenRA/OpenRA/pull/22153 "Fix lobby option handling when unknown maps become available.")]
 - Improved map scrolling behaviour. [[#21988](https://github.com/OpenRA/OpenRA/pull/21988 "Add smooth scrolling"), [#21989](https://github.com/OpenRA/OpenRA/pull/21989 "Add smooth minimap to world movement")]
