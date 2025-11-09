@@ -205,6 +205,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added an `[AUTHOR]` parameter for importing maps that were not created by Westwood Studios. [[#21691](https://github.com/OpenRA/OpenRA/pull/21691)]
 - Added colored output for map/mod upgrade rules. [[#21899](https://github.com/OpenRA/OpenRA/pull/21899 "Add colors to utility commands")]
 - Added dumping of cursor and tilesets sheets. [[#21719](https://github.com/OpenRA/OpenRA/pull/21719 "Improve dump sheet command")]
+- Added the ability to extract translations from a single map. [[#22161](https://github.com/OpenRA/OpenRA/pull/22161 "Allow to extract translations from a single map")]
 - Improved --check-yaml robustness against bogus maps. [[#21918](https://github.com/OpenRA/OpenRA/pull/21918 "Improve --check-yaml robustness against bogus maps.")]
 - Fixed `--dump-sequence-sheets` utility command generating empty sheets. [[#21370](https://github.com/OpenRA/OpenRA/pull/21370 "Don't allocate empty sheets"), [#21980](https://github.com/OpenRA/OpenRA/pull/21980 "Avoid DefaultTileCache in interfaces"), [#21981](https://github.com/OpenRA/OpenRA/pull/21981 "Replace ITileCache with IDumpSheetsTerrainInfo.")]
 - Fixed references of multiple sequences not allowing for empty definitions. [[#21947](https://github.com/OpenRA/OpenRA/pull/21947 "Allow null sequence arrays")]
