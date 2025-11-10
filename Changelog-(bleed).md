@@ -181,6 +181,8 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Added `LoopCount` and `InitialDelay` properties to `WithDamageOverlay` trait. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
    - Renamed `IdleSequence` property to `StartSequence` of `WithDamageOverlay` trait. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
    - Added `ActorMapOverlay` trait. [[#22124](https://github.com/OpenRA/OpenRA/pull/22124 "Add ActorMapOverlay")]
+- Lua changes:
+   - Added `Trigger.OnBuildingPlaced` lua trigger. [[#22164](https://github.com/OpenRA/OpenRA/pull/22164 "Add OnBuildingPlaced lua trigger.")]
 
 **Packaging**
 - Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0"), [#21994](https://github.com/OpenRA/OpenRA/pull/21994 "Removed msbuild reference from Makefile")]
