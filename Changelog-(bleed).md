@@ -20,6 +20,8 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser."), [#21975](https://github.com/OpenRA/OpenRA/pull/21975 "Refine lobby map generation logic")]
 - Added color localization to editor marker tile actions. [[#22043](https://github.com/OpenRA/OpenRA/pull/22043 "Refer to editor marker tiles by their color.")]
 - Added log exceptions for dedicated servers [[#22048](https://github.com/OpenRA/OpenRA/pull/22048 "Log exceptions for dedicated servers")]
+- Added UI truncation to longer player names. [[#22118](https://github.com/OpenRA/OpenRA/pull/22118 "Truncate less of the player name, add a tooltip 
+")]
 - Fixed button order in game save and load browsers. [[#21912](https://github.com/OpenRA/OpenRA/pull/21912 "Fix button order in save browser.")]
 - Fixed scripted support powers not activating the building's sequences animation. [[#21969](https://github.com/OpenRA/OpenRA/pull/21969 "Use support sequences for scripted powers")]
 - Fixed cancel notification not being called when units get cancelled by loss of prerequisites. [[#21991](https://github.com/OpenRA/OpenRA/pull/21991 "Notify player when an unbuildable item is cancelled.")]
