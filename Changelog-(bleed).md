@@ -32,6 +32,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed lobby option UI misbehaving when maps become unavailable. [[#22153](https://github.com/OpenRA/OpenRA/pull/22153 "Fix lobby option handling when unknown maps become available.")]
 - Fixed ingame editor allowing illegal resources when copy pasting. [[#22176](https://github.com/OpenRA/OpenRA/pull/22176 "Fix illegal resources being placed by pasting")]
 - Fixed bots failing to repair structures. [[#22207](https://github.com/OpenRA/OpenRA/pull/22207 "Allow bot repairs all buildings.")]
+- Fixed AI being unable to construct tech structures when given infinite cash. [[#22196](https://github.com/OpenRA/OpenRA/pull/22196 "Fix AI only builds production line with enough cash (simpler)")]
 - Improved map scrolling behaviour. [[#21988](https://github.com/OpenRA/OpenRA/pull/21988 "Add smooth scrolling"), [#21989](https://github.com/OpenRA/OpenRA/pull/21989 "Add smooth minimap to world movement")]
 - Translation support. [[#21876](https://github.com/OpenRA/OpenRA/pull/21876 "Replace Tileset id with Environment name (and expose to Fluent)"), [#21891](https://github.com/OpenRA/OpenRA/pull/21891 "Rewrite CheckFluentReferences lint check")]
 - Removed map save dialog when creating a new map. [[#21777](https://github.com/OpenRA/OpenRA/pull/21777 "Remove save dialog when creating a new map.")]
