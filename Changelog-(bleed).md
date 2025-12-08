@@ -85,6 +85,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added Thumpers now synchronizing their deployment when selected together. [[#21690](https://github.com/OpenRA/OpenRA/pull/21690 "Add smart deploy")]
 - Added damaged effects to structures. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
 - Fixed smoke not re-appearing on vehicles after getting damaged again. [[#21902](https://github.com/OpenRA/OpenRA/pull/21902 "Add ResetOnDamaged to FloatingSpriteEmitter")]
+- Fixed units being picked up by Carryalls after they no longer require transport. [[#21821](https://github.com/OpenRA/OpenRA/pull/21821 "Fix units being picked up when they no longer want it")]
 - Balance patch: [[#21930](https://github.com/OpenRA/OpenRA/pull/21930 "D2k balance patch 2025"), [#22129](https://github.com/OpenRA/OpenRA/pull/22129 "Fix extra prereq for D2k pad/MCV in missions"), [#22131](https://github.com/OpenRA/OpenRA/pull/22131 "Fix typos in encyclopedia")]
     - Removed RevealOnFire from all units.
     - New Starting unit option: MCV + Carryall.
