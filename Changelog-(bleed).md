@@ -68,6 +68,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added prolonged animations to smoke and fire. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
 - Made tile MiniYaml ID's consistent with tileset ids. [[#21700](https://github.com/OpenRA/OpenRA/pull/21700 "Fix tileset MiniYaml keys to be consistent with Ids")]
 - Removed the Jungle tileset. [[#21824](https://github.com/OpenRA/OpenRA/pull/21824 "Remove TD Jungle tileset.")]
+- Updated default map pool. [[#22227](https://github.com/OpenRA/OpenRA/pull/22227 "Update TD map pool")
 - Unified rules with TDHD. [[#21816](https://github.com/OpenRA/OpenRA/pull/21816 "Unify default TD rules with TDHD"), [#21825](https://github.com/OpenRA/OpenRA/pull/21825 "Remove redundant rtib sprites")]
 - Fixed smoke playing reverse animation when dissapearing. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
 - Fixed typos in `nod07a` and `nod08a` mission descriptions. [[#21949](https://github.com/OpenRA/OpenRA/pull/21949 "Fix 07a mission description"), [#21951](https://github.com/OpenRA/OpenRA/pull/21951 "Fix typo in NOD08a mission description")]
