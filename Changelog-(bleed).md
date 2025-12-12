@@ -136,6 +136,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added code completion comments to the mod-defined `.lua` scripts. [[#21741](https://github.com/OpenRA/OpenRA/pull/21741 "Annotate campaign.lua")]
 - Added the ability to edit script tags in the map editor. [[#21977](https://github.com/OpenRA/OpenRA/pull/21977 "Add script tags to map editor actor properties")]
 - Added `actor-map` debug overlay for testing actor influence. [[#22124](https://github.com/OpenRA/OpenRA/pull/22124 "Add ActorMapOverlay")]
+- Added a minimal iso9660 package reader [[#22215](https://github.com/OpenRA/OpenRA/pull/22215 "Add a minimal iso9660 package reader #22215")]
 - Fixed incorrect cell conversion edge cases with isometric terrain. [[#22005](https://github.com/OpenRA/OpenRA/pull/22005 "Fix MPos projection")]
 - Change `Bridge` to use adjust terrain, rather than overlaying it. [[#21826](https://github.com/OpenRA/OpenRA/pull/21826 "Use the TerrainRenderer for rendering template-based bridges.")]
 - Changed merker tiles to save in miniYAML format instead of json. [#21974](https://github.com/OpenRA/OpenRA/pull/21974 "Removed NewtonSoft.Json dependency in editor marker tiles")
