@@ -215,6 +215,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added links to GitHub source code in the online documentation. [[#21694](https://github.com/OpenRA/OpenRA/pull/21694 "Added link to GH source code to online documentation"), [#21714](https://github.com/OpenRA/OpenRA/pull/21714 "Fix bleed documentation")]
 - Fixed resource density not displayed as `Byte` like the map format. [[#21779](https://github.com/OpenRA/OpenRA/pull/21779 "Enforce stricter resource API")]
 - Improved documentation scripts. [[#21696](https://github.com/OpenRA/OpenRA/pull/21696 "Improve utility documentation extraction")]
+- Shortened trait requirement prefix. [[#22231](https://github.com/OpenRA/OpenRA/pull/22231 "Shorten trait requirement prefix #22231")]
 
 **Utility**
 - Added links to the source code to engine documentation. [[#21692](https://github.com/OpenRA/OpenRA/pull/21692 "Add filenames to Trait/Weapon/SpriteSequence docs metadata.")]
