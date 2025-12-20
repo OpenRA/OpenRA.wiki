@@ -2,7 +2,7 @@ The Path Tiler Tool can be used in the map editor (in supported mods and tileset
 
 As of writing, the Path Tiler is only available on the bleed branch, and not yet in a release.
 
-<img width="957" height="680" alt="image" src="https://github.com/user-attachments/assets/76c50548-b9b8-4719-81e6-3acbdea64883" />
+<img alt="image" src="https://github.com/user-attachments/assets/76c50548-b9b8-4719-81e6-3acbdea64883" />
 
 ## Path editing
 
@@ -21,6 +21,18 @@ You can insert a relay between two relays by clicking on one of the small yellow
 To specify whether you're tiling a cliff, beach, road, or something else, you first set the inner type. If you wish the start and end to be something else, such as a beach that transitions into a cliff, you can set the appropriate start and end types.
 
 Many path types have a chirality. For example, cliffs and beaches face a certain direction based on the direction of tiling. You can reverse the path via the tool panel, which can be used to quickly flip the direction that paths such as cliffs and beaches face.
+
+## Why is my path not tiling?
+
+- Most path types can only start and end going vertical or horizontal, not diagonal. Conversely, some path types may instead require a diagonal, though this is much rarer. Some mods may have path types with other restrictions, such as starting and ending only horizontal. Check the medium-sized circles around the start and/or end relays. You can try dragging them into a different position to adjust the approach angle. Alternatively, place additional relays before or after the points to tweak the implied direction.
+
+- If making a loop, prefer to have the start/end relay somewhere in the middle of a horizontal or vertical straight. This prevents the start and end direction projecting out of a corner or in a suboptimal direction.
+
+- Paths cannot cross over themselves or retrace points. Extremely tight corners or spaces where a path must pass close to itself may also fail.
+
+- The tiling solution must always exactly start and end on the first and last relay points. If the path is quite short, there may not be a valid combination of templates that fit together to connect the start and end together. Try adjusting the start and end position if so.
+
+- Check your max deviation slider in the panel isn't set too low. The default value suits most sane paths. Higher max deviations allow greater localized deviations from the designated path in order to find better overall solutions, or any solution at all.
 
 ## Modding guide
 
