@@ -157,6 +157,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Made wavreader more robust [[#21916](https://github.com/OpenRA/OpenRA/pull/21916 "Wavreader robustness #21916")]
 - Moved content mod switching to `IFileSystemExternalContent` interface. [[#22214](https://github.com/OpenRA/OpenRA/pull/22214 "Move content mod switching to IFileSystemExternalContent interface.")]
 - Unified yaml parsing error messages. [[#22182](https://github.com/OpenRA/OpenRA/pull/22182 "Add tests for FieldLoader and FieldSaver")]
+- Implemented modular settings. [[#22219](https://github.com/OpenRA/OpenRA/pull/22219 "Implement modular and mod-specific settings backend.")]
 - Reduced coupling between ModData and related classes [[#22216](https://github.com/OpenRA/OpenRA/pull/22216 "Reduce coupling between ModData and related classes #22216")]
 - Trait changes:
    - Added `ViewportHeight` to `MapOptions` trait. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
