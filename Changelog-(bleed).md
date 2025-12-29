@@ -6,7 +6,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 **General improvements**
 
 - Fixed units continuing to follow out of range the unattackable targets. [[#21636](https://github.com/OpenRA/OpenRA/pull/21636 "Avoid unit continuing to follow the unattackable target around #21636"), [#22054](https://github.com/OpenRA/OpenRA/pull/22054/ "Fix aircraft failing to reload")]
-- Fixed choppy shellmap camera movement. [[#22057](https://github.com/OpenRA/OpenRA/pull/22057 "Add smooth shellmap movement"), [#22223](https://github.com/OpenRA/OpenRA/pull/22223 "Fix PauseShellmap not pausing")]
+- Improved smoothness of menu background movement. [[#22057](https://github.com/OpenRA/OpenRA/pull/22057 "Add smooth shellmap movement"), [#22223](https://github.com/OpenRA/OpenRA/pull/22223 "Fix PauseShellmap not pausing"), [#22264](https://github.com/OpenRA/OpenRA/pull/22264 "Fix viewport zoom repositioning ignoring map bounds")]
 - Improved smoothness of game start transitions. [[#21799](https://github.com/OpenRA/OpenRA/pull/21799 "Improve the first frames of a match starting")]
 - Improved pathfinding accuracy over small distances. [[#21901](https://github.com/OpenRA/OpenRA/pull/21901 "When pathing, prefer optimal paths over short distances.")]
 - Notify when your units are attacked. [[#21884](https://github.com/OpenRA/OpenRA/pull/21884 "Notify when units attacked")]
