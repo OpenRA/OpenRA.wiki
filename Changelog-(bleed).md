@@ -19,7 +19,6 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added scroll bars to graphs in observer mode. [[#21966](https://github.com/OpenRA/OpenRA/pull/21966 "ScrollableLineGraphWidget")]
 - Added procedural map generator to map editor. [[#21637](https://github.com/OpenRA/OpenRA/pull/21637 "Add experimental RA procedural map generator"), [#21702](https://github.com/OpenRA/OpenRA/pull/21702 "Add CnC map generator support"), [#21965](https://github.com/OpenRA/OpenRA/pull/21965 "Add D2K random map generator")]
 - Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser."), [#21975](https://github.com/OpenRA/OpenRA/pull/21975 "Refine lobby map generation logic"), [#22159](https://github.com/OpenRA/OpenRA/pull/22159 "Fixed up lobby map generator"), [#22254](https://github.com/OpenRA/OpenRA/pull/22254 "Save map generation args in replays/saves instead of full map.")]
-
 - Added log exceptions for dedicated servers [[#22048](https://github.com/OpenRA/OpenRA/pull/22048 "Log exceptions for dedicated servers")]
 - Added UI truncation to longer player names. [[#22118](https://github.com/OpenRA/OpenRA/pull/22118 "Truncate less of the player name, add a tooltip 
 ")]
