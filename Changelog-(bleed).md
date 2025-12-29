@@ -76,6 +76,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed typos in `nod07a` and `nod08a` mission descriptions. [[#21949](https://github.com/OpenRA/OpenRA/pull/21949 "Fix 07a mission description"), [#21951](https://github.com/OpenRA/OpenRA/pull/21951 "Fix typo in NOD08a mission description")]
 - Fixed an incorrect tile definition in the WINTER tileset. [[#21836](https://github.com/OpenRA/OpenRA/pull/21836 "Fix incorrect tile definition")]
 - Fixed encyclopedia typos. [[#21971](https://github.com/OpenRA/OpenRA/pull/21971 "Fixes #21920 - Typo fix")]
+- Fixed FMV player in mission browser not covering over mission options. [[#22247](https://github.com/OpenRA/OpenRA/pull/22247 "Engine fixes to support new content chooser.")]
 
 **Dune 2000**
 - Added batches to D2k Starport. [[#21424](https://github.com/OpenRA/OpenRA/pull/21424 "D2k Starport"), [#21985](https://github.com/OpenRA/OpenRA/pull/21985 "Fix atreides-05 frigate reinforcement"), [#22133](https://github.com/OpenRA/OpenRA/pull/22133 "fix harkonnen logo")]
@@ -139,7 +140,8 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added code completion comments to the mod-defined `.lua` scripts. [[#21741](https://github.com/OpenRA/OpenRA/pull/21741 "Annotate campaign.lua")]
 - Added the ability to edit script tags in the map editor. [[#21977](https://github.com/OpenRA/OpenRA/pull/21977 "Add script tags to map editor actor properties")]
 - Added `actor-map` debug overlay for testing actor influence. [[#22124](https://github.com/OpenRA/OpenRA/pull/22124 "Add ActorMapOverlay")]
-- Added a minimal iso9660 package reader [[#22215](https://github.com/OpenRA/OpenRA/pull/22215 "Add a minimal iso9660 package reader #22215")]
+- Added a minimal iso9660 package reader. [[#22215](https://github.com/OpenRA/OpenRA/pull/22215 "Add a minimal iso9660 package reader #22215")]
+- Added SDL `TryOpenUrl` API. [[#22247](https://github.com/OpenRA/OpenRA/pull/22247 "Engine fixes to support new content chooser.")]
 - Fixed incorrect cell conversion edge cases with isometric terrain. [[#22005](https://github.com/OpenRA/OpenRA/pull/22005 "Fix MPos projection")]
 - Change `Bridge` to use adjust terrain, rather than overlaying it. [[#21826](https://github.com/OpenRA/OpenRA/pull/21826 "Use the TerrainRenderer for rendering template-based bridges.")]
 - Changed merker tiles to save in miniYAML format instead of json. [#21974](https://github.com/OpenRA/OpenRA/pull/21974 "Removed NewtonSoft.Json dependency in editor marker tiles")
