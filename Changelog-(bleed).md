@@ -224,6 +224,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed resource density not displayed as `Byte` like the map format. [[#21779](https://github.com/OpenRA/OpenRA/pull/21779 "Enforce stricter resource API")]
 - Improved documentation scripts. [[#21696](https://github.com/OpenRA/OpenRA/pull/21696 "Improve utility documentation extraction")]
 - Shortened trait requirement prefix. [[#22231](https://github.com/OpenRA/OpenRA/pull/22231 "Shorten trait requirement prefix #22231")]
+- Reworked PBD reader. [[#21875](https://github.com/OpenRA/OpenRA/pull/21875 "Rework PDB info reading")]
 
 **Utility**
 - Added links to the source code to engine documentation. [[#21692](https://github.com/OpenRA/OpenRA/pull/21692 "Add filenames to Trait/Weapon/SpriteSequence docs metadata.")]
