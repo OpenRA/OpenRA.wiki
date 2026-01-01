@@ -159,6 +159,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed `CashTrickler` showing cash ticks when the actor is hidden by a cloak. [[#21687](https://github.com/OpenRA/OpenRA/pull/21687 "Don't show cash trickler when cloaked")]
 - Fixed `terrain-geometry` overlay crashing on tall maps. [[#22119](https://github.com/OpenRA/OpenRA/pull/22119 "Fix editor grid overlay height coloring calculation")]
 - Fixed a crash when a shroud creator changes owner. [[#22191](https://github.com/OpenRA/OpenRA/pull/22191 "Revert \"In RemoveCellsFromPlayerShroud, don't call RemoveSource unless required.\"")]
+- Fixed build queue spammiing text notifications when sound device is not available. [[#22285](https://github.com/OpenRA/OpenRA/pull/22285 "Fix duplicated text notifications when sound device is not available.")]
 - Improved support for localised strings. [[#21829](https://github.com/OpenRA/OpenRA/pull/21829)]
 - Mods no longer need to define a `World` actor. [[#21898](https://github.com/OpenRA/OpenRA/pull/21898 "Lint mod content")]
 - Made wavreader more robust [[#21916](https://github.com/OpenRA/OpenRA/pull/21916 "Wavreader robustness #21916")]
