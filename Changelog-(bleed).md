@@ -16,6 +16,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added procedural map generator to skirmish game modes. [[#21855](https://github.com/OpenRA/OpenRA/pull/21855 "Add Generate Map tab to the lobby map chooser."), [#21975](https://github.com/OpenRA/OpenRA/pull/21975 "Refine lobby map generation logic"), [#22159](https://github.com/OpenRA/OpenRA/pull/22159 "Fixed up lobby map generator"), [#22254](https://github.com/OpenRA/OpenRA/pull/22254 "Save map generation args in replays/saves instead of full map."), [#22279](https://github.com/OpenRA/OpenRA/pull/22279 "Fixes handling of unselecting game saves")]
 - Added log exceptions for dedicated servers [[#22048](https://github.com/OpenRA/OpenRA/pull/22048 "Log exceptions for dedicated servers")]
 - Added UI truncation to longer player names. [[#22118](https://github.com/OpenRA/OpenRA/pull/22118 "Truncate less of the player name, add a tooltip 
+- Added new "Other RTS" mouse input mode. [[#22144](https://github.com/OpenRA/OpenRA/pull/22144 "Add mouse control style to match other, non-C&C, RTS games")]
 "), [#22271](https://github.com/OpenRA/OpenRA/pull/22271 "Fix d2k crash when opening menu with spectators")]
 - Fixed button order in game save and load browsers. [[#21912](https://github.com/OpenRA/OpenRA/pull/21912 "Fix button order in save browser.")]
 - Fixed scripted support powers not activating the building's sequences animation. [[#21969](https://github.com/OpenRA/OpenRA/pull/21969 "Use support sequences for scripted powers")]
