@@ -150,7 +150,7 @@ This is the **changelog for the development branch**, not the [the current stabl
     - Deviator: HP from 11000 to 12500. RevealsShroud from 5c512 to 6c0. Captured units are no longer automatically targeted by the former allies. They are targeted only when captured unit attack first. Add gas leaks from deviator husk, that can capture units within 1 cell radius. Gas leaks disappears when husk is destroyed. Husk can be targeted by enemy without force fire. Self destruct spread from 3c0 to 6c0. Self destruct destroy resource in 5 cell radius.
    - Deathhand support power: can kill any building/defenses (expect cy) in 6x6 cells.
    - Airstrike support power: can kill any building/defenses (expect cy) in 7x3 cells
-   - Saboteur support power: replaced temporary cloak with  apermanent one. Add self destruction option that detonates a plasma explosion weapon with 6c0 radius effect. When a building/vehicle is demolished the plasma explosion is applied. Does not use prone.
+   - Saboteur support power: replaced temporary cloak with a permanent one. Add self destruction option that detonates a plasma explosion weapon with 6c0 radius effect. When a building/vehicle is demolished the plasma explosion is applied. Does not use prone.
    - Fremen support power: Spawn 5 Fremens instead of 2.
 
 **Map Editor**
