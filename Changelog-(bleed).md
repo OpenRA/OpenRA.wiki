@@ -38,7 +38,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Removed map save dialog when creating a new map. [[#21777](https://github.com/OpenRA/OpenRA/pull/21777 "Remove save dialog when creating a new map.")]
 - Removed default hotkey binding for relationship colors. [[#22044](https://github.com/OpenRA/OpenRA/pull/22044 "Remove default hotkey binding for relationship colors")]
 - Removed pinging master server in skirmish games. [[#22052](https://github.com/OpenRA/OpenRA/pull/22052 "Don't ping the master server in skirmish")]
-- Added exceptions logs for dedicated servers [[#22048](https://github.com/OpenRA/OpenRA/pull/22048 "Log exceptions for dedicated servers")]
+- Added exceptions logs for dedicated servers. [[#22048](https://github.com/OpenRA/OpenRA/pull/22048 "Log exceptions for dedicated servers")]
 
 **Red Alert**
 
@@ -84,7 +84,7 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Triarchs Axiom by The Echo of Damnation 3v3
    - Valley of Gold by Irnub,MegaTank,Master 6v6
    - MegaOutdoorTrails by CRLF/MegaTank/Master 7v7
-- Updated maps. [[#22227](https://github.com/OpenRA/OpenRA/pull/22227 "Update TD map pool")]
+- Updated maps: [[#22227](https://github.com/OpenRA/OpenRA/pull/22227 "Update TD map pool")]
    - CrackPoint
    - Desert Mandarins
    - Manufacturing Consent
@@ -186,11 +186,11 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed build queue spammiing text notifications when sound device is not available. [[#22285](https://github.com/OpenRA/OpenRA/pull/22285 "Fix duplicated text notifications when sound device is not available.")]
 - Fixed a potential crash when reading `.mix` files. [[#20042](https://github.com/OpenRA/OpenRA/pull/20042 "Fix possible underflow in BlowfishKeyProvider.LenBigNum()")]
 - Mods no longer need to define a `World` actor. [[#21898](https://github.com/OpenRA/OpenRA/pull/21898 "Lint mod content")]
-- Made wavreader more robust [[#21916](https://github.com/OpenRA/OpenRA/pull/21916 "Wavreader robustness #21916")]
+- Made wavreader more robust. [[#21916](https://github.com/OpenRA/OpenRA/pull/21916 "Wavreader robustness #21916")]
 - Moved content mod switching to `IFileSystemExternalContent` interface. [[#22214](https://github.com/OpenRA/OpenRA/pull/22214 "Move content mod switching to IFileSystemExternalContent interface.")]
 - Unified yaml parsing error messages. [[#22182](https://github.com/OpenRA/OpenRA/pull/22182 "Add tests for FieldLoader and FieldSaver")]
 - Implemented modular settings. [[#22219](https://github.com/OpenRA/OpenRA/pull/22219 "Implement modular and mod-specific settings backend.")]
-- Reduced coupling between ModData and related classes [[#22216](https://github.com/OpenRA/OpenRA/pull/22216 "Reduce coupling between ModData and related classes #22216")]
+- Reduced coupling between ModData and related classes. [[#22216](https://github.com/OpenRA/OpenRA/pull/22216 "Reduce coupling between ModData and related classes #22216")]
 - Trait changes:
    - Added `ViewportHeight` to `MapOptions` trait. [[#21624](https://github.com/OpenRA/OpenRA/pull/21624 "Allow maps to override the player viewport size.")]
    - Added `ZOffset` to `TeslaZap` projectile. [[#21685](https://github.com/OpenRA/OpenRA/pull/21685 "Add z offset to TeslaZap")]
@@ -234,7 +234,7 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Added `Trigger.OnBuildingPlaced` lua trigger. [[#22164](https://github.com/OpenRA/OpenRA/pull/22164 "Add OnBuildingPlaced lua trigger.")]
 
 **Packaging**
-- Upgraded from .NET 6 and Mono runtimes to .NET 8 [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0"), [#21994](https://github.com/OpenRA/OpenRA/pull/21994 "Removed msbuild reference from Makefile")]
+- Upgraded from .NET 6 and Mono runtimes to .NET 8. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠"), [#21703](https://github.com/OpenRA/OpenRA/pull/21703 "Use covariant return types."), [#21683](https://github.com/OpenRA/OpenRA/pull/21683 "Upgrade to .NET 8.0"), [#21994](https://github.com/OpenRA/OpenRA/pull/21994 "Removed msbuild reference from Makefile")]
 - Upgraded to C# 12. [[#21749](https://github.com/OpenRA/OpenRA/pull/21749 "Update LangVersion to C# 12.")]
 - Update C# style rules. [[#21745](https://github.com/OpenRA/OpenRA/pull/21745 "Enable Net 7 and Net 8 style rules."), [#21755](https://github.com/OpenRA/OpenRA/pull/21755 "Fix CA2024"), [#21757](https://github.com/OpenRA/OpenRA/pull/21757 "Fix RCS1257, RCS1258, RCS1261, RCS1262, RCS1265, RCS1266, RCS1267"), [#21754](https://github.com/OpenRA/OpenRA/pull/21754 "Fix IDE0200"), [#21771](https://github.com/OpenRA/OpenRA/pull/21771 "Show current pan behaviour & zoom modifier in input settings."), [#21772](https://github.com/OpenRA/OpenRA/pull/21772 "Enable collection expressions style rules"), [#21832](https://github.com/OpenRA/OpenRA/pull/21832 "Silence IDE0290."), [#21963](https://github.com/OpenRA/OpenRA/pull/21963 "Fix error IDE0028: Collection initialization can be simplified."), [#22160](https://github.com/OpenRA/OpenRA/pull/22160 "Fix sprite sequence docs failing to lookup property names."), [#22178](https://github.com/OpenRA/OpenRA/pull/22178 "Style fixes (.NET 10 SDK)")]
 - Removed FreeBSD packaging. [[#21682](https://github.com/OpenRA/OpenRA/pull/21682 "Eradicate ☠ Mono ☠")]
