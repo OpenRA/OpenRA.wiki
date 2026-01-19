@@ -191,6 +191,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed build queue spammiing text notifications when sound device is not available. [[#22285](https://github.com/OpenRA/OpenRA/pull/22285 "Fix duplicated text notifications when sound device is not available.")]
 - Fixed a potential crash when reading `.mix` files. [[#20042](https://github.com/OpenRA/OpenRA/pull/20042 "Fix possible underflow in BlowfishKeyProvider.LenBigNum()")]
 - Fixed a rare crash in LayMines when the minelayer dies. [[#22296](https://github.com/OpenRA/OpenRA/pull/22296 "Fix a crash in LayMines.LayMine INotifyMineLaying")]
+- Fixed custom map loading from relative Engine.SupportDir paths. [[#22151](https://github.com/OpenRA/OpenRA/pull/22151 "Fix custom map loading from relative Engine.SupportDir paths.")]
 - Mods no longer need to define a `World` actor. [[#21898](https://github.com/OpenRA/OpenRA/pull/21898 "Lint mod content")]
 - Made wavreader more robust. [[#21916](https://github.com/OpenRA/OpenRA/pull/21916 "Wavreader robustness #21916")]
 - Moved content mod switching to `IFileSystemExternalContent` interface. [[#22214](https://github.com/OpenRA/OpenRA/pull/22214 "Move content mod switching to IFileSystemExternalContent interface.")]
