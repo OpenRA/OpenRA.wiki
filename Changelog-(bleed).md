@@ -262,6 +262,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added the ability to extract translations from a single map to `--extract-yaml-strings`. [[#22161](https://github.com/OpenRA/OpenRA/pull/22161 "Allow to extract translations from a single map")]
 - Added a `MockUpdateRule` that can be used to to lint test the update rule mechanism. [[#22022](https://github.com/OpenRA/OpenRA/pull/22022 "Add a lint test for testing update rule yaml loading")]
 - Improved `--check-yaml` robustness against bogus maps. [[#21918](https://github.com/OpenRA/OpenRA/pull/21918 "Improve --check-yaml robustness against bogus maps.")]
+- Fixed map `--check-yaml` lint not properly testing custom actors sequences. [[#22306](https://github.com/OpenRA/OpenRA/pull/22306 "Fix sequence lint checks for map-defined actors. ")]
 - Fixed `--dump-sequence-sheets` utility command generating empty sheets. [[#21370](https://github.com/OpenRA/OpenRA/pull/21370 "Don't allocate empty sheets"), [#21980](https://github.com/OpenRA/OpenRA/pull/21980 "Avoid DefaultTileCache in interfaces"), [#21981](https://github.com/OpenRA/OpenRA/pull/21981 "Replace ITileCache with IDumpSheetsTerrainInfo.")]
 - Fixed references of multiple sequences not allowing for empty definitions. [[#21947](https://github.com/OpenRA/OpenRA/pull/21947 "Allow null sequence arrays")]
 - Removed 20210321 update path. [[#21945](https://github.com/OpenRA/OpenRA/pull/21945 "Dispose of old update rules")]
