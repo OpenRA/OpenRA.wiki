@@ -267,7 +267,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added colored output for map/mod upgrade rules. [[#21899](https://github.com/OpenRA/OpenRA/pull/21899 "Add colors to utility commands")]
 - Added dumping of cursor and tilesets sheets. [[#21719](https://github.com/OpenRA/OpenRA/pull/21719 "Improve dump sheet command")]
 - Added the ability to extract translations from a single map to `--extract-yaml-strings`. [[#22161](https://github.com/OpenRA/OpenRA/pull/22161 "Allow to extract translations from a single map")]
-- Added a `MockUpdateRule` that can be used to to lint test the update rule mechanism. [[#22022](https://github.com/OpenRA/OpenRA/pull/22022 "Add a lint test for testing update rule yaml loading")]
+- Added a `MockUpdateRule` that can be used to to lint test the update rule mechanism. [[#22022](https://github.com/OpenRA/OpenRA/pull/22022 "Add a lint test for testing update rule yaml loading"), [#22238](https://github.com/OpenRA/OpenRA/pull/22238 "Add line numbers to the mock update rule linter errors")]
 - Improved `--check-yaml` robustness against bogus maps. [[#21918](https://github.com/OpenRA/OpenRA/pull/21918 "Improve --check-yaml robustness against bogus maps.")]
 - Fixed map `--check-yaml` lint not properly testing custom actors sequences. [[#22306](https://github.com/OpenRA/OpenRA/pull/22306 "Fix sequence lint checks for map-defined actors. ")]
 - Fixed `--dump-sequence-sheets` utility command generating empty sheets. [[#21370](https://github.com/OpenRA/OpenRA/pull/21370 "Don't allocate empty sheets"), [#21980](https://github.com/OpenRA/OpenRA/pull/21980 "Avoid DefaultTileCache in interfaces"), [#21981](https://github.com/OpenRA/OpenRA/pull/21981 "Replace ITileCache with IDumpSheetsTerrainInfo.")]
