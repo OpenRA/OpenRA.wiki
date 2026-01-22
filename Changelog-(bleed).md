@@ -86,7 +86,7 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Triarchs Axiom by The Echo of Damnation 3v3
    - Valley of Gold by Irnub,MegaTank,Master 6v6
    - MegaOutdoorTrails by CRLF/MegaTank/Master 7v7
-- Updated maps: [[#22227](https://github.com/OpenRA/OpenRA/pull/22227 "Update TD map pool")]
+- Updated maps: [[#22227](https://github.com/OpenRA/OpenRA/pull/22227 "Update TD map pool"), [#22308](https://github.com/OpenRA/OpenRA/pull/22308 "Update TD map African Gambit.")]
    - CrackPoint
    - Desert Mandarins
    - Manufacturing Consent
@@ -95,6 +95,7 @@ This is the **changelog for the development branch**, not the [the current stabl
    - Tiberium Rift
    - WarZoneX
    - Fight Win Prevail
+   - African Gambit
 - Fixed typos in `nod07a` and `nod08a` mission descriptions. [[#21949](https://github.com/OpenRA/OpenRA/pull/21949 "Fix 07a mission description"), [#21951](https://github.com/OpenRA/OpenRA/pull/21951 "Fix typo in NOD08a mission description")]
 - Fixed encyclopedia typos. [[#21971](https://github.com/OpenRA/OpenRA/pull/21971 "Fixes #21920 - Typo fix")]
 - Updated encyclopedia images. [[#22239](https://github.com/OpenRA/OpenRA/pull/22239 "Revise several TD encyclopedia images.")]
