@@ -6,7 +6,7 @@ MultiBrushes are defined in tileset MiniYaml files.
 
 A tileset MiniYaml file can contain a top-level `MultiBrushCollections` node, the children of which are lists of MultiBrush definitions.
 
-These MultiBrush lists can also contain `FromTemplates` nodes, which are a shorthand for trivial single template MultiBrushes.
+These MultiBrush lists can also contain `FromTemplates` and `FromActors` nodes, which are a shorthand for trivial single template and actor MultiBrushes.
 
 ```
 MultiBrushCollections:
