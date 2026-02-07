@@ -19,6 +19,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added auto-save capabilities for singleplayer. [[#21693](https://github.com/OpenRA/OpenRA/pull/21693 "Initial support for AutoSave for #21555")]
 - Added scroll bars to graphs in observer mode. [[#21966](https://github.com/OpenRA/OpenRA/pull/21966 "ScrollableLineGraphWidget")]
 - Improved the behavior of centering to player base in observer mode. [[#22292](https://github.com/OpenRA/OpenRA/pull/22292 "Improves observer camera focus fallback when the player's (or bot's) Construction Yard is destroyed")]
+- Added OpenRA Account tooltip to multiplayer lobby chat messages. [[#22322](https://github.com/OpenRA/OpenRA/pull/22322 "Add registered player tooltip to lobby chat names.")]
 - Fixed longer player names not being truncated. [[#22118](https://github.com/OpenRA/OpenRA/pull/22118 "Truncate less of the player name, add a tooltip"), [#22271](https://github.com/OpenRA/OpenRA/pull/22271 "Fix d2k crash when opening menu with spectators")]
 - Improved map preview loading. [[#21868](https://github.com/OpenRA/OpenRA/pull/21868 "Prevent remote map searches overwriting local or generated state.")]
 - Fixed lobby option UI misbehaving when maps become unavailable. [[#22153](https://github.com/OpenRA/OpenRA/pull/22153 "Fix lobby option handling when unknown maps become available.")]
