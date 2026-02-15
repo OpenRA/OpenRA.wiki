@@ -179,6 +179,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added `actor-map` debug overlay for testing actor influence. [[#22124](https://github.com/OpenRA/OpenRA/pull/22124 "Add ActorMapOverlay")]
 - Added a minimal iso9660 package reader. [[#22215](https://github.com/OpenRA/OpenRA/pull/22215 "Add a minimal iso9660 package reader #22215")]
 - Added world tick to PerfDebug panel. [[#22263](https://github.com/OpenRA/OpenRA/pull/22263 "PerfDebugLogic: show world tick in addition to local tick")]
+- Added time info and rolling average to PerfGraphWidget. [[#22326](https://github.com/OpenRA/OpenRA/pull/22326 "Collect and show perf sample totals in widget")]
 - Added SDL `TryOpenUrl` API. [[#22247](https://github.com/OpenRA/OpenRA/pull/22247 "Engine fixes to support new content chooser.")]
 - Fixed incorrect cell conversion edge cases with isometric terrain. [[#22005](https://github.com/OpenRA/OpenRA/pull/22005 "Fix MPos projection")]
 - Change `Bridge` to use adjust terrain, rather than overlaying it. [[#21826](https://github.com/OpenRA/OpenRA/pull/21826 "Use the TerrainRenderer for rendering template-based bridges.")]
