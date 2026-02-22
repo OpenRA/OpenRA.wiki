@@ -117,6 +117,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added damaged effects to structures. [[#21441](https://github.com/OpenRA/OpenRA/pull/21441 "Damaged buildings VFX for D2k + WithDamageOverlay refactor")]
 - Added sound effects for Ornibombs, Devastator meltdowns and Saboteurs. [[#21834](https://github.com/OpenRA/OpenRA/pull/21834 "Add SoundFX for Ornibomb, Devastator meltdown and Saboteur")]
 - Fixed smoke not re-appearing on vehicles after getting damaged again. [[#21902](https://github.com/OpenRA/OpenRA/pull/21902 "Add ResetOnDamaged to FloatingSpriteEmitter")]
+- Adjusted campaign balance for the new balance patch. [[#21878](https://github.com/OpenRA/OpenRA/pull/21878 "Adjust Dune 2000 missions difficulty")]
 - Balance patch: [[#21930](https://github.com/OpenRA/OpenRA/pull/21930 "D2k balance patch 2025"), [#22129](https://github.com/OpenRA/OpenRA/pull/22129 "Fix extra prereq for D2k pad/MCV in missions"), [#22131](https://github.com/OpenRA/OpenRA/pull/22131 "Fix typos in encyclopedia")]
     - Removed RevealOnFire from all units.
     - New Starting unit option: MCV + Carryall.
