@@ -1,7 +1,5 @@
 The Path Tiler Tool can be used in the map editor (in supported mods and tilesets) to stitch various templates together to fit a path. For example, you can quickly create a long coastline or ridgeline of cliffs.
 
-As of writing, the Path Tiler is only available on the bleed branch, and not yet in a release.
-
 <img alt="image" src="https://github.com/user-attachments/assets/76c50548-b9b8-4719-81e6-3acbdea64883" />
 
 ## Path editing
