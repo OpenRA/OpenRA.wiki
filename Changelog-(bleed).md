@@ -11,6 +11,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed a crash in D2K mission Harkonnen 03a and 03b [[#22391](https://github.com/OpenRA/OpenRA/pull/22391 "Fix crash in mission Harkonnen 03a and 03b")]
 - Fixed starport delivery not being instant when the using fast build dev toggle. [[#22386](https://github.com/OpenRA/OpenRA/pull/22386 "D2K mod: Make the starport delivery instant when the \"Instant build speed\" deb…")]
 - Fixed dropdowns not closing when opening the ingame menu. [[#22380](https://github.com/OpenRA/OpenRA/pull/22380 "Make sure open dropdowns are closed when opening the ingame menu #22380")]
+- Fixed a crash in D2k mission Harkonnen 9a [[#22362](https://github.com/OpenRA/OpenRA/pull/22362 "Fix crash in D2k Harkonnen mission 9a")]
 
 **Playtest 20260222**
 -------------------------
