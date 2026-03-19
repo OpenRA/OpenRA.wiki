@@ -3,7 +3,8 @@ This is the **changelog for the development branch**, not the [the current stabl
 **Development Branch**
 -------------------------
 
-Fixed airstrike AI attacking even airstrike provider was captured in D2K Harconnen missions. [[#22403](https://github.com/OpenRA/OpenRA/pull/22403 "Fix Airstrike AI logic in D2k missions")]
+- Fixed airstrike AI attacking even airstrike provider was captured in D2K Harkonnen missions. [[#22403](https://github.com/OpenRA/OpenRA/pull/22403 "Fix Airstrike AI logic in D2k missions")]
+- Fixed in mission Harkonnen 8 Atreides talking after death. [[#22396](https://github.com/OpenRA/OpenRA/pull/22396 "Fixes in mission Harkonnen 8")]
 
 **Playtest 20260222**
 -------------------------
