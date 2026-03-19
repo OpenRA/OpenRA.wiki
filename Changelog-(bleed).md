@@ -10,6 +10,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added Chronosphere idle animation. [[#22392](https://github.com/OpenRA/OpenRA/pull/22392 "Add Chronosphere idle animation")]
 - Fixed a crash in D2K mission Harkonnen 03a and 03b [[#22391](https://github.com/OpenRA/OpenRA/pull/22391 "Fix crash in mission Harkonnen 03a and 03b")]
 - Fixed starport delivery not being instant when the using fast build dev toggle. [[#22386](https://github.com/OpenRA/OpenRA/pull/22386 "D2K mod: Make the starport delivery instant when the \"Instant build speed\" deb…")]
+- Fixed dropdowns not closing when opening the ingame menu. [[#22380](https://github.com/OpenRA/OpenRA/pull/22380 "Make sure open dropdowns are closed when opening the ingame menu #22380")]
 
 **Playtest 20260222**
 -------------------------
