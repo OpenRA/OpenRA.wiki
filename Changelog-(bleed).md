@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed D2K mission Harkonnen 8 Atreides talking after death. [[#22396](https://github.com/OpenRA/OpenRA/pull/22396 "Fixes in mission Harkonnen 8")]
 - Fixed sand cliffs misplacement in D2K map generator. [[#22395](https://github.com/OpenRA/OpenRA/pull/22395 "Fix sand cliffs misplacement in D2K map generator")]
 - Fixed a crash in D2K missions Ordos 4 and Ordos 5. [[#22394](https://github.com/OpenRA/OpenRA/pull/22394 "Fix crash in missions Ordos 4 and 5")
+- Added Chronosphere idle animation. [[#22392](https://github.com/OpenRA/OpenRA/pull/22392 "Add Chronosphere idle animation")]
 
 **Playtest 20260222**
 -------------------------
