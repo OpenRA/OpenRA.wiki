@@ -14,6 +14,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed dropdowns not closing when opening the ingame menu. [[#22380](https://github.com/OpenRA/OpenRA/pull/22380 "Make sure open dropdowns are closed when opening the ingame menu #22380")]
 - Fixed a crash in D2k mission Harkonnen 9a [[#22362](https://github.com/OpenRA/OpenRA/pull/22362 "Fix crash in D2k Harkonnen mission 9a")]
 - Fixed outdated trait documentation. [[#22356](https://github.com/OpenRA/OpenRA/pull/22356 "Fix mentions of LaysTerrain & MPStartUnits")]
+- Fixed D2K enyclopedia mistakes. [[#22357](https://github.com/OpenRA/OpenRA/pull/22357 "Trim D2k repair pad text from factory upgrade")]
 - Fixed RA1 map importer incorrectly placing STEK. [[#22350](https://github.com/OpenRA/OpenRA/pull/22350 "Add STEK offset to RA1 importer")]
 
 **Playtest 20260222**
