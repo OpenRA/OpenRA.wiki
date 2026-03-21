@@ -4,6 +4,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 -------------------------
 
 - Fixed screen drift after ScreenShaker effects expires. [[#22349](https://github.com/OpenRA/OpenRA/pull/22349 "Fix screen drift after ScreenShaker effects expire")]
+- Adjustements in RA mission Infiltration, to make it less confusing. [[#22351](https://github.com/OpenRA/OpenRA/pull/22351 "Add lab guard player, minor fixes to Infiltration")]
 - Adjusted D2K terrain speed modifiers to match the original D2K. [[#22397](https://github.com/OpenRA/OpenRA/pull/22397 "Fix D2k terrain speed modifiers")]
 - Fixed airstrike AI attacking even airstrike provider was captured in D2K Harkonnen missions. [[#22403](https://github.com/OpenRA/OpenRA/pull/22403 "Fix Airstrike AI logic in D2k missions")]
 - Fixed D2K mission Harkonnen 8 Atreides talking after death. [[#22396](https://github.com/OpenRA/OpenRA/pull/22396 "Fixes in mission Harkonnen 8")]
