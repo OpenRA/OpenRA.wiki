@@ -4,6 +4,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 -------------------------
 
 - Fixed screen drift after ScreenShaker effects expires. [[#22349](https://github.com/OpenRA/OpenRA/pull/22349 "Fix screen drift after ScreenShaker effects expire")]
+- Fixed AI aircraft being unable to properly rearm ammo, and improved survivability. [[#22373]("Fix bot aircraft unable to load ammo")]
 - Adjustements in RA mission Infiltration, to make it less confusing. [[#22351](https://github.com/OpenRA/OpenRA/pull/22351 "Add lab guard player, minor fixes to Infiltration")]
 - Adjusted RA missions allies a-c to have deliberate tanya shouts. [[#22353](https://github.com/OpenRA/OpenRA/pull/22353 "Shuffle, pad allies-05abc Tanya speeches")]
 - Adjusted D2K terrain speed modifiers to match the original D2K. [[#22397](https://github.com/OpenRA/OpenRA/pull/22397 "Fix D2k terrain speed modifiers")]
