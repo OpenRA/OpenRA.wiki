@@ -24,6 +24,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed D2K enyclopedia mistakes. [[#22357](https://github.com/OpenRA/OpenRA/pull/22357 "Trim D2k repair pad text from factory upgrade")]
 - Fixed RA1 map importer incorrectly placing STEK. [[#22350](https://github.com/OpenRA/OpenRA/pull/22350 "Add STEK offset to RA1 importer")]
 - Made Map Editor Path Tiler restrictions looser. [[#22375](https://github.com/OpenRA/OpenRA/pull/22375 "Constrain Path Tiler's automatic start and end directions based on type"), [#22408](https://github.com/OpenRA/OpenRA/pull/22408 "Allow end point deviation in Path Tiler tool")]
+- Fixed DateTime unit tests. [[#22343](https://github.com/OpenRA/OpenRA/pull/22343 "FieldLoaderTest DateTime fix.")]
 
 **Playtest 20260222**
 -------------------------
