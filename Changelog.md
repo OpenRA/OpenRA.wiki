@@ -3,6 +3,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Development Branch**
 -------------------------
 
+- Added game window size presets. [[#22428](https://github.com/OpenRA/OpenRA/pull/22428 "Add a drop-down in Settings > Display to quickly fill the two 'Window size' fields with resolutions presets.")]
 - Fixed screen drift after ScreenShaker effects expires. [[#22349](https://github.com/OpenRA/OpenRA/pull/22349 "Fix screen drift after ScreenShaker effects expire")]
 - Fixed AI aircraft being unable to properly rearm ammo, and improved survivability. [[#22373](https://github.com/OpenRA/OpenRA/pull/22373 "Fix bot aircraft unable to load ammo")]
 - Improved bot defence placement. [[#22371](https://github.com/OpenRA/OpenRA/pull/22371 "Fix bot defence failed to place")]
