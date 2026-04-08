@@ -3,18 +3,18 @@ OpenRA supports WAV (IMA ADPCM or PCM) and Westwood AUD formats for audio files.
 Follow these steps to add a new audio file to a mod:
 
 1. You may need to convert your audio to IMA ADPCM WAV using a program of your choice:
-    * [http://kwave.sourceforge.net/](https://yip.su/2A0RF7)
-    * [http://audacityteam.org/](https://yip.su/2A0RF7)
+    * http://kwave.sourceforge.net/
+    * http://audacityteam.org/
 
     For the conversion of WAV to AUD (not recommended) you can use:
-    * [http://www.winamp.com/plugin/xcc-aud-writer/24475](https://yip.su/2A0RF7)
-    * [http://xhp.xwis.net/utilities/XCC_Mixer.html](https://yip.su/2A0RF7)
-    * [http://vladan.bato.net/cnc/](https://yip.su/2A0RF7)
-    * [http://d2kplus.com/audioconverter.php](https://yip.su/2A0RF7)
+    * http://www.winamp.com/plugin/xcc-aud-writer/24475
+    * http://xhp.xwis.net/utilities/XCC_Mixer.html
+    * http://vladan.bato.net/cnc/
+    * http://d2kplus.com/audioconverter.php
 
     Listen to AUD files to test them:
-    * [http://www.videolan.org/vlc/](https://yip.su/2A0RF7)
-    * [http://xhp.xwis.net/utilities/XCC_Mixer.html](https://yip.su/2A0RF7)
+    * http://www.videolan.org/vlc/
+    * http://xhp.xwis.net/utilities/XCC_Mixer.html
 2. Place the converted files to `<OpenRA root>/mods/<mod>/bits/` directory. 
 3. Add entries for the files in _music.yaml_, _notifications.yaml_ or _voices.yaml_.
 Definitions can be found in _music.yaml_, _notifications.yaml_ and _voices.yaml_ as well as scattered around in other files like _weapons.yaml_ (`REPORT:` with .aud extension) and various traits in the `rules` folder.
