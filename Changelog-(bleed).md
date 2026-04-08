@@ -4,7 +4,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 -------------------------
 
 **Engine and Modding**
-- Added Tiberian Sun Map Generator. [[#22192](https://github.com/OpenRA/OpenRA/pull/22192 "Add Tiberian Sun Map Generator")]
+- Added Tiberian Sun Map Generator. [[#22192](https://github.com/OpenRA/OpenRA/pull/22192 "Add Tiberian Sun Map Generator"), [#22434](https://github.com/OpenRA/OpenRA/pull/22434 "Add \"Ramp Edge Fix\" LAT definitions for TS RMG")]
 - Trait changes:
    - Removed `Immobile` requirement from Trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
    - Added property `TerrainTypes` to trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
