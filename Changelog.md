@@ -3,6 +3,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Development Branch**
 -------------------------
 
+- Overhauled game save and load UI's. [[#22368](https://github.com/OpenRA/OpenRA/pull/22368 "Enhance the Load Game and Save Game UIs")]
 - Added game window size presets. [[#22428](https://github.com/OpenRA/OpenRA/pull/22428 "Add a drop-down in Settings > Display to quickly fill the two 'Window size' fields with resolutions presets.")]
 - Adjusted Random Map Generator to create fewer resources at spawn. [[#22435](https://github.com/OpenRA/OpenRA/pull/22435 "Reduce spawn resource bias for RA and CnC RMGs")]
 - Fixed screen drift after ScreenShaker effects expires. [[#22349](https://github.com/OpenRA/OpenRA/pull/22349 "Fix screen drift after ScreenShaker effects expire")]
