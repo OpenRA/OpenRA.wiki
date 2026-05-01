@@ -23,6 +23,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed airstrike AI attacking even airstrike provider was captured in D2K Harkonnen missions. [[#22403](https://github.com/OpenRA/OpenRA/pull/22403 "Fix Airstrike AI logic in D2k missions")]
 - Fixed D2K mission Harkonnen 8 Atreides talking after death. [[#22396](https://github.com/OpenRA/OpenRA/pull/22396 "Fixes in mission Harkonnen 8")]
 - Fixed sand cliffs misplacement in D2K map generator. [[#22395](https://github.com/OpenRA/OpenRA/pull/22395 "Fix sand cliffs misplacement in D2K map generator")]
+- Fixed up AI crushing in D2K missions. [[#22445](https://github.com/OpenRA/OpenRA/pull/22445 "Fix target selection in crush logic")]
 - Fixed a crash in D2K missions Ordos 4 and Ordos 5. [[#22394](https://github.com/OpenRA/OpenRA/pull/22394 "Fix crash in missions Ordos 4 and 5")]
 - Added Chronosphere idle animation. [[#22392](https://github.com/OpenRA/OpenRA/pull/22392 "Add Chronosphere idle animation")]
 - Fixed a crash in D2K mission Harkonnen 03a and 03b [[#22391](https://github.com/OpenRA/OpenRA/pull/22391 "Fix crash in mission Harkonnen 03a and 03b")]
