@@ -13,6 +13,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
    - Deleted Jacaratu
 - Adjusted D2K tileset terrain types to better match vanilla. [[#22393](https://github.com/OpenRA/OpenRA/pull/22393 "Arrakis tileset fixes/adjustments")]
 - Adjusted Random Map Generator to create fewer resources at spawn. [[#22435](https://github.com/OpenRA/OpenRA/pull/22435 "Reduce spawn resource bias for RA and CnC RMGs")]
+- Added a hotkey to disable game UI. [[#21999](https://github.com/OpenRA/OpenRA/pull/21999 "Add a hotkey for disabling the User Interface")]
 - Fixed screen drift after ScreenShaker effects expires. [[#22349](https://github.com/OpenRA/OpenRA/pull/22349 "Fix screen drift after ScreenShaker effects expire")]
 - Fixed AI aircraft being unable to properly rearm ammo, and improved survivability. [[#22373](https://github.com/OpenRA/OpenRA/pull/22373 "Fix bot aircraft unable to load ammo")]
 - Improved bot defence placement. [[#22371](https://github.com/OpenRA/OpenRA/pull/22371 "Fix bot defence failed to place")]
