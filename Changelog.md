@@ -34,6 +34,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed dropdowns not closing when opening the ingame menu. [[#22380](https://github.com/OpenRA/OpenRA/pull/22380 "Make sure open dropdowns are closed when opening the ingame menu #22380")]
 - Fixed a crash in D2K mission Harkonnen 9a [[#22362](https://github.com/OpenRA/OpenRA/pull/22362 "Fix crash in D2k Harkonnen mission 9a")]
 - Fixed reinforcements in D2K mission Harkonnen 07 on hard being too plentiful. [[#22389](https://github.com/OpenRA/OpenRA/pull/22389 "Fix wrong reinforcements in Harkonnen 07 mission")]
+- Fixed D2k Spice Harvester and MCV not using wheeled locomotor. [[#22485](https://github.com/OpenRA/OpenRA/pull/22485 "Fix wrong locomotor on harvester and mcv")]
 - Fixed mines revealing their owner in RA missions. [[#22440](https://github.com/OpenRA/OpenRA/pull/22440 "Hide owner row of campaign mines")]
 - Fixed outdated trait documentation. [[#22356](https://github.com/OpenRA/OpenRA/pull/22356 "Fix mentions of LaysTerrain & MPStartUnits")]
 - Fixed D2K enyclopedia mistakes. [[#22357](https://github.com/OpenRA/OpenRA/pull/22357 "Trim D2k repair pad text from factory upgrade")]
