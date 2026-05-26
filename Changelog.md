@@ -36,6 +36,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed reinforcements in D2K mission Harkonnen 07 on hard being too plentiful. [[#22389](https://github.com/OpenRA/OpenRA/pull/22389 "Fix wrong reinforcements in Harkonnen 07 mission")]
 - Fixed D2k Spice Harvester and MCV not using wheeled locomotor. [[#22485](https://github.com/OpenRA/OpenRA/pull/22485 "Fix wrong locomotor on harvester and mcv")]
 - Fixed mines revealing their owner in RA missions. [[#22440](https://github.com/OpenRA/OpenRA/pull/22440 "Hide owner row of campaign mines")]
+- Reworked Cheats menu and commands. [[#22399](https://github.com/OpenRA/OpenRA/pull/22399 "Debug cheats enhancements")]
 - Fixed outdated trait documentation. [[#22356](https://github.com/OpenRA/OpenRA/pull/22356 "Fix mentions of LaysTerrain & MPStartUnits")]
 - Fixed D2K enyclopedia mistakes. [[#22357](https://github.com/OpenRA/OpenRA/pull/22357 "Trim D2k repair pad text from factory upgrade")]
 - Fixed RA1 map importer incorrectly placing STEK. [[#22350](https://github.com/OpenRA/OpenRA/pull/22350 "Add STEK offset to RA1 importer")]
