@@ -44,7 +44,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Made Map Editor Path Tiler restrictions looser. [[#22375](https://github.com/OpenRA/OpenRA/pull/22375 "Constrain Path Tiler's automatic start and end directions based on type"), [#22408](https://github.com/OpenRA/OpenRA/pull/22408 "Allow end point deviation in Path Tiler tool")]
 - Fixed DateTime unit tests. [[#22343](https://github.com/OpenRA/OpenRA/pull/22343 "FieldLoaderTest DateTime fix.")]
 - Adjusted fluent keys. [[#22493](https://github.com/OpenRA/OpenRA/pull/22493 "Chrome: decouple Fluent string for main menu title from credits tab button")]
-- Performance improvements. [[#22300](https://github.com/OpenRA/OpenRA/pull/22300 "Speedup pixel processing.")]
+- Performance improvements. [[#22300](https://github.com/OpenRA/OpenRA/pull/22300 "Speedup pixel processing."), [#22498](https://github.com/OpenRA/OpenRA/pull/22498 "RenderUtil, RotateQuadInto, avoid array allocation.")]
 
 
 **Playtest 20260222**
