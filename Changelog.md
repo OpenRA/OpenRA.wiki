@@ -47,6 +47,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Adjusted fluent keys. [[#22493](https://github.com/OpenRA/OpenRA/pull/22493 "Chrome: decouple Fluent string for main menu title from credits tab button")]
 - Performance improvements. [[#22300](https://github.com/OpenRA/OpenRA/pull/22300 "Speedup pixel processing."), [#22498](https://github.com/OpenRA/OpenRA/pull/22498 "RenderUtil, RotateQuadInto, avoid array allocation.")]
 - Upgraded from .NET 6 and Mono runtimes to .NET 8. [[#22505](https://github.com/OpenRA/OpenRA/pull/22505 "Fix Unix system dependency installation")]
+- CI improvements. [[#22430](https://github.com/OpenRA/OpenRA/pull/22430 "Create a release")]
 
 **Playtest 20260222**
 -------------------------
