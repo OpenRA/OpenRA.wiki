@@ -48,6 +48,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed `PayUpFront` production not having accurate production bars. [[#22514](https://github.com/OpenRA/OpenRA/pull/22514 "Use time instead of cost to calculate progress bars")]
 - Performance improvements. [[#22300](https://github.com/OpenRA/OpenRA/pull/22300 "Speedup pixel processing."), [#22498](https://github.com/OpenRA/OpenRA/pull/22498 "RenderUtil, RotateQuadInto, avoid array allocation.")]
 - Upgraded from .NET 6 and Mono runtimes to .NET 8. [[#22505](https://github.com/OpenRA/OpenRA/pull/22505 "Fix Unix system dependency installation")]
+- Fixed server-side map pools. [[#22516](https://github.com/OpenRA/OpenRA/pull/22516 "Fix FormatValue for FrozenSet<string> inputs.")]
 - CI improvements. [[#22430](https://github.com/OpenRA/OpenRA/pull/22430 "Create a release")]
 
 **Playtest 20260222**
