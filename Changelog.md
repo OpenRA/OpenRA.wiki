@@ -13,7 +13,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
    - Updated Source
    - Deleted Jacaratu
 - Adjusted D2K tileset terrain types to better match vanilla. [[#22393](https://github.com/OpenRA/OpenRA/pull/22393 "Arrakis tileset fixes/adjustments")]
-- Adjusted Random Map Generator to create fewer resources at spawn. [[#22435](https://github.com/OpenRA/OpenRA/pull/22435 "Reduce spawn resource bias for RA and CnC RMGs")]
+- Map generator improvements. [[#22395](https://github.com/OpenRA/OpenRA/pull/22395 "Fix sand cliffs misplacement in D2K map generator"), [#22435](https://github.com/OpenRA/OpenRA/pull/22435 "Reduce spawn resource bias for RA and CnC RMGs"), [#22474](https://github.com/OpenRA/OpenRA/pull/22474 "Limit map generator option scroll panels to 10 items."), [#22479](https://github.com/OpenRA/OpenRA/pull/22479 "Show appropriate error for incompatible generated maps")]
 - Added a hotkey to disable game UI. [[#21999](https://github.com/OpenRA/OpenRA/pull/21999 "Add a hotkey for disabling the User Interface")]
 - Fixed screen drift after ScreenShaker effects expires. [[#22349](https://github.com/OpenRA/OpenRA/pull/22349 "Fix screen drift after ScreenShaker effects expire")]
 - Fixed AI aircraft being unable to properly rearm ammo, and improved survivability. [[#22373](https://github.com/OpenRA/OpenRA/pull/22373 "Fix bot aircraft unable to load ammo")]
@@ -26,13 +26,12 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Adjusted D2K terrain speed modifiers to match the original D2K. [[#22397](https://github.com/OpenRA/OpenRA/pull/22397 "Fix D2k terrain speed modifiers")]
 - Fixed airstrike AI attacking even airstrike provider was captured in D2K Harkonnen missions. [[#22403](https://github.com/OpenRA/OpenRA/pull/22403 "Fix Airstrike AI logic in D2k missions")]
 - Fixed D2K mission Harkonnen 8 Atreides talking after death. [[#22396](https://github.com/OpenRA/OpenRA/pull/22396 "Fixes in mission Harkonnen 8")]
-- Fixed sand cliffs misplacement in D2K map generator. [[#22395](https://github.com/OpenRA/OpenRA/pull/22395 "Fix sand cliffs misplacement in D2K map generator")]
 - Fixed up AI crushing in D2K missions. [[#22445](https://github.com/OpenRA/OpenRA/pull/22445 "Fix target selection in crush logic")]
 - Fixed a crash in D2K missions Ordos 4 and Ordos 5. [[#22394](https://github.com/OpenRA/OpenRA/pull/22394 "Fix crash in missions Ordos 4 and 5")]
 - Added Chronosphere idle animation. [[#22392](https://github.com/OpenRA/OpenRA/pull/22392 "Add Chronosphere idle animation")]
 - Fixed a crash in D2K mission Harkonnen 03a and 03b [[#22391](https://github.com/OpenRA/OpenRA/pull/22391 "Fix crash in mission Harkonnen 03a and 03b")]
 - Fixed starport delivery not being instant when the using fast build dev toggle. [[#22386](https://github.com/OpenRA/OpenRA/pull/22386 "D2K mod: Make the starport delivery instant when the \"Instant build speed\" deb…")]
-- Fixed dropdowns not closing when opening the ingame menu. [[#22380](https://github.com/OpenRA/OpenRA/pull/22380 "Make sure open dropdowns are closed when opening the ingame menu #22380"), [#22474](https://github.com/OpenRA/OpenRA/pull/22474 "Limit map generator option scroll panels to 10 items.")]
+- Fixed dropdowns not closing when opening the ingame menu. [[#22380](https://github.com/OpenRA/OpenRA/pull/22380 "Make sure open dropdowns are closed when opening the ingame menu #22380")]
 - Fixed a crash in D2K mission Harkonnen 9a [[#22362](https://github.com/OpenRA/OpenRA/pull/22362 "Fix crash in D2k Harkonnen mission 9a")]
 - Fixed reinforcements in D2K mission Harkonnen 07 on hard being too plentiful. [[#22389](https://github.com/OpenRA/OpenRA/pull/22389 "Fix wrong reinforcements in Harkonnen 07 mission")]
 - Fixed D2k Spice Harvester and MCV not using wheeled locomotor. [[#22485](https://github.com/OpenRA/OpenRA/pull/22485 "Fix wrong locomotor on harvester and mcv")]
