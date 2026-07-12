@@ -8,6 +8,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed subterranean units getting damaged by veins. [[#22421](https://github.com/OpenRA/OpenRA/pull/22421 "Fix vein affects subterrain units")]
 - Fixed a crash when a content source does not exist. [[#22510](https://github.com/OpenRA/OpenRA/pull/22510 "Fix crash in CopySourceAction")]
 - Fixed APM updating for defeated players. [[#22443](https://github.com/OpenRA/OpenRA/pull/22443 "Fix APM for non-playing players")]
+- Fixed smudges not getting removed on destroyed bridges. [[#22418](https://github.com/OpenRA/OpenRA/pull/22418 "Remove smudges when the terrain changes.")]
 - Trait changes:
    - Removed `Immobile` requirement from Trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
    - Added property `TerrainTypes` to trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
