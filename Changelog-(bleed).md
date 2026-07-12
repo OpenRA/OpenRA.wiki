@@ -7,6 +7,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Added Tiberian Sun Map Generator. [[#22192](https://github.com/OpenRA/OpenRA/pull/22192 "Add Tiberian Sun Map Generator"), [#22434](https://github.com/OpenRA/OpenRA/pull/22434 "Add \"Ramp Edge Fix\" LAT definitions for TS RMG")]
 - Fixed subterranean units getting damaged by veins. [[#22421](https://github.com/OpenRA/OpenRA/pull/22421 "Fix vein affects subterrain units")]
 - Fixed a crash when a content source does not exist. [[#22510](https://github.com/OpenRA/OpenRA/pull/22510 "Fix crash in CopySourceAction")]
+- Fixed APM updating for defeated players. [[#22443](https://github.com/OpenRA/OpenRA/pull/22443 "Fix APM for non-playing players")]
 - Trait changes:
    - Removed `Immobile` requirement from Trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
    - Added property `TerrainTypes` to trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
