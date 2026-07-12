@@ -77,6 +77,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed D2k Spice Harvester and MCV not using wheeled locomotor. [[#22485](https://github.com/OpenRA/OpenRA/pull/22485 "Fix wrong locomotor on harvester and mcv")]
 - Fixed mines revealing their owner in RA missions. [[#22440](https://github.com/OpenRA/OpenRA/pull/22440 "Hide owner row of campaign mines")]
 - Fixed an issue with harvester docking [[#22525](https://github.com/OpenRA/OpenRA/pull/22525 "Docking: use forward path search (1->N) when finding closest dock")]
+- Fixed harvesters getting stuck in narrow paths around refineries. [[#22487](https://github.com/OpenRA/OpenRA/pull/22487 "Fix units not moving aside to avoid deadlocks.")]
 - Reworked Cheats menu and commands. [[#22399](https://github.com/OpenRA/OpenRA/pull/22399 "Debug cheats enhancements")]
 - Fixed outdated trait documentation. [[#22356](https://github.com/OpenRA/OpenRA/pull/22356 "Fix mentions of LaysTerrain & MPStartUnits")]
 - Fixed D2K enyclopedia mistakes. [[#22357](https://github.com/OpenRA/OpenRA/pull/22357 "Trim D2k repair pad text from factory upgrade")]
