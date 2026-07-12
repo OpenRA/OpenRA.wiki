@@ -13,6 +13,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
    - Updated Source
    - Deleted Jacaratu
 - Adjusted D2K tileset terrain types to better match vanilla. [[#22393](https://github.com/OpenRA/OpenRA/pull/22393 "Arrakis tileset fixes/adjustments")]
+- Fixed saboteur in mission Harkonnen 8 not choosing a new target. [[#22413](https://github.com/OpenRA/OpenRA/pull/22413 "Fix potential Saboteur stuck in mission Harkonnen 8")]
 - Map generator improvements. [[#22395](https://github.com/OpenRA/OpenRA/pull/22395 "Fix sand cliffs misplacement in D2K map generator"), [#22435](https://github.com/OpenRA/OpenRA/pull/22435 "Reduce spawn resource bias for RA and CnC RMGs"), [#22474](https://github.com/OpenRA/OpenRA/pull/22474 "Limit map generator option scroll panels to 10 items."), [#22479](https://github.com/OpenRA/OpenRA/pull/22479 "Show appropriate error for incompatible generated maps")]
 - Added a hotkey to disable game UI. [[#21999](https://github.com/OpenRA/OpenRA/pull/21999 "Add a hotkey for disabling the User Interface")]
 - Fixed screen drift after ScreenShaker effects expires. [[#22349](https://github.com/OpenRA/OpenRA/pull/22349 "Fix screen drift after ScreenShaker effects expire")]
