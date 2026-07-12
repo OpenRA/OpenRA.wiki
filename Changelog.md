@@ -13,6 +13,45 @@ This is the changelog for the **next stable release**. The [[changelog for the d
    - Updated Source
    - Deleted Jacaratu
 - Adjusted D2K tileset terrain types to better match vanilla. [[#22393](https://github.com/OpenRA/OpenRA/pull/22393 "Arrakis tileset fixes/adjustments")]
+- D2k balance adjustments: [[#22415](https://github.com/OpenRA/OpenRA/pull/22415 "D2k fixes and balance feedback")]
+  - Fixed wrong area of effect on heavy machine gun.
+  - Fixed wrong sell value on spice refinery.
+  - Fixed wrong Adjacent in `RequiresBuildableArea` for concrete from 3 to 2
+  - Fixed sound weapon not triggering infantry prone.
+  - Fixed missing animation in exploding siege tanks.
+  - Set explosive debris area of effect damage to 2 cells.
+  - Removed force fire targetting ground from missile tank.
+  - Removed gas leaks from Deviator husk.
+  - Increased Trike sight from 5.5 to 6 cells.
+  - Increased Raider, Stealth Raider: sight from from 5.5 to 5.75 cells
+  - Increased Trike cost from 300$ to 375$
+  - Reduced Raider cost from 330$ to 325$
+  - Reduced Stealth Raider cost from 400$ to 350$
+  - Reduced Quad cost from 400$ to 350$
+  - Increased Trooper range from 3c870 ti 3c624.
+  - Decreased Siege tank 155mm weapon reload time from 105 to 90.
+  - Siege hitpoints increased from 11500 to 12000.
+  - Changed missile tank projectile inaccuracy regardless of range.
+  - Reduced Devastator cost from $1200 to $1050.
+  - Decreased Deviator hit points from 12500 to 12000.
+  - Decreased light factory:
+    - cost from 600$ to 500$
+    - build time from 390 to 355
+  - Decreased Barracks HP from 32000 to 30000.
+  - Reducedd Deviator sight from 6 to 5.75 cells.
+  - Reducedd siege tank, missile tank sight from 6c756 to 6c256.
+  - Increased Harkonnen combat tank hit points from 28500 to 29000.
+  - Reduced combat tanks sight from 5c756 to 5c512.
+  - 80mm tank projectile damaged reduced from 2800 to 2700.
+  - Decreased Atreides tank range from 5c112 to 5c0.
+  - Reduced Harkonnen tank speed penalty when damaged from 25 % to 20 %.
+  - Play notification "Building lost" to old owner when building is captured by engineer.
+  - Increased barracks upgrade building time: from 260 to 700.
+  - Increased light upgrade building time: from 330 to 800
+  - Increased heavy upgrade building time: from 600 to 900
+  - Increased High-tech upgrade building time: from 937 to 1100
+  - Changed build time reduction per additional factory from 100, 66, 50 to 100, 75, 50.
+  - Increased vehicles and tanks speed on concrete from 100 to 110.
 - Fixed saboteur in mission Harkonnen 8 not choosing a new target. [[#22413](https://github.com/OpenRA/OpenRA/pull/22413 "Fix potential Saboteur stuck in mission Harkonnen 8")]
 - Map generator improvements. [[#22395](https://github.com/OpenRA/OpenRA/pull/22395 "Fix sand cliffs misplacement in D2K map generator"), [#22435](https://github.com/OpenRA/OpenRA/pull/22435 "Reduce spawn resource bias for RA and CnC RMGs"), [#22474](https://github.com/OpenRA/OpenRA/pull/22474 "Limit map generator option scroll panels to 10 items."), [#22479](https://github.com/OpenRA/OpenRA/pull/22479 "Show appropriate error for incompatible generated maps")]
 - Added a hotkey to disable game UI. [[#21999](https://github.com/OpenRA/OpenRA/pull/21999 "Add a hotkey for disabling the User Interface")]
