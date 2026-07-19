@@ -6,6 +6,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 **Engine and Modding**
 - Added Tiberian Sun Map Generator. [[#22192](https://github.com/OpenRA/OpenRA/pull/22192 "Add Tiberian Sun Map Generator"), [#22434](https://github.com/OpenRA/OpenRA/pull/22434 "Add \"Ramp Edge Fix\" LAT definitions for TS RMG")]
 - Added username/password login for the forums account. [[#22324](https://github.com/OpenRA/OpenRA/pull/22324 "Move forum account linking to Settings menu.")]
+- Added an option to hide map generator options in the lobby. [[#22473](https://github.com/OpenRA/OpenRA/pull/22473 "Hide some map generator options in map chooser")]
 - Fixed subterranean units getting damaged by veins. [[#22421](https://github.com/OpenRA/OpenRA/pull/22421 "Fix vein affects subterrain units")]
 - Fixed a crash when a content source does not exist. [[#22510](https://github.com/OpenRA/OpenRA/pull/22510 "Fix crash in CopySourceAction")]
 - Fixed APM updating for defeated players. [[#22443](https://github.com/OpenRA/OpenRA/pull/22443 "Fix APM for non-playing players")]
