@@ -77,6 +77,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed a crash in D2K mission Harkonnen 9a [[#22362](https://github.com/OpenRA/OpenRA/pull/22362 "Fix crash in D2k Harkonnen mission 9a")]
 - Fixed reinforcements in D2K mission Harkonnen 07 on hard being too plentiful. [[#22389](https://github.com/OpenRA/OpenRA/pull/22389 "Fix wrong reinforcements in Harkonnen 07 mission")]
 - Fixed D2k Spice Harvester and MCV not using wheeled locomotor. [[#22485](https://github.com/OpenRA/OpenRA/pull/22485 "Fix wrong locomotor on harvester and mcv")]
+- Fixed in D2k missions units sometimes getting stuck. [[#22442](https://github.com/OpenRA/OpenRA/pull/22442 "Mission AI - stop hunt function after some time inside defence perimenter routine")]
 - Fixed mines revealing their owner in RA missions. [[#22440](https://github.com/OpenRA/OpenRA/pull/22440 "Hide owner row of campaign mines")]
 - Fixed an issue with harvester docking [[#22525](https://github.com/OpenRA/OpenRA/pull/22525 "Docking: use forward path search (1->N) when finding closest dock")]
 - Fixed harvesters getting stuck in narrow paths around refineries. [[#22487](https://github.com/OpenRA/OpenRA/pull/22487 "Fix units not moving aside to avoid deadlocks.")]
