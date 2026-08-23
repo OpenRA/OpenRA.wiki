@@ -22,3 +22,4 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Updated to .NET 10. [[#22163](https://github.com/OpenRA/OpenRA/pull/22163 "Upgrade to .NET 10.0")]
 - Added support and package installers for Windows on Arm. [[#22538](https://github.com/OpenRA/OpenRA/pull/22538 "Build on ARM for Windows"), [#22540](https://github.com/OpenRA/OpenRA/pull/22540 "Package ARM for Windows")]
 - Removed project root directory from exception file paths. [[#22431](https://github.com/OpenRA/OpenRA/pull/22431 "Don't use build environment paths in the final build")]
+- Improved compression of macOS disk images. [[#22433](https://github.com/OpenRA/OpenRA/pull/22433 "Improve macos packaging")]
