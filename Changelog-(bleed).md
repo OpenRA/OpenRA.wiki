@@ -13,6 +13,7 @@ This is the **changelog for the development branch**, not the [the current stabl
 - Fixed smudges not getting removed on destroyed bridges. [[#22418](https://github.com/OpenRA/OpenRA/pull/22418 "Remove smudges when the terrain changes.")]
 - Fixed map generator default option for checkboxes being inverted. [[#22536](https://github.com/OpenRA/OpenRA/pull/22536 "Fix boolean map generator option inverted defaults")]
 - Performance improvements. [[#22564](https://github.com/OpenRA/OpenRA/pull/22564 "Add texture subdata uploads"), [#22557](https://github.com/OpenRA/OpenRA/pull/22557 "In MiniYaml.FromLines, use GetAlternateLookup to avoid string allocations.")]
+- Fixed default stance for computer-controlled actors in the map editor. [[#22439](https://github.com/OpenRA/OpenRA/pull/22439 "Show default stance for bot units in editor")]
 - Trait changes:
    - Removed `Immobile` requirement from Trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
    - Added property `TerrainTypes` to trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
