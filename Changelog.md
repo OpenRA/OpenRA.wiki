@@ -5,6 +5,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 - Fixed attack move sometimes ignoring unit attack preferences. [[#22471](https://github.com/OpenRA/OpenRA/pull/22471 "Fix autotarget ignoring target validity")]
 - Fixed Steam files not being detected on certain linux disributions. [[#22475](https://github.com/OpenRA/OpenRA/pull/22475 "Fix location of Steam directory on GNU/Linux")]
+- Added an options for hiding map previews and player spawns. [[#22465](https://github.com/OpenRA/OpenRA/pull/22465 "Add options for hiding map previews")]
 - Overhauled game save and load UI's. [[#22368](https://github.com/OpenRA/OpenRA/pull/22368 "Enhance the Load Game and Save Game UIs"), [#22476](https://github.com/OpenRA/OpenRA/pull/22476 "Fix Load Game faction filter showing internal names instead of display names")]
 - Added Quicksave hotkey. [[#22457](https://github.com/OpenRA/OpenRA/pull/22457 "Implemented quicksave hotkey")]
 - Added game window size presets. [[#22428](https://github.com/OpenRA/OpenRA/pull/22428 "Add a drop-down in Settings > Display to quickly fill the two 'Window size' fields with resolutions presets.")]
