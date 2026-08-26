@@ -7,6 +7,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed Steam files not being detected on certain linux disributions. [[#22475](https://github.com/OpenRA/OpenRA/pull/22475 "Fix location of Steam directory on GNU/Linux")]
 - Added an options for hiding map previews and player spawns. [[#22465](https://github.com/OpenRA/OpenRA/pull/22465 "Add options for hiding map previews")]
 - Overhauled game save and load UI's. [[#22368](https://github.com/OpenRA/OpenRA/pull/22368 "Enhance the Load Game and Save Game UIs"), [#22476](https://github.com/OpenRA/OpenRA/pull/22476 "Fix Load Game faction filter showing internal names instead of display names")]
+- Added check to cancel order state when releasing shift after queueing. [[#22243](https://github.com/OpenRA/OpenRA/pull/22243 "Added check to cancel order state when releasing shift after queueing")]
 - Added Quicksave hotkey. [[#22457](https://github.com/OpenRA/OpenRA/pull/22457 "Implemented quicksave hotkey")]
 - Added game window size presets. [[#22428](https://github.com/OpenRA/OpenRA/pull/22428 "Add a drop-down in Settings > Display to quickly fill the two 'Window size' fields with resolutions presets.")]
 - Adjusted D2K map pool: [[#22417](https://github.com/OpenRA/OpenRA/pull/22417 "Map pool update 2026")]
