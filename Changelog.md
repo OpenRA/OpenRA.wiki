@@ -99,6 +99,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed a new git tag not automatically drafting a GitHub release. [[#22430](https://github.com/OpenRA/OpenRA/pull/22430 "Create a release")]
 - Fixed replays in maximum speed skipping rendering frames. [[#22526](https://github.com/OpenRA/OpenRA/pull/22526 "Revert Avoid occasional 'busy wait' for next render time in main loop")]
 - Fixed map generator not saving settings correctly and handle incorrect settings better. [[#22524](https://github.com/OpenRA/OpenRA/pull/22524 "Defer map generator options-to-parameters compilation until generation.")]
+- Added `EnableDiscordService` toggle to advanced settings. [[#22513](https://github.com/OpenRA/OpenRA/pull/22513 "Add EnableDiscordService toggle to settings")]
 - Translation support. [[#22562](https://github.com/OpenRA/OpenRA/pull/22562 "Translate settings panel title in reset confirmation dialog - #22562")]
 **Playtest 20260222**
 -------------------------
