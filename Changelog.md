@@ -3,20 +3,57 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Development Branch**
 -------------------------
 
+General improvements
+
+- Added username/password login for the forums account. [[#22324](https://github.com/OpenRA/OpenRA/pull/22324 "Move forum account linking to Settings menu.")]
 - Fixed attack move sometimes ignoring unit attack preferences. [[#22471](https://github.com/OpenRA/OpenRA/pull/22471 "Fix autotarget ignoring target validity")]
-- Fixed Steam files not being detected on certain linux disributions. [[#22475](https://github.com/OpenRA/OpenRA/pull/22475 "Fix location of Steam directory on GNU/Linux")]
-- Added an options for hiding map previews and player spawns. [[#22465](https://github.com/OpenRA/OpenRA/pull/22465 "Add options for hiding map previews")]
-- Overhauled game save and load UI's. [[#22368](https://github.com/OpenRA/OpenRA/pull/22368 "Enhance the Load Game and Save Game UIs"), [#22476](https://github.com/OpenRA/OpenRA/pull/22476 "Fix Load Game faction filter showing internal names instead of display names")]
-- Added check to cancel order state when releasing shift after queueing. [[#22243](https://github.com/OpenRA/OpenRA/pull/22243 "Added check to cancel order state when releasing shift after queueing")]
-- Added Quicksave hotkey. [[#22457](https://github.com/OpenRA/OpenRA/pull/22457 "Implemented quicksave hotkey")]
+- Added order state cancellation when releasing `shift` after queueing an order. [[#22243](https://github.com/OpenRA/OpenRA/pull/22243 "Added check to cancel order state when releasing shift after queueing")]
+- Fixed fuzzy edges when using `Furthest` zoom on low-DPI displays. [[#22528](https://github.com/OpenRA/OpenRA/pull/22528 "Round viewport rendering to integer (screen-space) pixels.")]
 - Added game window size presets. [[#22428](https://github.com/OpenRA/OpenRA/pull/22428 "Add a drop-down in Settings > Display to quickly fill the two 'Window size' fields with resolutions presets.")]
-- Adjusted D2K map pool: [[#22417](https://github.com/OpenRA/OpenRA/pull/22417 "Map pool update 2026")]
+- Overhauled game save and load interfaces. [[#22368](https://github.com/OpenRA/OpenRA/pull/22368 "Enhance the Load Game and Save Game UIs"), [#22476](https://github.com/OpenRA/OpenRA/pull/22476 "Fix Load Game faction filter showing internal names instead of display names")]
+- Added Game QuickSave hotkey. [[#22457](https://github.com/OpenRA/OpenRA/pull/22457 "Implemented quicksave hotkey")]
+- Added a hotkey to disable game UI. [[#21999](https://github.com/OpenRA/OpenRA/pull/21999 "Add a hotkey for disabling the User Interface")]
+- Added options for hiding map previews and player spawns. [[#22465](https://github.com/OpenRA/OpenRA/pull/22465 "Add options for hiding map previews")]
+- Fixed map generator default option for checkboxes being inverted. [[#22536](https://github.com/OpenRA/OpenRA/pull/22536 "Fix boolean map generator option inverted defaults")]
+- Fixed map generator not saving settings correctly and improved handling of incorrect settings. [[#22524](https://github.com/OpenRA/OpenRA/pull/22524 "Defer map generator options-to-parameters compilation until generation.")]
+- Map generator improvements. [[#22395](https://github.com/OpenRA/OpenRA/pull/22395 "Fix sand cliffs misplacement in D2K map generator"), [#22435](https://github.com/OpenRA/OpenRA/pull/22435 "Reduce spawn resource bias for RA and CnC RMGs"), [#22474](https://github.com/OpenRA/OpenRA/pull/22474 "Limit map generator option scroll panels to 10 items."), [#22479](https://github.com/OpenRA/OpenRA/pull/22479 "Show appropriate error for incompatible generated maps"), [#22559](https://github.com/OpenRA/OpenRA/pull/22559 "Validate stored or untrusted map generator options")]
+- Fixed replays in maximum speed skipping rendering frames. [[#22526](https://github.com/OpenRA/OpenRA/pull/22526 "Revert Avoid occasional 'busy wait' for next render time in main loop")]
+- Fixed FPS after when replay ends. [[#22582](https://github.com/OpenRA/OpenRA/pull/22582 "Restore FPS when replay ends.")]
+- Fixed APM updating for defeated players. [[#22443](https://github.com/OpenRA/OpenRA/pull/22443 "Fix APM for non-playing players")]
+- Fixed server-side map pools. [[#22516](https://github.com/OpenRA/OpenRA/pull/22516 "Fix FormatValue for FrozenSet<string> inputs.")]
+- Fixed screen drift after ScreenShaker effects expires. [[#22349](https://github.com/OpenRA/OpenRA/pull/22349 "Fix screen drift after ScreenShaker effects expire")]
+- Fixed AI aircraft being unable to properly rearm ammo, and improved survivability. [[#22373](https://github.com/OpenRA/OpenRA/pull/22373 "Fix bot aircraft unable to load ammo")]
+- Improved AI defence placement. [[#22371](https://github.com/OpenRA/OpenRA/pull/22371 "Fix bot defence failed to place")]
+- Fixed an issue with harvester docking [[#22525](https://github.com/OpenRA/OpenRA/pull/22525 "Docking: use forward path search (1->N) when finding closest dock")]
+- Fixed harvesters getting stuck in narrow paths around refineries. [[#22487](https://github.com/OpenRA/OpenRA/pull/22487 "Fix units not moving aside to avoid deadlocks.")]
+- Fixed actor selection in Map Editor not prioritising from actor center. [[#22424](https://github.com/OpenRA/OpenRA/pull/22424 "Fix selection priority being from top left")]
+- Performance improvements. [[#22300](https://github.com/OpenRA/OpenRA/pull/22300 "Speedup pixel processing."), [#22498](https://github.com/OpenRA/OpenRA/pull/22498 "RenderUtil, RotateQuadInto, avoid array allocation."), [#22581](https://github.com/OpenRA/OpenRA/pull/22581 "Restore normal blend mode after drawing."),[#22319](https://github.com/OpenRA/OpenRA/pull/22319 "Rewrite trigonometry functions for maximum speed."), [#22427](https://github.com/OpenRA/OpenRA/pull/22427 "Allow to batch render interleaved blend modes"), [#22564](https://github.com/OpenRA/OpenRA/pull/22564 "Add texture subdata uploads"), [#22557](https://github.com/OpenRA/OpenRA/pull/22557 "In MiniYaml.FromLines, use GetAlternateLookup to avoid string allocations."), [#22556](https://github.com/OpenRA/OpenRA/pull/22556 "Move to float2 and float3 to Vector2 and Vector3"), [#22569](https://github.com/OpenRA/OpenRA/pull/22569 "Color hash is nonesense"), [#22570](https://github.com/OpenRA/OpenRA/pull/22570 "No need for a Color Func"), [#22572](https://github.com/OpenRA/OpenRA/pull/22572 "Use BitOperations intrinsic for power of two functions"), [#22573](https://github.com/OpenRA/OpenRA/pull/22573), [#22574](https://github.com/OpenRA/OpenRA/pull/22574), [#22577](https://github.com/OpenRA/OpenRA/pull/22577 "Use SIMD color")]
+- Fixed dropdowns not closing when opening the ingame menu. [[#22380](https://github.com/OpenRA/OpenRA/pull/22380 "Make sure open dropdowns are closed when opening the ingame menu #22380")]
+- Translation support. [[#22562](https://github.com/OpenRA/OpenRA/pull/22562 "Translate settings panel title in reset confirmation dialog - #22562")]
+- Fixed Steam files not being detected on certain linux disributions. [[#22475](https://github.com/OpenRA/OpenRA/pull/22475 "Fix location of Steam directory on GNU/Linux")]
+- Added `EnableDiscordService` toggle to advanced settings. [[#22513](https://github.com/OpenRA/OpenRA/pull/22513 "Add EnableDiscordService toggle to settings")]
+
+**Red Alert**
+
+- Added Chronosphere idle animation. [[#22392](https://github.com/OpenRA/OpenRA/pull/22392 "Add Chronosphere idle animation")]
+- Fixed mines revealing their owner in RA missions. [[#22440](https://github.com/OpenRA/OpenRA/pull/22440 "Hide owner row of campaign mines")]
+- Adjustemented `Infiltration` to make it less confusing. [[#22351](https://github.com/OpenRA/OpenRA/pull/22351 "Add lab guard player, minor fixes to Infiltration")]
+- Added missing events in `soviet-07`. [[#22354](https://github.com/OpenRA/OpenRA/pull/22354 "Add missing soviet-07 events and reorganize")]
+- Adjusted the difficulty of `allies-07` and added missing events. [[#22355](https://github.com/OpenRA/OpenRA/pull/22355 "Adjust allies-07 difficulty, add missing events")]
+- Adjusted `allies-5 a-c` to have deliberate tanya shouts. [[#22353](https://github.com/OpenRA/OpenRA/pull/22353 "Shuffle, pad allies-05abc Tanya speeches")]
+- Fixed RA mission `Shock Therapy` unit spawns and civilian objectives. [[#22352](https://github.com/OpenRA/OpenRA/pull/22352 "Fix Shock Therapy spawns and civilian objective")]
+- Fixed RA1 map importer incorrectly placing STEK. [[#22350](https://github.com/OpenRA/OpenRA/pull/22350 "Add STEK offset to RA1 importer")]
+
+**Dune 2000**
+
+- Adjusted official map pool: [[#22417](https://github.com/OpenRA/OpenRA/pull/22417 "Map pool update 2026")]
    - Added TournamentSpice
    - Added ButterflyRocks
    - Updated Source
    - Deleted Jacaratu
-- Adjusted D2K tileset terrain types to better match vanilla. [[#22393](https://github.com/OpenRA/OpenRA/pull/22393 "Arrakis tileset fixes/adjustments")]
-- D2k balance adjustments: [[#22415](https://github.com/OpenRA/OpenRA/pull/22415 "D2k fixes and balance feedback")]
+- Adjusted terrain types to better match vanilla. [[#22393](https://github.com/OpenRA/OpenRA/pull/22393 "Arrakis tileset fixes/adjustments")]
+- Adjusted terrain speed modifiers to match the original D2K. [[#22397](https://github.com/OpenRA/OpenRA/pull/22397 "Fix D2k terrain speed modifiers")]
+- Dune 2000 Balance Adjustments: [[#22415](https://github.com/OpenRA/OpenRA/pull/22415 "D2k fixes and balance feedback")]
   - Fixed wrong area of effect on heavy machine gun.
   - Fixed wrong sell value on spice refinery.
   - Fixed wrong Adjacent in `RequiresBuildableArea` for concrete from 3 to 2
@@ -55,54 +92,46 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   - Increased High-tech upgrade building time: from 937 to 1100
   - Changed build time reduction per additional factory from 100, 66, 50 to 100, 75, 50.
   - Increased vehicles and tanks speed on concrete from 100 to 110.
+  - Adjusted D2K terrain speed modifiers to match the original D2K. [[#22397](https://github.com/OpenRA/OpenRA/pull/22397 "Fix D2k terrain speed modifiers")]
+  - Fixed Spice Harvester and MCV not using wheeled locomotor. [[#22485](https://github.com/OpenRA/OpenRA/pull/22485 "Fix wrong locomotor on harvester and mcv")]
+- Improved AI crush target selection in missions. [[#22445](https://github.com/OpenRA/OpenRA/pull/22445 "Fix target selection in crush logic")]
+- Fixed saboteur in mission `Harkonnen 8` not choosing a new target. [[#22413](https://github.com/OpenRA/OpenRA/pull/22413 "Fix potential Saboteur stuck in mission Harkonnen 8")]
+- Fixed `Harkonnen 8` Atreides talking after death. [[#22396](https://github.com/OpenRA/OpenRA/pull/22396 "Fixes in mission Harkonnen 8")]
+- Fixed reinforcements in `Harkonnen 07` on hard being too plentiful. [[#22389](https://github.com/OpenRA/OpenRA/pull/22389 "Fix wrong reinforcements in Harkonnen 07 mission")]
+- Fixed AI airstrike attacking even after airstrike provider was captured in Harkonnen missions. [[#22403](https://github.com/OpenRA/OpenRA/pull/22403 "Fix Airstrike AI logic in D2k missions")]
 - Fixed thumper sometimes crashing the game. [[#22532](https://github.com/OpenRA/OpenRA/pull/22532 "Fix a crash when worm is on top of target")]
-- Fixed saboteur in mission Harkonnen 8 not choosing a new target. [[#22413](https://github.com/OpenRA/OpenRA/pull/22413 "Fix potential Saboteur stuck in mission Harkonnen 8")]
-- Map generator improvements. [[#22395](https://github.com/OpenRA/OpenRA/pull/22395 "Fix sand cliffs misplacement in D2K map generator"), [#22435](https://github.com/OpenRA/OpenRA/pull/22435 "Reduce spawn resource bias for RA and CnC RMGs"), [#22474](https://github.com/OpenRA/OpenRA/pull/22474 "Limit map generator option scroll panels to 10 items."), [#22479](https://github.com/OpenRA/OpenRA/pull/22479 "Show appropriate error for incompatible generated maps"), [#22559](https://github.com/OpenRA/OpenRA/pull/22559 "Validate stored or untrusted map generator options")]
-- Added a hotkey to disable game UI. [[#21999](https://github.com/OpenRA/OpenRA/pull/21999 "Add a hotkey for disabling the User Interface")]
-- Fixed screen drift after ScreenShaker effects expires. [[#22349](https://github.com/OpenRA/OpenRA/pull/22349 "Fix screen drift after ScreenShaker effects expire")]
-- Fixed AI aircraft being unable to properly rearm ammo, and improved survivability. [[#22373](https://github.com/OpenRA/OpenRA/pull/22373 "Fix bot aircraft unable to load ammo")]
-- Improved bot defence placement. [[#22371](https://github.com/OpenRA/OpenRA/pull/22371 "Fix bot defence failed to place")]
-- Adjustements in RA mission `Infiltration`, to make it less confusing. [[#22351](https://github.com/OpenRA/OpenRA/pull/22351 "Add lab guard player, minor fixes to Infiltration")]
-- Added missing events in RA mission `soviet-07`. [[#22354](https://github.com/OpenRA/OpenRA/pull/22354 "Add missing soviet-07 events and reorganize")]
-- Adjusted the difficulty of the RA mission `allies-07` and added missing events. [[#22355](https://github.com/OpenRA/OpenRA/pull/22355 "Adjust allies-07 difficulty, add missing events")]
-- Adjusted RA missions `allies-5 a-c` to have deliberate tanya shouts. [[#22353](https://github.com/OpenRA/OpenRA/pull/22353 "Shuffle, pad allies-05abc Tanya speeches")]
-- Fixed RA mission `Shock Therapy` unit spawns and civilian objectives. [[#22352](https://github.com/OpenRA/OpenRA/pull/22352 "Fix Shock Therapy spawns and civilian objective")]
-- Adjusted D2K terrain speed modifiers to match the original D2K. [[#22397](https://github.com/OpenRA/OpenRA/pull/22397 "Fix D2k terrain speed modifiers")]
-- Fixed airstrike AI attacking even airstrike provider was captured in D2K Harkonnen missions. [[#22403](https://github.com/OpenRA/OpenRA/pull/22403 "Fix Airstrike AI logic in D2k missions")]
-- Fixed D2K mission Harkonnen 8 Atreides talking after death. [[#22396](https://github.com/OpenRA/OpenRA/pull/22396 "Fixes in mission Harkonnen 8")]
-- Fixed up AI crushing in D2K missions. [[#22445](https://github.com/OpenRA/OpenRA/pull/22445 "Fix target selection in crush logic")]
-- Fixed a crash in D2K missions Ordos 4 and Ordos 5. [[#22394](https://github.com/OpenRA/OpenRA/pull/22394 "Fix crash in missions Ordos 4 and 5")]
-- Added Chronosphere idle animation. [[#22392](https://github.com/OpenRA/OpenRA/pull/22392 "Add Chronosphere idle animation")]
-- Fixed a crash in D2K mission Harkonnen 03a and 03b [[#22391](https://github.com/OpenRA/OpenRA/pull/22391 "Fix crash in mission Harkonnen 03a and 03b")]
-- Fixed a crash in D2k mission Harkonnen 04. [[#22423](https://github.com/OpenRA/OpenRA/pull/22423 "Fix potencial crash in Harkonnen 04 mission")]
-- Fixed starport delivery not being instant when the using fast build dev toggle. [[#22386](https://github.com/OpenRA/OpenRA/pull/22386 "D2K mod: Make the starport delivery instant when the \"Instant build speed\" deb…")]
-- Fixed dropdowns not closing when opening the ingame menu. [[#22380](https://github.com/OpenRA/OpenRA/pull/22380 "Make sure open dropdowns are closed when opening the ingame menu #22380")]
-- Fixed a crash in D2K mission Harkonnen 9a [[#22362](https://github.com/OpenRA/OpenRA/pull/22362 "Fix crash in D2k Harkonnen mission 9a")]
-- Fixed reinforcements in D2K mission Harkonnen 07 on hard being too plentiful. [[#22389](https://github.com/OpenRA/OpenRA/pull/22389 "Fix wrong reinforcements in Harkonnen 07 mission")]
-- Fixed D2k Spice Harvester and MCV not using wheeled locomotor. [[#22485](https://github.com/OpenRA/OpenRA/pull/22485 "Fix wrong locomotor on harvester and mcv")]
-- Fixed in D2k missions units sometimes getting stuck. [[#22442](https://github.com/OpenRA/OpenRA/pull/22442 "Mission AI - stop hunt function after some time inside defence perimenter routine")]
-- Fixed mines revealing their owner in RA missions. [[#22440](https://github.com/OpenRA/OpenRA/pull/22440 "Hide owner row of campaign mines")]
-- Fixed an issue with harvester docking [[#22525](https://github.com/OpenRA/OpenRA/pull/22525 "Docking: use forward path search (1->N) when finding closest dock")]
-- Fixed harvesters getting stuck in narrow paths around refineries. [[#22487](https://github.com/OpenRA/OpenRA/pull/22487 "Fix units not moving aside to avoid deadlocks.")]
-- Reworked Cheats menu and commands. [[#22399](https://github.com/OpenRA/OpenRA/pull/22399 "Debug cheats enhancements")]
-- Fixed outdated trait documentation. [[#22356](https://github.com/OpenRA/OpenRA/pull/22356 "Fix mentions of LaysTerrain & MPStartUnits")]
+- Fixed a crash in `Ordos 4` and `Ordos 5`. [[#22394](https://github.com/OpenRA/OpenRA/pull/22394 "Fix crash in missions Ordos 4 and 5")]
+- Fixed a crash in `Harkonnen 03a` and `03b` [[#22391](https://github.com/OpenRA/OpenRA/pull/22391 "Fix crash in mission Harkonnen 03a and 03b")]
+- Fixed a crash in `Harkonnen 04`. [[#22423](https://github.com/OpenRA/OpenRA/pull/22423 "Fix potencial crash in Harkonnen 04 mission")]
+- Fixed a crash in `Harkonnen 9a` [[#22362](https://github.com/OpenRA/OpenRA/pull/22362 "Fix crash in D2k Harkonnen mission 9a")]
+- Fixed in missions units sometimes getting stuck. [[#22442](https://github.com/OpenRA/OpenRA/pull/22442 "Mission AI - stop hunt function after some time inside defence perimenter routine")]
 - Fixed D2K enyclopedia mistakes. [[#22357](https://github.com/OpenRA/OpenRA/pull/22357 "Trim D2k repair pad text from factory upgrade")]
-- Fixed RA1 map importer incorrectly placing STEK. [[#22350](https://github.com/OpenRA/OpenRA/pull/22350 "Add STEK offset to RA1 importer")]
-- Fixed actor selection in Map Editor not prioritising from actor center. [[#22424](https://github.com/OpenRA/OpenRA/pull/22424 "Fix selection priority being from top left")]
-- Fixed fuzzy edges when using `Furthest` zoom on low-DPI displays. [[#22528](https://github.com/OpenRA/OpenRA/pull/22528 "Round viewport rendering to integer (screen-space) pixels.")]
-- Made Map Editor Path Tiler restrictions looser. [[#22375](https://github.com/OpenRA/OpenRA/pull/22375 "Constrain Path Tiler's automatic start and end directions based on type"), [#22408](https://github.com/OpenRA/OpenRA/pull/22408 "Allow end point deviation in Path Tiler tool")]
+
+**Engine and Modding**
+- Reworked Cheats menu and commands. [[#22399](https://github.com/OpenRA/OpenRA/pull/22399 "Debug cheats enhancements")]
+- Added Tiberian Sun Map Generator. [[#22192](https://github.com/OpenRA/OpenRA/pull/22192 "Add Tiberian Sun Map Generator"), [#22434](https://github.com/OpenRA/OpenRA/pull/22434 "Add \"Ramp Edge Fix\" LAT definitions for TS RMG")]
+- Fixed `BulkProductionQueue` delivery not being instant when the using fast build dev toggle. [[#22386](https://github.com/OpenRA/OpenRA/pull/22386 "D2K mod: Make the starport delivery instant when the \"Instant build speed\" deb…")]
+- Fixed `PayUpFront` production not having accurate production bars. [[#22514](https://github.com/OpenRA/OpenRA/pull/22514 "Use time instead of cost to calculate progress bars")]
+- Fixed subterranean units getting damaged by veins. [[#22421](https://github.com/OpenRA/OpenRA/pull/22421 "Fix vein affects subterrain units")]
+- Fixed a crash when a content source does not exist. [[#22510](https://github.com/OpenRA/OpenRA/pull/22510 "Fix crash in CopySourceAction")]
+- Fixed smudges not getting removed on destroyed bridges. [[#22418](https://github.com/OpenRA/OpenRA/pull/22418 "Remove smudges when the terrain changes.")]
+- Added an option to hide map generator options in the lobby. [[#22473](https://github.com/OpenRA/OpenRA/pull/22473 "Hide some map generator options in map chooser")]
+- Fixed default stance for computer-controlled actors in the map editor. [[#22439](https://github.com/OpenRA/OpenRA/pull/22439 "Show default stance for bot units in editor")]
+- Fixed outdated trait documentation. [[#22356](https://github.com/OpenRA/OpenRA/pull/22356 "Fix mentions of LaysTerrain & MPStartUnits")]
 - Fixed DateTime unit tests. [[#22343](https://github.com/OpenRA/OpenRA/pull/22343 "FieldLoaderTest DateTime fix.")]
 - Adjusted fluent keys. [[#22493](https://github.com/OpenRA/OpenRA/pull/22493 "Chrome: decouple Fluent string for main menu title from credits tab button")]
-- Fixed `PayUpFront` production not having accurate production bars. [[#22514](https://github.com/OpenRA/OpenRA/pull/22514 "Use time instead of cost to calculate progress bars")]
-- Performance improvements. [[#22300](https://github.com/OpenRA/OpenRA/pull/22300 "Speedup pixel processing."), [#22498](https://github.com/OpenRA/OpenRA/pull/22498 "RenderUtil, RotateQuadInto, avoid array allocation."), [#22581](https://github.com/OpenRA/OpenRA/pull/22581 "Restore normal blend mode after drawing.")]
-- Upgraded from .NET 6 and Mono runtimes to .NET 8. [[#22505](https://github.com/OpenRA/OpenRA/pull/22505 "Fix Unix system dependency installation")]
-- Fixed server-side map pools. [[#22516](https://github.com/OpenRA/OpenRA/pull/22516 "Fix FormatValue for FrozenSet<string> inputs.")]
+- Made Map Editor Path Tiler restrictions looser. [[#22375](https://github.com/OpenRA/OpenRA/pull/22375 "Constrain Path Tiler's automatic start and end directions based on type"), [#22408](https://github.com/OpenRA/OpenRA/pull/22408 "Allow end point deviation in Path Tiler tool")]
+- Trait changes:
+   - Removed `Immobile` requirement from Trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
+   - Added property `TerrainTypes` to trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
+
+**Packaging/Runtimes**
+- Updated to .NET 10. [[#22505](https://github.com/OpenRA/OpenRA/pull/22505 "Fix Unix system dependency installation"), [#22163](https://github.com/OpenRA/OpenRA/pull/22163 "Upgrade to .NET 10.0")]
+- Added support and package installers for Windows on Arm. [[#22538](https://github.com/OpenRA/OpenRA/pull/22538 "Build on ARM for Windows"), [#22540](https://github.com/OpenRA/OpenRA/pull/22540 "Package ARM for Windows")]
+- Improved compression of macOS disk images. [[#22433](https://github.com/OpenRA/OpenRA/pull/22433 "Improve macos packaging")]
 - Fixed a new git tag not automatically drafting a GitHub release. [[#22430](https://github.com/OpenRA/OpenRA/pull/22430 "Create a release")]
-- Fixed replays in maximum speed skipping rendering frames. [[#22526](https://github.com/OpenRA/OpenRA/pull/22526 "Revert Avoid occasional 'busy wait' for next render time in main loop")]
-- Fixed map generator not saving settings correctly and handle incorrect settings better. [[#22524](https://github.com/OpenRA/OpenRA/pull/22524 "Defer map generator options-to-parameters compilation until generation.")]
-- Fixed FPS after when replay ends. [[#22582](https://github.com/OpenRA/OpenRA/pull/22582 "Restore FPS when replay ends.")]
-- Added `EnableDiscordService` toggle to advanced settings. [[#22513](https://github.com/OpenRA/OpenRA/pull/22513 "Add EnableDiscordService toggle to settings")]
-- Translation support. [[#22562](https://github.com/OpenRA/OpenRA/pull/22562 "Translate settings panel title in reset confirmation dialog - #22562")]
+- Removed project root directory from exception file paths. [[#22431](https://github.com/OpenRA/OpenRA/pull/22431 "Don't use build environment paths in the final build")]
+
 **Playtest 20260222**
 -------------------------
 
