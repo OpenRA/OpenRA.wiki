@@ -97,6 +97,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Improved AI crush target selection in missions. [[#22445](https://github.com/OpenRA/OpenRA/pull/22445 "Fix target selection in crush logic")]
 - Added mission `Ordos 06b` [[#22429](https://github.com/OpenRA/OpenRA/pull/22429 "Mission Ordos 06b")]
 - Added mission `Ordos 07` [[#22446](https://github.com/OpenRA/OpenRA/pull/22446 "Mission ordos 07")]
+- Added mission `Ordos 08` [[#22450](https://github.com/OpenRA/OpenRA/pull/22450 "Mission ordos 08")]
 - Added mission `Ordos 09b` [[#22452](https://github.com/OpenRA/OpenRA/pull/22452 "Mission Ordos 09b")]
 - Fixed saboteur in mission `Harkonnen 8` not choosing a new target. [[#22413](https://github.com/OpenRA/OpenRA/pull/22413 "Fix potential Saboteur stuck in mission Harkonnen 8")]
 - Fixed `Harkonnen 8` Atreides talking after death. [[#22396](https://github.com/OpenRA/OpenRA/pull/22396 "Fixes in mission Harkonnen 8")]
