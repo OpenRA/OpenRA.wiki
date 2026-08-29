@@ -96,7 +96,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   - Fixed Spice Harvester and MCV not using wheeled locomotor. [[#22485](https://github.com/OpenRA/OpenRA/pull/22485 "Fix wrong locomotor on harvester and mcv")]
 - Improved AI crush target selection in missions. [[#22445](https://github.com/OpenRA/OpenRA/pull/22445 "Fix target selection in crush logic")]
 - Added mission `Atreides 6a` [[#21889](https://github.com/OpenRA/OpenRA/pull/21889 "Add misssion atreides-6a")]
-- Added mission `Atreides 6b` [[#21895](https://github.com/OpenRA/OpenRA/pull/21895 "Add mission Atreides-6b")]
+- Added mission `Atreides 6b` [[#21895](https://github.com/OpenRA/OpenRA/pull/21895 "Add mission Atreides-6b"), [#22591](https://github.com/OpenRA/OpenRA/pull/22591 "Fix duplicated keys")]
 - Added mission `Atreides 07` [[#22374](https://github.com/OpenRA/OpenRA/pull/22374 "Add Mission Atreides-07")]
 - Added mission `Ordos 06b` [[#22429](https://github.com/OpenRA/OpenRA/pull/22429 "Mission Ordos 06b")]
 - Added mission `Ordos 07` [[#22446](https://github.com/OpenRA/OpenRA/pull/22446 "Mission ordos 07")]
