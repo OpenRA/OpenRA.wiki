@@ -99,6 +99,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Added mission `Atreides 6b` [[#21895](https://github.com/OpenRA/OpenRA/pull/21895 "Add mission Atreides-6b"), [#22591](https://github.com/OpenRA/OpenRA/pull/22591 "Fix duplicated keys")]
 - Added mission `Atreides 07` [[#22374](https://github.com/OpenRA/OpenRA/pull/22374 "Add Mission Atreides-07")]
 - Added mission `Atreides 08` [[#22388](https://github.com/OpenRA/OpenRA/pull/22388 "Add mission Atreides-08")]
+- Added mission `Atreides 9b` [[#22385](https://github.com/OpenRA/OpenRA/pull/22385 "Add mission Atreides-9b")]
 - Added mission `Ordos 06b` [[#22429](https://github.com/OpenRA/OpenRA/pull/22429 "Mission Ordos 06b")]
 - Added mission `Ordos 07` [[#22446](https://github.com/OpenRA/OpenRA/pull/22446 "Mission ordos 07")]
 - Added mission `Ordos 08` [[#22450](https://github.com/OpenRA/OpenRA/pull/22450 "Mission ordos 08")]
