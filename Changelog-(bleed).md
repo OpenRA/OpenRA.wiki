@@ -2,3 +2,21 @@ This is the **changelog for the development branch**, not the [the current stabl
 
 **Development Branch**
 -------------------------
+
+**General improvements**
+
+**Red Alert**
+
+**Tiberian Dawn**
+
+**Dune 2000**
+
+**Map Editor**
+
+**Engine and Modding**
+
+**Packaging/Runtimes**
+
+**Documentation**
+
+**Utility**
