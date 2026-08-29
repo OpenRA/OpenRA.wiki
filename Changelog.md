@@ -3,7 +3,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Development Branch**
 -------------------------
 
-General improvements
+**General improvements**
 
 - Added username/password login for the forums account. [[#22324](https://github.com/OpenRA/OpenRA/pull/22324 "Move forum account linking to Settings menu.")]
 - Fixed attack move sometimes ignoring unit attack preferences. [[#22471](https://github.com/OpenRA/OpenRA/pull/22471 "Fix autotarget ignoring target validity")]
