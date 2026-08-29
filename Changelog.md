@@ -95,6 +95,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
   - Adjusted D2K terrain speed modifiers to match the original D2K. [[#22397](https://github.com/OpenRA/OpenRA/pull/22397 "Fix D2k terrain speed modifiers")]
   - Fixed Spice Harvester and MCV not using wheeled locomotor. [[#22485](https://github.com/OpenRA/OpenRA/pull/22485 "Fix wrong locomotor on harvester and mcv")]
 - Improved AI crush target selection in missions. [[#22445](https://github.com/OpenRA/OpenRA/pull/22445 "Fix target selection in crush logic")]
+- Added misssion `Atreides 6a` [[#21889](https://github.com/OpenRA/OpenRA/pull/21889 "Add misssion atreides-6a")]
 - Added mission `Ordos 06b` [[#22429](https://github.com/OpenRA/OpenRA/pull/22429 "Mission Ordos 06b")]
 - Added mission `Ordos 07` [[#22446](https://github.com/OpenRA/OpenRA/pull/22446 "Mission ordos 07")]
 - Added mission `Ordos 08` [[#22450](https://github.com/OpenRA/OpenRA/pull/22450 "Mission ordos 08")]
