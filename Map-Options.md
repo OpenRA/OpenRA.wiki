@@ -89,8 +89,8 @@ In missions often the multiplayer starting units, starting spawn points or defea
 ```miniyaml
 Rules:
 	World:
-		-MPStartLocations:
-		-SpawnMPUnits:
+		-MapStartingLocations:
+		-MapStartingUnits:
 		MissionObjectives: 
 			EarlyGameOver: true #this means that the game is over once one player is defeated. 
 					#This has nothing to do with the short game lobby option.
