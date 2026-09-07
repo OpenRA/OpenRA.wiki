@@ -57,7 +57,7 @@ Rules:
 			AllyBuildRadiusCheckboxLocked: true
 			BuildRadiusCheckboxEnabled: true #no build radius limitations
 			BuildRadiusCheckboxLocked: true
-		SpawnMPUnits:
+		MapStartingUnits:
 			DropdownLocked: true
 			StartingUnitsClass: none #this means MCV only
 			#other options are light, heavy  (light support and heavy support)
