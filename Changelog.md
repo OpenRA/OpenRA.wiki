@@ -141,7 +141,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Updated to .NET 10. [[#22505](https://github.com/OpenRA/OpenRA/pull/22505 "Fix Unix system dependency installation"), [#22163](https://github.com/OpenRA/OpenRA/pull/22163 "Upgrade to .NET 10.0")]
 - Added support and package installers for Windows on Arm. [[#22538](https://github.com/OpenRA/OpenRA/pull/22538 "Build on ARM for Windows"), [#22540](https://github.com/OpenRA/OpenRA/pull/22540 "Package ARM for Windows")]
 - Improved compression of macOS disk images. [[#22433](https://github.com/OpenRA/OpenRA/pull/22433 "Improve macos packaging")]
-- Fixed a new git tag not automatically drafting a GitHub release. [[#22430](https://github.com/OpenRA/OpenRA/pull/22430 "Create a release")]
 - Removed project root directory from exception file paths. [[#22431](https://github.com/OpenRA/OpenRA/pull/22431 "Don't use build environment paths in the final build")]
 
 **Playtest 20260222**
