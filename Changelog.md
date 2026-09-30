@@ -39,6 +39,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Added Chronosphere idle animation. [[#22392](https://github.com/OpenRA/OpenRA/pull/22392 "Add Chronosphere idle animation")]
 - Fixed mines revealing their owner in RA missions. [[#22440](https://github.com/OpenRA/OpenRA/pull/22440 "Hide owner row of campaign mines")]
 - Adjustemented `Infiltration` to make it less confusing. [[#22351](https://github.com/OpenRA/OpenRA/pull/22351 "Add lab guard player, minor fixes to Infiltration")]
+- Adjusted `allies-06b` difficulty. [[#22358](https://github.com/OpenRA/OpenRA/pull/22358 "Adjust allies-06b difficulty")]
 - Added missing events in `soviet-07`. [[#22354](https://github.com/OpenRA/OpenRA/pull/22354 "Add missing soviet-07 events and reorganize")]
 - Adjusted the difficulty of `allies-07` and added missing events. [[#22355](https://github.com/OpenRA/OpenRA/pull/22355 "Adjust allies-07 difficulty, add missing events")]
 - Adjusted `allies-5 a-c` to have deliberate tanya shouts. [[#22353](https://github.com/OpenRA/OpenRA/pull/22353 "Shuffle, pad allies-05abc Tanya speeches")]
