@@ -134,6 +134,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed outdated trait documentation. [[#22356](https://github.com/OpenRA/OpenRA/pull/22356 "Fix mentions of LaysTerrain & MPStartUnits")]
 - Fixed DateTime unit tests. [[#22343](https://github.com/OpenRA/OpenRA/pull/22343 "FieldLoaderTest DateTime fix.")]
 - Adjusted fluent keys. [[#22493](https://github.com/OpenRA/OpenRA/pull/22493 "Chrome: decouple Fluent string for main menu title from credits tab button")]
+- Hardened order parsing. [[#22612](https://github.com/OpenRA/OpenRA/pull/22612 "Reject oversized actor reference counts in orders")]
 - Made Map Editor Path Tiler restrictions looser. [[#22375](https://github.com/OpenRA/OpenRA/pull/22375 "Constrain Path Tiler's automatic start and end directions based on type"), [#22408](https://github.com/OpenRA/OpenRA/pull/22408 "Allow end point deviation in Path Tiler tool")]
 - Trait changes:
    - Removed `Immobile` requirement from Trait `ChangesTerrain`. [[#22369](https://github.com/OpenRA/OpenRA/pull/22369 "ChangesTerrain trait: remove requirement on Immobile and limit affected terrain types")]
