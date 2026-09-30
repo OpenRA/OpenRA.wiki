@@ -120,6 +120,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed D2K enyclopedia mistakes. [[#22357](https://github.com/OpenRA/OpenRA/pull/22357 "Trim D2k repair pad text from factory upgrade")]
 
 **Engine and Modding**
+- Added `OnSupportPowerActivated` lua trigger. [[#22616](https://github.com/OpenRA/OpenRA/pull/22616 "Add OnSupportPowerActivated lua trigger.")]
 - Reworked Cheats menu and commands. [[#22399](https://github.com/OpenRA/OpenRA/pull/22399 "Debug cheats enhancements")]
 - Added Tiberian Sun Map Generator. [[#22192](https://github.com/OpenRA/OpenRA/pull/22192 "Add Tiberian Sun Map Generator"), [#22434](https://github.com/OpenRA/OpenRA/pull/22434 "Add \"Ramp Edge Fix\" LAT definitions for TS RMG")]
 - Fixed Tiberium Sun minimap not covering cells outside of the playable area. [[#22610](https://github.com/OpenRA/OpenRA/pull/22610 "Cover radar cells outside projected map bounds")]
