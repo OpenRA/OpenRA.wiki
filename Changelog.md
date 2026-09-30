@@ -122,6 +122,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Engine and Modding**
 - Reworked Cheats menu and commands. [[#22399](https://github.com/OpenRA/OpenRA/pull/22399 "Debug cheats enhancements")]
 - Added Tiberian Sun Map Generator. [[#22192](https://github.com/OpenRA/OpenRA/pull/22192 "Add Tiberian Sun Map Generator"), [#22434](https://github.com/OpenRA/OpenRA/pull/22434 "Add \"Ramp Edge Fix\" LAT definitions for TS RMG")]
+- Fixed Tiberium Sun minimap not covering cells outside of the playable area. [[#22610](https://github.com/OpenRA/OpenRA/pull/22610 "Cover radar cells outside projected map bounds")]
 - Fixed `BulkProductionQueue` delivery not being instant when the using fast build dev toggle. [[#22386](https://github.com/OpenRA/OpenRA/pull/22386 "D2K mod: Make the starport delivery instant when the \"Instant build speed\" deb…")]
 - Fixed `PayUpFront` production not having accurate production bars. [[#22514](https://github.com/OpenRA/OpenRA/pull/22514 "Use time instead of cost to calculate progress bars")]
 - Fixed subterranean units getting damaged by veins. [[#22421](https://github.com/OpenRA/OpenRA/pull/22421 "Fix vein affects subterrain units")]
