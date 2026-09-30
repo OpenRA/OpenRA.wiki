@@ -145,6 +145,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Packaging/Runtimes**
 - Updated to .NET 10. [[#22505](https://github.com/OpenRA/OpenRA/pull/22505 "Fix Unix system dependency installation"), [#22163](https://github.com/OpenRA/OpenRA/pull/22163 "Upgrade to .NET 10.0")]
 - Added support and package installers for Windows on Arm. [[#22538](https://github.com/OpenRA/OpenRA/pull/22538 "Build on ARM for Windows"), [#22540](https://github.com/OpenRA/OpenRA/pull/22540 "Package ARM for Windows")]
+- Improved AppImages metadata for app image previews. [[#22618](https://github.com/OpenRA/OpenRA/pull/22618 "Package AppStream metadata with AppImages.")]
 - Improved compression of macOS disk images. [[#22433](https://github.com/OpenRA/OpenRA/pull/22433 "Improve macos packaging")]
 - Removed project root directory from exception file paths. [[#22431](https://github.com/OpenRA/OpenRA/pull/22431 "Don't use build environment paths in the final build")]
 
