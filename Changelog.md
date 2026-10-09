@@ -14,6 +14,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Added Game QuickSave hotkey. [[#22457](https://github.com/OpenRA/OpenRA/pull/22457 "Implemented quicksave hotkey")]
 - Fixed units in missions sometimes getting stuck on immovable actors. [[#22599](https://github.com/OpenRA/OpenRA/pull/22599 "Fix scripted Move/AttackMove being blocked by immobile actors.")]]
 - Added a hotkey to disable game UI. [[#21999](https://github.com/OpenRA/OpenRA/pull/21999 "Add a hotkey for disabling the User Interface")]
+- Adjusted map preview to show team number instead of player spawn letter. [[#22511](https://github.com/OpenRA/OpenRA/pull/22511 "MapPreviewWidget: show team number instead of spawn letter on map preview when spawn and team are both selected.")]
 - Added options for hiding map previews and player spawns. [[#22465](https://github.com/OpenRA/OpenRA/pull/22465 "Add options for hiding map previews")]
 - Added extra information to map spawn tooltips. [[#22596](https://github.com/OpenRA/OpenRA/pull/22596 "Spawn selector tooltip: show spawn letter next to team number")]
 - Fixed map generator default option for checkboxes being inverted. [[#22536](https://github.com/OpenRA/OpenRA/pull/22536 "Fix boolean map generator option inverted defaults")]
