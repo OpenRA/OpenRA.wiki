@@ -12,7 +12,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Added game window size presets. [[#22428](https://github.com/OpenRA/OpenRA/pull/22428 "Add a drop-down in Settings > Display to quickly fill the two 'Window size' fields with resolutions presets.")]
 - Overhauled game save and load interfaces. [[#22368](https://github.com/OpenRA/OpenRA/pull/22368 "Enhance the Load Game and Save Game UIs"), [#22476](https://github.com/OpenRA/OpenRA/pull/22476 "Fix Load Game faction filter showing internal names instead of display names")]
 - Added Game QuickSave hotkey. [[#22457](https://github.com/OpenRA/OpenRA/pull/22457 "Implemented quicksave hotkey")]
-- Fixed units in missions sometimes getting stuck on immovable actors. [[#22599](https://github.com/OpenRA/OpenRA/pull/22599 "Fix scripted Move/AttackMove being blocked by immobile actors.")]
+- Fixed units in missions sometimes getting stuck on immovable actors. [[#22599](https://github.com/OpenRA/OpenRA/pull/22599 "Fix scripted Move/AttackMove being blocked by immobile actors.")]]
 - Added a hotkey to disable game UI. [[#21999](https://github.com/OpenRA/OpenRA/pull/21999 "Add a hotkey for disabling the User Interface")]
 - Added options for hiding map previews and player spawns. [[#22465](https://github.com/OpenRA/OpenRA/pull/22465 "Add options for hiding map previews")]
 - Added extra information to map spawn tooltips. [[#22596](https://github.com/OpenRA/OpenRA/pull/22596 "Spawn selector tooltip: show spawn letter next to team number")]
@@ -38,6 +38,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Red Alert**
 
 - Added Chronosphere idle animation. [[#22392](https://github.com/OpenRA/OpenRA/pull/22392 "Add Chronosphere idle animation")]
+- Fixed a desync with Sonar support power. [[#22623](https://github.com/OpenRA/OpenRA/pull/22623 "Fix Sonar Pulse multiplayer shroud desync")]
 - Fixed mines revealing their owner in RA missions. [[#22440](https://github.com/OpenRA/OpenRA/pull/22440 "Hide owner row of campaign mines")]
 - Adjustemented `Infiltration` to make it less confusing. [[#22351](https://github.com/OpenRA/OpenRA/pull/22351 "Add lab guard player, minor fixes to Infiltration")]
 - Adjusted `allies-06b` difficulty. [[#22358](https://github.com/OpenRA/OpenRA/pull/22358 "Adjust allies-06b difficulty")]
