@@ -5,18 +5,18 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **General improvements**
 
-- Added username/password login for the forums account. [[#22324](https://github.com/OpenRA/OpenRA/pull/22324 "Move forum account linking to Settings menu.")]
 - Fixed attack move sometimes ignoring unit attack preferences. [[#22471](https://github.com/OpenRA/OpenRA/pull/22471 "Fix autotarget ignoring target validity")]
+- Added username/password login for the forums account. [[#22324](https://github.com/OpenRA/OpenRA/pull/22324 "Move forum account linking to Settings menu.")]
 - Added order state cancellation when releasing `shift` after queueing an order. [[#22243](https://github.com/OpenRA/OpenRA/pull/22243 "Added check to cancel order state when releasing shift after queueing")]
 - Fixed fuzzy edges when using `Furthest` zoom on low-DPI displays. [[#22528](https://github.com/OpenRA/OpenRA/pull/22528 "Round viewport rendering to integer (screen-space) pixels.")]
 - Added game window size presets. [[#22428](https://github.com/OpenRA/OpenRA/pull/22428 "Add a drop-down in Settings > Display to quickly fill the two 'Window size' fields with resolutions presets.")]
 - Overhauled game save and load interfaces. [[#22368](https://github.com/OpenRA/OpenRA/pull/22368 "Enhance the Load Game and Save Game UIs"), [#22476](https://github.com/OpenRA/OpenRA/pull/22476 "Fix Load Game faction filter showing internal names instead of display names")]
 - Added Game QuickSave hotkey. [[#22457](https://github.com/OpenRA/OpenRA/pull/22457 "Implemented quicksave hotkey")]
-- Fixed units in missions sometimes getting stuck on immovable actors. [[#22599](https://github.com/OpenRA/OpenRA/pull/22599 "Fix scripted Move/AttackMove being blocked by immobile actors.")]]
+- Fixed units in missions sometimes getting stuck on immovable actors. [[#22599](https://github.com/OpenRA/OpenRA/pull/22599 "Fix scripted Move/AttackMove being blocked by immobile actors.")]
 - Added a hotkey to disable game UI. [[#21999](https://github.com/OpenRA/OpenRA/pull/21999 "Add a hotkey for disabling the User Interface")]
 - Adjusted map preview to show team number instead of player spawn letter. [[#22511](https://github.com/OpenRA/OpenRA/pull/22511 "MapPreviewWidget: show team number instead of spawn letter on map preview when spawn and team are both selected.")]
-- Added options for hiding map previews and player spawns. [[#22465](https://github.com/OpenRA/OpenRA/pull/22465 "Add options for hiding map previews")]
 - Added extra information to map spawn tooltips. [[#22596](https://github.com/OpenRA/OpenRA/pull/22596 "Spawn selector tooltip: show spawn letter next to team number")]
+- Added options for hiding map previews and player spawns. [[#22465](https://github.com/OpenRA/OpenRA/pull/22465 "Add options for hiding map previews")]
 - Fixed map generator default option for checkboxes being inverted. [[#22536](https://github.com/OpenRA/OpenRA/pull/22536 "Fix boolean map generator option inverted defaults")]
 - Fixed map generator not saving settings correctly and improved handling of incorrect settings. [[#22524](https://github.com/OpenRA/OpenRA/pull/22524 "Defer map generator options-to-parameters compilation until generation.")]
 - Map generator improvements. [[#22395](https://github.com/OpenRA/OpenRA/pull/22395 "Fix sand cliffs misplacement in D2K map generator"), [#22435](https://github.com/OpenRA/OpenRA/pull/22435 "Reduce spawn resource bias for RA and CnC RMGs"), [#22474](https://github.com/OpenRA/OpenRA/pull/22474 "Limit map generator option scroll panels to 10 items."), [#22479](https://github.com/OpenRA/OpenRA/pull/22479 "Show appropriate error for incompatible generated maps"), [#22559](https://github.com/OpenRA/OpenRA/pull/22559 "Validate stored or untrusted map generator options")]
