@@ -154,6 +154,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Improved AppImages metadata for app image previews. [[#22618](https://github.com/OpenRA/OpenRA/pull/22618 "Package AppStream metadata with AppImages.")]
 - Improved compression of macOS disk images. [[#22433](https://github.com/OpenRA/OpenRA/pull/22433 "Improve macos packaging")]
 - Removed project root directory from exception file paths. [[#22431](https://github.com/OpenRA/OpenRA/pull/22431 "Don't use build environment paths in the final build")]
+- Fixed Windows signing workflow uploading unsigned exes. [[#22628](https://github.com/OpenRA/OpenRA/pull/22628 "Fix unsigned .exe getting uploaded")]
 
 **Playtest 20260222**
 -------------------------
