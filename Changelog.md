@@ -3,7 +3,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Development Branch**
 -------------------------
 
-Fixed a crash in replays and game saves with bots. [[#22661](https://github.com/OpenRA/OpenRA/pull/22661 "Fix resolve of DefenseCenter in BaseBuilderBotModule.")]
+- Fixed a crash in replays and game saves with bots. [[#22661](https://github.com/OpenRA/OpenRA/pull/22661 "Fix resolve of DefenseCenter in BaseBuilderBotModule.")]
+- Fixed game save/load tooltips drawing behind the window in game. [[#22644](https://github.com/OpenRA/OpenRA/pull/22644 "Fix game save/load tooltips drawing behind the window + empty player name.")]
 
 **Playtest 20261011**
 -------------------------
