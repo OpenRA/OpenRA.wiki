@@ -1,6 +1,6 @@
 This is the changelog for the **next stable release**. The [[changelog for the development branch|Changelog (bleed)]] can be found separately.  Additionally, changes from earlier releases can be found on the [historical changelogs](https://github.com/OpenRA/OpenRA/wiki/Historical-Changelogs) page.
 
-**Development Branch**
+**Playtest 20261026**
 -------------------------
 
 - Fixed a crash when joining a multiplayer lobby with a non-downloaded map selected. [[#22632](https://github.com/OpenRA/OpenRA/pull/22632 "Disable lobby UI that requires map ruleset if ruleset is not available.")]
