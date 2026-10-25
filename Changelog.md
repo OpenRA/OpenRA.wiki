@@ -9,6 +9,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed a warning repeating in Dune 2000 missions `harkonnen-6a` and `harkonnen-6b`. [[#22650](https://github.com/OpenRA/OpenRA/pull/22650 "Fix repeating message in harkonnen missions 6a and 6b")]
 - Fixed Dune 2000 mission `ordos-06b` preview. [[#22630](https://github.com/OpenRA/OpenRA/pull/22630 "Fix map preview on ordos-06b")]
 - Fixed `RemoveEditorSelectionLayerPropertie` update rule. [[#22640](https://github.com/OpenRA/OpenRA/pull/22640/changes "Remove EditorSelectionLayer entirely in its update rule")]
+- Fixed update rule `RemoveBuildingInfoAllowPlacementOnResources` prematurely failing. [[#22641](https://github.com/OpenRA/OpenRA/pull/22641 "Run RemoveBuildingInfoAllowPlacementOnResources last in its update path")]
 
 **Playtest 20261011**
 -------------------------
