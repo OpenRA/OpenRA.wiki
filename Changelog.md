@@ -6,6 +6,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed a crash when joining a multiplayer lobby with a non-downloaded map selected. [[#22632](https://github.com/OpenRA/OpenRA/pull/22632 "Disable lobby UI that requires map ruleset if ruleset is not available.")]
 - Fixed a crash in replays and game saves with bots. [[#22661](https://github.com/OpenRA/OpenRA/pull/22661 "Fix resolve of DefenseCenter in BaseBuilderBotModule.")]
 - Fixed game save/load tooltips drawing behind the window in game. [[#22644](https://github.com/OpenRA/OpenRA/pull/22644 "Fix game save/load tooltips drawing behind the window + empty player name.")]
+- Fixed a warning repeating in Dune 2000 missions `harkonnen-6a` and `harkonnen-6b`. [[#22650](https://github.com/OpenRA/OpenRA/pull/22650 "Fix repeating message in harkonnen missions 6a and 6b")]
 - Fixed Dune 2000 mission `ordos-06b` preview. [[#22630](https://github.com/OpenRA/OpenRA/pull/22630 "Fix map preview on ordos-06b")]
 
 **Playtest 20261011**
