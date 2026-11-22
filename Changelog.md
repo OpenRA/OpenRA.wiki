@@ -3,6 +3,8 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 **Development Branch**
 -------------------------
 
+Fixed not all Lua errors being displayed in in-game menu. [[#22717⁠](https://github.com/OpenRA/OpenRA/pull/22717 "Fix missing ErrorMessage assignment")]
+
 **Playtest 20261026**
 -------------------------
 
