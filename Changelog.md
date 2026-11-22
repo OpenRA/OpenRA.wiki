@@ -2,8 +2,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 
 **Development Branch**
 -------------------------
-- Accept only one handshake response per connection. [#22625](https://github.com/OpenRA/OpenRA/pull/22625)
-- Validate ping replies before recording latency. [#22624](https://github.com/OpenRA/OpenRA/pull/22624)
 
 **Playtest 20261026**
 -------------------------
