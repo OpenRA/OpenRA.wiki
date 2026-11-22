@@ -14,6 +14,8 @@ This is the **changelog for the development branch**, not the [the current stabl
 **Map Editor**
 
 **Engine and Modding**
+- Accept only one handshake response per connection. [#22625](https://github.com/OpenRA/OpenRA/pull/22625)
+- Validate ping replies before recording latency. [#22624](https://github.com/OpenRA/OpenRA/pull/22624)
 
 **Packaging/Runtimes**
 
