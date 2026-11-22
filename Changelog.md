@@ -4,6 +4,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 -------------------------
 
 - Fixed not all Lua errors being displayed in in-game menu. [[#22717⁠](https://github.com/OpenRA/OpenRA/pull/22717 "Fix missing ErrorMessage assignment")]
+- Fixed typos in DamageNotifier and update rule names. [[#22643](https://github.com/OpenRA/OpenRA/pull/22643 "Fix typos in DamageNotifier and update rule names")]
 - Updated macos github runner. [[#22711](https://github.com/OpenRA/OpenRA/pull/22711 "Update macOS runner to 15")]
 
 **Playtest 20261026**
