@@ -153,7 +153,6 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed subterranean units getting damaged by veins. [[#22421](https://github.com/OpenRA/OpenRA/pull/22421 "Fix vein affects subterrain units")]
 - Fixed a crash when a content source does not exist. [[#22510](https://github.com/OpenRA/OpenRA/pull/22510 "Fix crash in CopySourceAction")]
 - Fixed smudges not getting removed on destroyed bridges. [[#22418](https://github.com/OpenRA/OpenRA/pull/22418 "Remove smudges when the terrain changes.")]
-- Fixed lobby crashing when a mod has no bots defined. [[#22560](https://github.com/OpenRA/OpenRA/pull/22560 "Don't crash when there are no bot types")]
 - Added an option to hide map generator options in the lobby. [[#22473](https://github.com/OpenRA/OpenRA/pull/22473 "Hide some map generator options in map chooser")]
 - Fixed default stance for computer-controlled actors in the map editor. [[#22439](https://github.com/OpenRA/OpenRA/pull/22439 "Show default stance for bot units in editor")]
 - Fixed outdated trait documentation. [[#22356](https://github.com/OpenRA/OpenRA/pull/22356 "Fix mentions of LaysTerrain & MPStartUnits")]
