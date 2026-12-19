@@ -9,6 +9,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed crashes in `ordos07` `cnc64gdi01` and `fort-lonestar`. [[#22693](https://github.com/OpenRA/OpenRA/pull/22693 "Fix IdleHunt crash in D2k ordos-07")]
 - Fixed some combat tanks in Dune 2000 campaign not crushing. [[#22764](https://github.com/OpenRA/OpenRA/pull/22764 "Add more D2k campaign script annotations")]
 - Fixed in Dune 2000 campaign not intedded amount of units being used for defense. [[#22692](https://github.com/OpenRA/OpenRA/pull/22692 "Use D2k defender count")]
+- Fixed GDI victory music playing in NOD missions `eviction-notice`, `nod10a`, `nod10b` and `the-tiberium-strain`. [[#22700](https://github.com/OpenRA/OpenRA/pull/22700 "Fix GDI victory music on Nod missions")]
 - Updated macos github runner. [[#22711](https://github.com/OpenRA/OpenRA/pull/22711 "Update macOS runner to 15")]
 
 **Playtest 20261026**
