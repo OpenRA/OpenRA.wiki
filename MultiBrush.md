@@ -8,7 +8,7 @@ A tileset MiniYaml file can contain a top-level `MultiBrushCollections` node, th
 
 These MultiBrush lists can also contain `FromTemplates` and `FromActors` nodes, which are a shorthand for trivial single template and actor MultiBrushes.
 
-```
+```miniyaml
 MultiBrushCollections:
   Rocks:
     MultiBrush@Rock1:
@@ -26,7 +26,7 @@ MultiBrushes can be defined in terms of templates, tiles, actors, or a mixture o
 
 An example using the RA desert tileset could be:
 
-```
+```miniyaml
 MultiBrush@Island:
   Template@TopLeft: 427
   Template@TopRight: 428
@@ -47,7 +47,7 @@ MultiBrush@Island:
 
 MultiBrushes can be assigned a weight (default value 1000), which adjusts the relative probability of it being picked vs other MultiBrushes. This is supported for both area painting and path tiling, but there may be other factors which influence the selection probability in practice (such as overall size or shape compatibility).
 
-```
+```miniyaml
 MultiBrush@CommonTree:
   Actor: t08
   Weight: 10000
@@ -65,7 +65,7 @@ Segmented brushes only join together if their start and end type (including the 
 
 An example of a beach tile in the RA desert tileset:
 
-```
+```miniyaml
 MultiBrush@427:
   Template: 427
   Segment:
