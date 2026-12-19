@@ -14,6 +14,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed in Dune 2000 campaign not intedded amount of units being used for defense. [[#22692](https://github.com/OpenRA/OpenRA/pull/22692 "Use D2k defender count")]
 - Fixed GDI victory music playing in NOD missions `eviction-notice`, `nod10a`, `nod10b` and `the-tiberium-strain`. [[#22700](https://github.com/OpenRA/OpenRA/pull/22700 "Fix GDI victory music on Nod missions")]
 - Fixed settings documentation printing field names instead of values [[#22712](https://github.com/OpenRA/OpenRA/pull/22712 "Fix documentation printing field names instead of values")]
+- Fixed base providers on map edges not providing buildable area. [[#22690](https://github.com/OpenRA/OpenRA/pull/22690 "Fix place building on the map edge")]
 - Updated macos github runner. [[#22711](https://github.com/OpenRA/OpenRA/pull/22711 "Update macOS runner to 15")]
 
 **Playtest 20261026**
