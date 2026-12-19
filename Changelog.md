@@ -8,6 +8,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed invalid packets crashing the player clients. [[#22751](https://github.com/OpenRA/OpenRA/pull/22751 "Log disconnected player orders rather than crash")]
 - Fixed crashes in `ordos07` `cnc64gdi01` and `fort-lonestar`. [[#22693](https://github.com/OpenRA/OpenRA/pull/22693 "Fix IdleHunt crash in D2k ordos-07")]
 - Fixed lag spikes and freezes in Red Alert mission `exodus`. [[#22701](https://github.com/OpenRA/OpenRA/pull/22701 "Fix recursive YakAttack in Exodus")]
+- Fixed at the start of a CnC mission build tabs being disabled. [[#22729](https://github.com/OpenRA/OpenRA/pull/22729 "Fix CnC producers with blocked tabs in missions")]
 - Fixed some combat tanks in Dune 2000 campaign not crushing. [[#22764](https://github.com/OpenRA/OpenRA/pull/22764 "Add more D2k campaign script annotations")]
 - Fixed in Dune 2000 campaign not intedded amount of units being used for defense. [[#22692](https://github.com/OpenRA/OpenRA/pull/22692 "Use D2k defender count")]
 - Fixed GDI victory music playing in NOD missions `eviction-notice`, `nod10a`, `nod10b` and `the-tiberium-strain`. [[#22700](https://github.com/OpenRA/OpenRA/pull/22700 "Fix GDI victory music on Nod missions")]
