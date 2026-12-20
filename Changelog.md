@@ -16,6 +16,7 @@ This is the changelog for the **next stable release**. The [[changelog for the d
 - Fixed GDI victory music playing in NOD missions `eviction-notice`, `nod10a`, `nod10b` and `the-tiberium-strain`. [[#22700](https://github.com/OpenRA/OpenRA/pull/22700 "Fix GDI victory music on Nod missions")]
 - Fixed settings documentation printing field names instead of values [[#22712](https://github.com/OpenRA/OpenRA/pull/22712 "Fix documentation printing field names instead of values")]
 - Fixed base providers on map edges not providing buildable area. [[#22690](https://github.com/OpenRA/OpenRA/pull/22690 "Fix place building on the map edge")]
+- Fixed a possible crash when generating maps with hidden map previews. [[#22755](https://github.com/OpenRA/OpenRA/pull/22755 "Fix Map.Save throwing when there are multiple staged map files")]
 - Updated macos github runner. [[#22711](https://github.com/OpenRA/OpenRA/pull/22711 "Update macOS runner to 15")]
 
 **Playtest 20261026**
