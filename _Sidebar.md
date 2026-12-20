@@ -28,6 +28,7 @@
   * [[Map Options]]
   * [[Map Format]]
   * [[D2k Map Tilesets]]
+  * [[MultiBrush]]
 * [[Modding Guide]]
   * [[Mod manifest]]
 * [[Pixelart]] :night_with_stars: 
